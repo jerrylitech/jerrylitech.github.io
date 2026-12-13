@@ -8349,3 +8349,110 @@ html.explode-open {
   transform: scale(1.09);
   color: var(--orange-bright);
 }
+
+/* 导航下拉 */
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav-caret {
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  margin-left: 0.45em;
+  border-right: 1.4px solid currentColor;
+  border-bottom: 1.4px solid currentColor;
+  transform: rotate(45deg) translateY(-0.15em);
+  opacity: 0.45;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.nav-item:hover .nav-caret,
+.nav-item:focus-within .nav-caret {
+  opacity: 1;
+  transform: rotate(45deg) translateY(-0.05em);
+}
+
+.nav-menu {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 50%;
+  z-index: 220;
+  display: none;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  min-width: 196px;
+  padding: 8px;
+  background: var(--paper-light);
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 48px rgba(7, 17, 31, 0.16);
+  opacity: 0;
+  transform: translateX(-50%) translateY(-6px);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.nav-menu::before {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: 18px;
+  content: "";
+}
+
+.nav-item:hover .nav-menu,
+.nav-item:focus-within .nav-menu {
+  display: grid;
+  opacity: 1;
+  transform: translateX(-50%);
+}
+
+.nav-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 7px 10px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.nav-menu a::after {
+  display: none;
+}
+
+.nav-menu a:hover {
+  background: rgba(47, 107, 255, 0.09);
+  color: var(--ink);
+}
+
+.nav-menu-key {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--muted);
+}
+
+.nav-menu-grid {
+  grid-template-columns: repeat(2, minmax(150px, 1fr));
+  min-width: 344px;
+}
+
+.mobile-sub {
+  display: grid;
+  gap: 0;
+  padding: 2px 0 10px 30px;
+}
+
+.mobile-sub a {
+  padding: 6px 0;
+  border-bottom: 0;
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+  color: var(--muted);
+}

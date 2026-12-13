@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f3f1ea">
   <title>李嘉梁（Jerry）</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon-JL.svg?v=20261028-9">
-  <link rel="stylesheet" href="styles.css?v=20261122-19">
+  <link rel="stylesheet" href="styles.css?v=20261213-2">
   <script>
     document.documentElement.classList.add("js");
     try {
@@ -39,13 +39,65 @@
     </a>
 
     <nav class="primary-nav" aria-label="Primary navigation">
-      <a href="#intro" data-en="Intro" data-zh="简介">Intro</a>
-      <a href="#roadmap" data-en="Engineering" data-zh="工程">Engineering</a>
-      <a href="#use-cases" data-en="Business" data-zh="业务">Business</a>
-      <a href="#education" data-en="Education" data-zh="教育">Education</a>
-      <a href="#work" data-en="Work" data-zh="工作">Work</a>
-      <a href="#projects" data-en="Projects" data-zh="项目">Projects</a>
-      <a class="nav-ainews" href="https://0x0addc001.github.io/AINews/" target="_blank" rel="noreferrer"><svg class="ainews-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l2.35 7.85L22.2 12l-7.85 2.35L12 22.2l-2.35-7.85L1.8 12l7.85-2.35z"/></svg><span>AINews</span></a>
+      <a class="nav-link" href="#intro" data-en="Intro" data-zh="简介">Intro</a>
+
+      <div class="nav-item">
+        <a class="nav-link" href="#roadmap" data-en="Engineering" data-zh="工程">Engineering<i class="nav-caret" aria-hidden="true"></i></a>
+        <div class="nav-menu">
+          <a href="#stage-data"><span>DATA</span><span class="nav-menu-key">01</span></a>
+          <a href="#stage-model"><span>MODEL</span><span class="nav-menu-key">02</span></a>
+          <a href="#stage-train"><span>TRAIN</span><span class="nav-menu-key">03</span></a>
+          <a href="#stage-infer"><span>INFER</span><span class="nav-menu-key">04</span></a>
+          <a href="#stage-harness"><span>HARNESS</span><span class="nav-menu-key">05</span></a>
+          <a href="#stage-eval"><span>EVAL</span><span class="nav-menu-key">06</span></a>
+          <a href="#stage-ops"><span>OPS</span><span class="nav-menu-key">07</span></a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="#use-cases" data-en="Business" data-zh="业务">Business<i class="nav-caret" aria-hidden="true"></i></a>
+        <div class="nav-menu nav-menu-grid">
+          <a href="#agent-search" data-en="Search" data-zh="搜索">Search</a>
+          <a href="#agent-rec" data-en="Recommendation" data-zh="推荐">Recommendation</a>
+          <a href="#agent-ad" data-en="Advertising" data-zh="广告">Advertising</a>
+          <a href="#agent-support" data-en="Customer Support" data-zh="客服">Customer Support</a>
+          <a href="#agent-coding" data-en="Coding" data-zh="编程">Coding</a>
+          <a href="#agent-data" data-en="Data" data-zh="数据">Data</a>
+          <a href="#agent-trading" data-en="Trading" data-zh="交易">Trading</a>
+          <a href="#agent-med" data-en="Medical" data-zh="医疗">Medical</a>
+          <a href="#agent-video" data-en="Video" data-zh="视频">Video</a>
+          <a href="#agent-embodied" data-en="Embodied" data-zh="具身">Embodied</a>
+          <a href="#agent-edu" data-en="Education" data-zh="教育">Education</a>
+          <a href="#agent-law" data-en="Legal" data-zh="法律">Legal</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="#education" data-en="Education" data-zh="教育">Education<i class="nav-caret" aria-hidden="true"></i></a>
+        <div class="nav-menu">
+          <a href="#edu-hkust" data-en="HKUST · MSc AI" data-zh="港科大 · AI 硕士">HKUST · MSc AI</a>
+          <a href="#edu-bjfu" data-en="BJFU · BSc CS" data-zh="北林 · 计算机本科">BJFU · BSc CS</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="#work" data-en="Work" data-zh="工作">Work<i class="nav-caret" aria-hidden="true"></i></a>
+        <div class="nav-menu">
+          <a href="#work-xiaomi" data-en="Xiaomi · RTL post-training" data-zh="小米 · RTL 后训练">Xiaomi · RTL post-training</a>
+          <a href="#work-hkust" data-en="HKUST · Trilingual ASR" data-zh="港科大 · 三语 ASR">HKUST · Trilingual ASR</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="#projects" data-en="Projects" data-zh="项目">Projects<i class="nav-caret" aria-hidden="true"></i></a>
+        <div class="nav-menu">
+          <a href="#videoagent">VideoAgent</a>
+          <a href="#lmpool">LMPool</a>
+          <a href="#xiaomi" data-en="RTL post-training" data-zh="RTL 后训练">RTL post-training</a>
+        </div>
+      </div>
+
+      <a class="nav-link nav-ainews" href="https://0x0addc001.github.io/AINews/" target="_blank" rel="noreferrer"><svg class="ainews-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l2.35 7.85L22.2 12l-7.85 2.35L12 22.2l-2.35-7.85L1.8 12l7.85-2.35z"/></svg><span>AINews</span></a>
     </nav>
 
     <div class="header-actions">
@@ -78,10 +130,46 @@
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
     <a href="#intro"><span>00</span><span data-en="Intro" data-zh="介绍">Intro</span></a>
     <a href="#roadmap"><span>01</span><span data-en="Engineering" data-zh="工程">Engineering</span></a>
+      <div class="mobile-sub">
+        <a href="#stage-data">DATA</a>
+        <a href="#stage-model">MODEL</a>
+        <a href="#stage-train">TRAIN</a>
+        <a href="#stage-infer">INFER</a>
+        <a href="#stage-harness">HARNESS</a>
+        <a href="#stage-eval">EVAL</a>
+        <a href="#stage-ops">OPS</a>
+      </div>
     <a href="#use-cases"><span>02</span><span data-en="Business" data-zh="业务">Business</span></a>
+      <div class="mobile-sub">
+        <a href="#agent-search">搜索</a>
+        <a href="#agent-rec">推荐</a>
+        <a href="#agent-ad">广告</a>
+        <a href="#agent-support">客服</a>
+        <a href="#agent-coding">编程</a>
+        <a href="#agent-data">数据</a>
+        <a href="#agent-trading">交易</a>
+        <a href="#agent-med">医疗</a>
+        <a href="#agent-video">视频</a>
+        <a href="#agent-embodied">具身</a>
+        <a href="#agent-edu">教育</a>
+        <a href="#agent-law">法律</a>
+      </div>
     <a href="#education"><span>03</span><span data-en="Education" data-zh="教育">Education</span></a>
+      <div class="mobile-sub">
+        <a href="#edu-hkust">港科大 · AI 硕士</a>
+        <a href="#edu-bjfu">北林 · 计算机本科</a>
+      </div>
     <a href="#work"><span>04</span><span data-en="Work" data-zh="工作">Work</span></a>
+      <div class="mobile-sub">
+        <a href="#work-xiaomi">小米 · RTL 后训练</a>
+        <a href="#work-hkust">港科大 · 三语 ASR</a>
+      </div>
     <a href="#projects"><span>05</span><span data-en="Projects" data-zh="项目">Projects</span></a>
+      <div class="mobile-sub">
+        <a href="#videoagent">VideoAgent</a>
+        <a href="#lmpool">LMPool</a>
+        <a href="#xiaomi">RTL 后训练</a>
+      </div>
     <a class="nav-ainews" href="https://0x0addc001.github.io/AINews/" target="_blank" rel="noreferrer"><span>06</span><span class="mobile-ainews-label"><svg class="ainews-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l2.35 7.85L22.2 12l-7.85 2.35L12 22.2l-2.35-7.85L1.8 12l7.85-2.35z"/></svg>AINews</span></a>
   </nav>
 
@@ -174,7 +262,7 @@
           <div class="system-canvas">
             <div class="workflow-diagram">
               <div class="workflow-lane">
-                <article class="workflow-stage">
+                <article class="workflow-stage" id="stage-data">
                   <div class="workflow-stage-head">
                     <span>01</span>
                     <p>DATA</p>
@@ -262,7 +350,7 @@
 
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
 
-                <article class="workflow-stage">
+                <article class="workflow-stage" id="stage-model">
                   <div class="workflow-stage-head">
                     <span>02</span>
                     <p>MODEL</p>
@@ -345,7 +433,7 @@
 
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
 
-                <article class="workflow-stage">
+                <article class="workflow-stage" id="stage-train">
                   <div class="workflow-stage-head">
                     <span>03</span>
                     <p>TRAIN</p>
@@ -447,7 +535,7 @@
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
                 <div class="workflow-row-arrow" aria-hidden="true"><span>←</span></div>
 
-                <article class="workflow-stage">
+                <article class="workflow-stage" id="stage-infer">
                   <div class="workflow-stage-head">
                     <span>04</span>
                     <p>INFER</p>
@@ -539,7 +627,7 @@
 
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
 
-                <article class="workflow-stage">
+                <article class="workflow-stage" id="stage-harness">
                   <div class="workflow-stage-head">
                     <span>05</span>
                     <p>HARNESS</p>
@@ -629,7 +717,7 @@
 
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
 
-                <article class="workflow-stage">
+                <article class="workflow-stage" id="stage-eval">
                   <div class="workflow-stage-head">
                     <span>06</span>
                     <p>EVAL</p>
@@ -716,7 +804,7 @@
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
                 <div class="workflow-row-arrow" aria-hidden="true"><span>←</span></div>
 
-                <article class="workflow-stage workflow-stage-ops">
+                <article class="workflow-stage workflow-stage-ops" id="stage-ops">
                   <div class="workflow-stage-head">
                     <span>07</span>
                     <p>OPS</p>
@@ -828,7 +916,7 @@
           </div>
           <div class="system-canvas business-canvas">
             <div class="usecase-grid">
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-search">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -858,7 +946,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-rec">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -888,7 +976,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-ad">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -918,7 +1006,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-support">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -948,7 +1036,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-coding">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -977,7 +1065,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-data">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1007,7 +1095,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-trading">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1036,7 +1124,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-med">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1066,7 +1154,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-video">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1095,7 +1183,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-embodied">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1123,7 +1211,7 @@
             <span data-en="simulation + fleet" data-zh="仿真 + 车队">simulation + fleet</span>
           </div>
         </article>
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-edu">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1151,7 +1239,7 @@
             <span data-en="tokens + human review" data-zh="token + 人工复核">tokens + human review</span>
           </div>
         </article>
-        <article class="usecase-card reveal">
+        <article class="usecase-card reveal" id="agent-law">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1201,7 +1289,7 @@
       </div>
 
       <div class="resume-entries">
-        <article class="resume-entry reveal">
+        <article class="resume-entry reveal" id="edu-hkust">
           <div class="resume-entry-date">2025 — 2027</div>
           <div class="resume-entry-main">
             <div class="resume-entry-tags">
@@ -1244,7 +1332,7 @@
           </div>
         </article>
 
-        <article class="resume-entry reveal">
+        <article class="resume-entry reveal" id="edu-bjfu">
           <div class="resume-entry-date">2021 — 2025</div>
           <div class="resume-entry-main">
             <div class="resume-entry-tags">
@@ -1329,7 +1417,7 @@
       </div>
 
       <div class="resume-entries">
-        <article class="resume-entry reveal">
+        <article class="resume-entry reveal" id="work-xiaomi">
           <div class="resume-entry-date">2026.07 — 2026.10</div>
           <div class="resume-entry-main">
             <div class="resume-entry-tags">
@@ -1364,7 +1452,7 @@
           </div>
         </article>
 
-        <article class="resume-entry reveal">
+        <article class="resume-entry reveal" id="work-hkust">
           <div class="resume-entry-date">2026.01 — 2026.04</div>
           <div class="resume-entry-main">
             <div class="resume-entry-tags">
