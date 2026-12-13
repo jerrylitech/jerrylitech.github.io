@@ -1271,6 +1271,7 @@ html[lang="en"] .hero-title > span:first-child {
 
 .hero.has-marquee-tags .hero-tags {
   z-index: 4;
+  overflow: hidden;
   grid-row: 1;
   align-self: end;
   align-content: space-between;
