@@ -3,7 +3,7 @@ main = "chat-worker.js"
 compatibility_date = "2026-10-30"
 
 [vars]
-ALLOWED_ORIGIN = "https://0x0addc001.github.io"
+ALLOWED_ORIGIN = "https://jerrylitech.github.io"
 OWNER_EMAIL = "jl.li@connect.ust.hk"
 MAIL_FROM = "Orchestrator <onboarding@resend.dev>"
 DEEPSEEK_MODEL = "deepseek-flash"

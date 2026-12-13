@@ -86,7 +86,7 @@
     window.addEventListener("resize", syncBandHeight);
   }
 
-  const REPO_OWNER = "0x0addc001";
+  const REPO_OWNER = "jerrylitech";
 
   function buildProjectLink(href, className, label, ariaLabel) {
     const link = document.createElement("a");

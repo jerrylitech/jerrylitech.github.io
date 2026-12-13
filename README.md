@@ -1,8 +1,8 @@
-# 0x0addc001.github.io
+# jerrylitech.github.io
 
 > A portfolio that ships an agent, not a brochure. **One control plane, many owners.**
 
-This repo is my personal site ([0x0addc001.github.io](https://0x0addc001.github.io/)) and the
+This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and the
 **Orchestrator** that fronts it. The page holds the map of everything I work on — 7 engineering
 stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
 glossary — and the Orchestrator routes a visitor's question to the right part of that map instead
@@ -103,32 +103,32 @@ Design rules:
 
 ## The projects this site fronts
 
-- **Engineering stage agents** — [AgentDataAgent](https://github.com/0x0addc001/AgentDataAgent),
-  [AgentModelAgent](https://github.com/0x0addc001/AgentModelAgent),
-  [AgentTrainAgent](https://github.com/0x0addc001/AgentTrainAgent),
-  [AgentInferAgent](https://github.com/0x0addc001/AgentInferAgent),
-  [AgentHarnessAgent](https://github.com/0x0addc001/AgentHarnessAgent),
-  [AgentEvalAgent](https://github.com/0x0addc001/AgentEvalAgent),
-  [AgentOpsAgent](https://github.com/0x0addc001/AgentOpsAgent)
-- **Big loops** — [RSIAgent](https://github.com/0x0addc001/RSIAgent),
-  [AGIAgent](https://github.com/0x0addc001/AGIAgent)
-- **Business agents** — [SearchAgent](https://github.com/0x0addc001/SearchAgent),
-  [RecAgent](https://github.com/0x0addc001/RecAgent),
-  [AdAgent](https://github.com/0x0addc001/AdAgent),
-  [SupportAgent](https://github.com/0x0addc001/SupportAgent),
-  [CodingAgent](https://github.com/0x0addc001/CodingAgent),
-  [DataAgent](https://github.com/0x0addc001/DataAgent),
-  [TradingAgent](https://github.com/0x0addc001/TradingAgent),
-  [MedAgent](https://github.com/0x0addc001/MedAgent),
-  [VideoAgent](https://github.com/0x0addc001/VideoAgent),
-  [EmbodiedAgent](https://github.com/0x0addc001/EmbodiedAgent),
-  [EduAgent](https://github.com/0x0addc001/EduAgent),
-  [LawAgent](https://github.com/0x0addc001/LawAgent)
+- **Engineering stage agents** — [AgentDataAgent](https://github.com/jerrylitech/AgentDataAgent),
+  [AgentModelAgent](https://github.com/jerrylitech/AgentModelAgent),
+  [AgentTrainAgent](https://github.com/jerrylitech/AgentTrainAgent),
+  [AgentInferAgent](https://github.com/jerrylitech/AgentInferAgent),
+  [AgentHarnessAgent](https://github.com/jerrylitech/AgentHarnessAgent),
+  [AgentEvalAgent](https://github.com/jerrylitech/AgentEvalAgent),
+  [AgentOpsAgent](https://github.com/jerrylitech/AgentOpsAgent)
+- **Big loops** — [RSIAgent](https://github.com/jerrylitech/RSIAgent),
+  [AGIAgent](https://github.com/jerrylitech/AGIAgent)
+- **Business agents** — [SearchAgent](https://github.com/jerrylitech/SearchAgent),
+  [RecAgent](https://github.com/jerrylitech/RecAgent),
+  [AdAgent](https://github.com/jerrylitech/AdAgent),
+  [SupportAgent](https://github.com/jerrylitech/SupportAgent),
+  [CodingAgent](https://github.com/jerrylitech/CodingAgent),
+  [DataAgent](https://github.com/jerrylitech/DataAgent),
+  [TradingAgent](https://github.com/jerrylitech/TradingAgent),
+  [MedAgent](https://github.com/jerrylitech/MedAgent),
+  [VideoAgent](https://github.com/jerrylitech/VideoAgent),
+  [EmbodiedAgent](https://github.com/jerrylitech/EmbodiedAgent),
+  [EduAgent](https://github.com/jerrylitech/EduAgent),
+  [LawAgent](https://github.com/jerrylitech/LawAgent)
 
 ## Run it locally
 
 ```bash
-cd 0x0addc001.github.io
+cd jerrylitech.github.io
 python3 -m http.server 8080      # no build step, no dependencies
 # open http://localhost:8080
 ```
