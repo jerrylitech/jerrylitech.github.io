@@ -4,7 +4,7 @@
 
 This repo is my personal site ([0x0addc001.github.io](https://0x0addc001.github.io/)) and the
 **Orchestrator** that fronts it. The page holds the map of everything I work on — 7 engineering
-stage agents, 13 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
+stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
 glossary — and the Orchestrator routes a visitor's question to the right part of that map instead
 of trying to answer everything itself.
 
@@ -123,7 +123,6 @@ Design rules:
   [VideoAgent](https://github.com/0x0addc001/VideoAgent),
   [EmbodiedAgent](https://github.com/0x0addc001/EmbodiedAgent),
   [EduAgent](https://github.com/0x0addc001/EduAgent),
-  [GovAgent](https://github.com/0x0addc001/GovAgent),
   [LawAgent](https://github.com/0x0addc001/LawAgent)
 
 ## Run it locally
