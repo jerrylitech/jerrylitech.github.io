@@ -2,7 +2,7 @@
 
 > A portfolio that ships an agent, not a brochure. **One control plane, many owners.**
 
-This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and my personal agent
+This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and personal agent
 (**JerryAgent**). The page holds the map of everything I work on — 7 engineering
 stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
 glossary — and **JerryAgent** routes your question to the right part of that map instead
@@ -52,17 +52,7 @@ Design rules:
 | 5. Escalate | Hand off to the fallback human (Jerry) | `POST /handoff` |
 | 6. Trace (next) | Log routing decisions, build an eval set | roadmap |
 
-### Why JerryAgent instead of one big prompt
-
-| Concern | One big prompt | JerryAgent |
-|---|---|---|
-| Context budget | 20 projects → truncated | route, then load what matters |
-| Ownership | one author must know everything | each project owns its page and numbers |
-| Latency / cost | long prompt every turn | short, targeted context |
-| Extensibility | edit the prompt | add a card, done |
-| Trust | answers blur together | answers trace to a section |
-
-### Decisions and their costs
+### Decisions
 
 | Decision | Why | Cost |
 |---|---|---|
@@ -72,7 +62,7 @@ Design rules:
 | Last-8-turns memory | simple, predictable | no long-term session state |
 | `deepseek-flash` at temp 0.25 | cheap, fast, stable tone | less creative phrasing |
 
-### Current limits (honest)
+### Limitations
 
 - Routing is **context selection + links**, not real subagent dispatch.
 - No rate limiting on the public endpoint; production needs Turnstile + a token budget.
