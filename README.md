@@ -3,7 +3,7 @@
 > A portfolio that ships an agent, not a brochure. **One control plane, many owners.**
 
 This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and **JerryAgent**
-(the orchestrator that fronts it). The page holds the map of everything I work on — 7 engineering
+(the agent that fronts it). The page holds the map of everything I work on — 7 engineering
 stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
 glossary — and **JerryAgent** routes a visitor's question to the right part of that map instead
 of trying to answer everything itself.
@@ -52,7 +52,7 @@ Design rules:
 | 5. Escalate | Hand off to the fallback human (Jerry) | `POST /handoff` |
 | 6. Trace (next) | Log routing decisions, build an eval set | roadmap |
 
-### Why an orchestrator instead of one big prompt
+### Why JerryAgent instead of one big prompt
 
 | Concern | One big prompt | JerryAgent |
 |---|---|---|
