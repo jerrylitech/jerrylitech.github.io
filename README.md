@@ -2,10 +2,10 @@
 
 > A portfolio that ships an agent, not a brochure. **One control plane, many owners.**
 
-This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and **JerryAgent**
-(the agent that fronts it). The page holds the map of everything I work on — 7 engineering
+This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and my personal agent
+(**JerryAgent**). The page holds the map of everything I work on — 7 engineering
 stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
-glossary — and **JerryAgent** routes a visitor's question to the right part of that map instead
+glossary — and **JerryAgent** routes your question to the right part of that map instead
 of trying to answer everything itself.
 
 ## JerryAgent
@@ -19,7 +19,7 @@ of trying to answer everything itself.
 5. **Escalates.** Out of scope, or the visitor asks for a human → hand off — *to my subagent,
    Jerry :D*
 
-### Architecture (today)
+### Architecture
 
 ```
 Browser  (static HTML/CSS/JS, no framework, no build step)
@@ -41,7 +41,7 @@ Design rules:
 - **Failure is a designed state.** Worker down → context-only mode + `mailto:` fallback; the site
   never whitescreens because a model is unavailable.
 
-### The orchestration loop
+### Loop
 
 | Step | What happens | Where |
 |---|---|---|
