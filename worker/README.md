@@ -1,10 +1,10 @@
-# Orchestrator Worker
+# JerryAgent Worker
 
-This Cloudflare Worker is the control plane of the portfolio Orchestrator: it keeps the DeepSeek
+This Cloudflare Worker is the control plane of **JerryAgent**: it keeps the DeepSeek
 and Resend credentials off the public GitHub Pages site, assembles the page context, and exposes
 the two endpoints the front end talks to (`/chat`, `/handoff`).
 
-The product story — how the Orchestrator routes a visitor to the right project — lives in
+The product story — how JerryAgent routes a visitor to the right project — lives in
 [`../README.md`](../README.md).
 
 ## Setup

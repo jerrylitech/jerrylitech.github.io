@@ -2,13 +2,13 @@
 
 > A portfolio that ships an agent, not a brochure. **One control plane, many owners.**
 
-This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and the
-**Orchestrator** that fronts it. The page holds the map of everything I work on — 7 engineering
+This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and **JerryAgent**
+(the orchestrator that fronts it). The page holds the map of everything I work on — 7 engineering
 stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
-glossary — and the Orchestrator routes a visitor's question to the right part of that map instead
+glossary — and **JerryAgent** routes a visitor's question to the right part of that map instead
 of trying to answer everything itself.
 
-## The Orchestrator
+## JerryAgent
 
 1. **Holds the map.** The page is the world model: every project has a card, a page and a repo.
 2. **Routes, not merges.** KV cache → LMPool. Approval gates → VideoAgent. Hiring questions → the
@@ -54,7 +54,7 @@ Design rules:
 
 ### Why an orchestrator instead of one big prompt
 
-| Concern | One big prompt | Orchestrator |
+| Concern | One big prompt | JerryAgent |
 |---|---|---|
 | Context budget | 20 projects → truncated | route, then load what matters |
 | Ownership | one author must know everything | each project owns its page and numbers |
@@ -81,7 +81,7 @@ Design rules:
 
 ### Roadmap
 
-1. **Capability cards** — each project exposes JSON describing what it can answer; the Orchestrator
+1. **Capability cards** — each project exposes JSON describing what it can answer; JerryAgent
    loads only the matching ones.
 2. **Real dispatch** — subagents with tools: repo stats, live demo endpoints, experiment numbers.
 3. **Traces + eval** — a golden set of ~50 visitor questions, routing accuracy as a metric.
@@ -96,7 +96,7 @@ Design rules:
 | `script.js` | i18n, theme, reveal animations, scroll spy |
 | `glossary.js` | 450+ bilingual term definitions powering the term modal |
 | `explode.js` | the exploded-view map for RSIAgent / AGIAgent / every stage and business agent |
-| `chat.js` / `chat-config.js` | Orchestrator chat widget |
+| `chat.js` / `chat-config.js` | JerryAgent chat widget |
 | `worker/` | the Cloudflare Worker control plane (`/chat`, `/handoff`) |
 | `cv/` | CV LaTeX sources and compiled PDFs |
 | `assets/` | images, portraits, diagrams |
@@ -138,7 +138,7 @@ The chat needs the Worker; without it the page stays in context-only mode.
 ## Deploy
 
 - **Site** — push to `main`; GitHub Actions uploads the repo and deploys Pages.
-- **Orchestrator** — `cd worker && npx wrangler deploy` (secrets: `DEEPSEEK_API_KEY`,
+- **JerryAgent** — `cd worker && npx wrangler deploy` (secrets: `DEEPSEEK_API_KEY`,
   `RESEND_API_KEY`; set `apiBaseUrl` in `chat-config.js` and `ALLOWED_ORIGIN` in `wrangler.toml`).
 
 ---
