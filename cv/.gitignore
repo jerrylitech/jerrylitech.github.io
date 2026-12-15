@@ -1,5 +1,5 @@
 # LaTeX build artifacts. The PDFs are tracked on purpose: they are the
-# published CV files that the homepage links to.
+# published CV files that the website links to.
 *.aux
 *.log
 *.out

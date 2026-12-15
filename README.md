@@ -2,7 +2,7 @@
 
 > A portfolio that ships an agent, not a brochure. **One control plane, many owners.**
 
-This repo is my personal site ([jerrylitech.github.io](https://jerrylitech.github.io/)) and personal agent
+This repo is my personal website ([jerrylitech.github.io](https://jerrylitech.github.io/)) and personal agent
 (**JerryAgent**). The page holds the map of everything I work on — 7 engineering
 stage agents, 12 business agents, 3 shipped case studies, 2 big-loop agents and a 450+ term
 glossary — and **JerryAgent** routes your question to the right part of that map instead
@@ -38,7 +38,7 @@ Design rules:
 - **The registry lives in the content.** Adding project #21 is a card + a page + a repo — no
   backend change, no service redeploy.
 - **Secrets never touch the browser.** Keys are Worker secrets; the front end only knows a URL.
-- **Failure is a designed state.** Worker down → context-only mode + `mailto:` fallback; the site
+- **Failure is a designed state.** Worker down → context-only mode + `mailto:` fallback; the website
   never whitescreens because a model is unavailable.
 
 ### Loop
@@ -91,7 +91,7 @@ Design rules:
 | `cv/` | CV LaTeX sources and compiled PDFs |
 | `assets/` | images, portraits, diagrams |
 
-## The projects this site fronts
+## The projects this website fronts
 
 - **Engineering stage agents** — [AgentDataAgent](https://github.com/jerrylitech/AgentDataAgent),
   [AgentModelAgent](https://github.com/jerrylitech/AgentModelAgent),
@@ -127,7 +127,7 @@ The chat needs the Worker; without it the page stays in context-only mode.
 
 ## Deploy
 
-- **Site** — push to `main`; GitHub Actions uploads the repo and deploys Pages.
+- **Website** — push to `main`; GitHub Actions uploads the repo and deploys Pages.
 - **JerryAgent** — `cd worker && npx wrangler deploy` (secrets: `DEEPSEEK_API_KEY`,
   `RESEND_API_KEY`; set `apiBaseUrl` in `chat-config.js` and `ALLOWED_ORIGIN` in `wrangler.toml`).
 
