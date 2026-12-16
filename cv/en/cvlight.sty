@@ -1,0 +1,169 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cvlight}[2026/12/16 Lite one-page CV theme]
+% Lite redesign: white paper, editorial serif body, sans heads, monospace
+% date rail, syntax-highlight keyword colors, single-page full-bleed density.
+% The canonical CV lives in cv/en and cv/zh; this file never ships to the site.
+
+%====================
+% LANGUAGE OPTION
+%====================
+\newif\ifcvzh
+\DeclareOption{zh}{\cvzhtrue}
+\ProcessOptions\relax
+
+%====================
+% FONTS
+%====================
+\RequirePackage{fontspec}
+\setmainfont{Charter}
+\newfontfamily\monofont{Menlo}
+\ifcvzh
+  \RequirePackage{xeCJK}
+  \setCJKmainfont{Songti SC}[BoldFont={Songti SC Bold}]
+  \newfontfamily\headfont{PingFang SC}[BoldFont={PingFang SC Semibold}]
+  \xeCJKsetup{CheckSingle=true}
+\else
+  \newfontfamily\headfont{Avenir Next}
+\fi
+
+%====================
+% PALETTE: paper + ink + syntax hues
+%====================
+\RequirePackage{xcolor}
+\definecolor{cvink}{HTML}{1A1D21}
+\definecolor{cvmuted}{HTML}{5C6670}
+\definecolor{cvrule}{HTML}{DDE3E8}
+\definecolor{cvblue}{HTML}{1D5BD8}   % structure: orgs, links, markers
+\definecolor{cvkw}{HTML}{0033B3}     % keywords: algorithms, paradigms
+\definecolor{cvstr}{HTML}{0A7A33}    % constants: model names
+\definecolor{cvnum}{HTML}{D6336C}    % numbers: metrics and measured outcomes
+\color{cvink}
+
+%====================
+% PAGE: one page, content fills the sheet
+%====================
+\RequirePackage[letterpaper,margin=0.62in,top=0.55in,bottom=0.5in,
+  headheight=14pt,headsep=6pt,footskip=18pt]{geometry}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\pagestyle{empty}
+
+%====================
+% DENSITY: per-language tuning so both fill exactly one page
+%====================
+\newlength{\cvsecgap}\newlength{\cventrygap}\newlength{\cvbulgap}
+\newlength{\cvrowgap}\newlength{\cvskillgap}
+\newlength{\cvrulea}\newlength{\cvruleb}
+\ifcvzh
+  \AtBeginDocument{\fontsize{9.7}{12.0}\selectfont}
+  \setlength{\cvsecgap}{10pt}\setlength{\cventrygap}{6pt}
+  \setlength{\cvbulgap}{2.0pt}\setlength{\cvrowgap}{1.4pt}
+  \setlength{\cvskillgap}{3.5pt}
+  \setlength{\cvrulea}{3pt}\setlength{\cvruleb}{4.5pt}
+\else
+  \AtBeginDocument{\fontsize{9.5}{11.6}\selectfont}
+  \setlength{\cvsecgap}{8pt}\setlength{\cventrygap}{5pt}
+  \setlength{\cvbulgap}{1.5pt}\setlength{\cvrowgap}{1pt}
+  \setlength{\cvskillgap}{2.5pt}
+  \setlength{\cvrulea}{2.5pt}\setlength{\cvruleb}{3.5pt}
+\fi
+
+%====================
+% LINKS
+%====================
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=cvblue,linkcolor=cvblue}
+\urlstyle{same}
+\newcommand{\cvlink}[2]{\href{#1}{#2}}
+
+%====================
+% INLINE EMPHASIS: syntax classes, color only
+%====================
+\newcommand{\kw}[1]{\textcolor{cvkw}{\bfseries #1}}
+\newcommand{\md}[1]{\textcolor{cvstr}{\bfseries #1}}
+\newcommand{\hl}[1]{\textcolor{cvnum}{\bfseries #1}}
+\newcommand{\mono}[1]{{\monofont #1}}
+
+%====================
+% HEADER
+%====================
+\newcommand{\cvheader}[2]{%
+  \noindent{\headfont\bfseries\fontsize{24}{28}\selectfont #1}\\[9pt]
+  {\color{cvmuted}\fontsize{10}{13}\selectfont #2}\par
+  \vspace{5pt}
+  {\fontsize{8.5}{11}\selectfont
+    \ifcvzh 电话\else Phone\fi\ \cvlink{tel:\phone}{\mono{\phone}}\quad
+    \ifcvzh 邮箱\else Email\fi\ \cvlink{mailto:\email}{\email}\quad
+    \ifcvzh 主页\else Website\fi\ \cvlink{https://\website}{\website}\quad
+    LinkedIn\ \cvlink{https://www.linkedin.com/in/jerrylitech/}{jerrylitech}\par}
+  \vspace{5pt}
+  {\color{cvrule}\hrule height 0.5pt}
+}
+
+%====================
+% SECTION: title only, rule below
+%====================
+\RequirePackage{needspace}
+\newcommand{\cvsection}[1]{%
+  \Needspace{8\baselineskip}%
+  \par\vspace{\cvsecgap}%
+  \noindent
+  {\headfont\bfseries\fontsize{12.5}{14.5}\selectfont #1}\par
+  \vspace{\cvrulea}{\color{cvrule}\hrule height 0.6pt}\vspace{\cvruleb}%
+}
+
+%====================
+% ENTRY: date rail + content column (unbreakable)
+%====================
+\newlength{\railw}\setlength{\railw}{2.6cm}
+\newenvironment{cventry}[4]{%
+  \Needspace{6\baselineskip}%
+  \par\vspace{\cventrygap}%
+  \noindent
+  \begin{minipage}[t]{\railw}
+    \monofont\fontsize{8}{10.5}\selectfont\color{cvmuted}#1
+  \end{minipage}\hspace{0.4cm}%
+  \begin{minipage}[t]{\dimexpr\linewidth-\railw-0.4cm\relax}
+    {\headfont\bfseries\fontsize{10.5}{12.5}\selectfont #2}\\[1pt]
+    {\color{cvblue}\bfseries\fontsize{9.5}{12}\selectfont #3}%
+    \ifx&#4&\else{\color{cvmuted}\fontsize{9}{12}\selectfont\ / #4}\fi
+    \par\vspace{2pt}
+}{%
+  \end{minipage}\par
+}
+
+%====================
+% BULLETS / ROWS: standard square markers, shared hanging indent
+%====================
+\newcommand{\cvmarker}{\makebox[1.4em][l]{\textcolor{cvblue}{\rule[-0.1ex]{0.4em}{0.4em}}}}
+\newcommand{\cvbullet}[2]{%
+  \par\vspace{\cvbulgap}%
+  \hangindent=1.4em\hangafter=1
+  \noindent\cvmarker
+  \textbf{#1: }#2\par
+}
+\newcommand{\cvrow}[2]{%
+  \par\vspace{\cvrowgap}%
+  \hangindent=1.4em\hangafter=1
+  \noindent\cvmarker
+  \textbf{#1: }#2\par
+}
+\newcommand{\cvskill}[2]{%
+  \par\vspace{\cvskillgap}%
+  \noindent
+  \begin{minipage}[t]{\railw}
+    \headfont\bfseries\fontsize{9}{11.5}\selectfont #1
+  \end{minipage}\hspace{0.4cm}%
+  \begin{minipage}[t]{\dimexpr\linewidth-\railw-0.4cm\relax}
+    #2
+  \end{minipage}\par
+}
+
+%====================
+% SUBFILES
+%====================
+\RequirePackage{import}
