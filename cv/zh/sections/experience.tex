@@ -3,7 +3,7 @@
 \begin{cventry}{2026.07 - 2026.10}{机器学习工程师实习}{\cvlink{https://www.mi.com/}{小米科技}}{代码模型后训练}
 \cvbullet{数据}{\md{GLM5.3} 合成规格/轨迹/代码/测试, 经抽取, 去重, 规范化, 长度过滤, 自等价验证构建 SFT, RL 数据集; 自建数据看板跟踪产量与质量.}
 \cvbullet{模型}{基座选型 \md{Qwen2.5-Coder}: 长上下文位置编码扩展, FIM 与仓库级文件分隔符特殊 Token, 5.5T token 代码混合预训练.}
-\cvbullet{训练}{\tl{ms-swift} + \tl{verl} 完成 Rejection-sampled \kw{SFT}(Full-Parameter/LoRA) 与 \kw{RLVR}(GRPO/DAPO); 设计代码 Verifier, 对比 reward 结构(语法/功能/性能)与计算(加权/二值/线性).}
+\cvbullet{训练}{\tl{ms-swift} + \tl{verl} 完成 Rejection-sampled \kw{SFT}(Full-Parameter/LoRA) 与 \kw{RL} \mbox{with Verifiable Reward}(GRPO/DAPO); 设计代码 Verifier, 对比 reward 结构(语法/功能/性能)与计算(加权/二值/线性).}
 \cvbullet{推理}{\tl{vLLM} 服务 sampling 与评测, 提升吞吐.}
 \cvbullet{Harness}{训推 sampling 与 sandbox 编译/仿真解耦; 统一工具调用与返回接口.}
 \cvbullet{评测}{业务+社区 Benchmark 以 \hl{pass@k} 对比基座/后训练/商业模型, 归因 reward hacking 与 overfitting.}
