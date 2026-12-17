@@ -12,8 +12,8 @@ LinkedIn: jerrylitech
 教育经历
 2025.09 - 2027.01 | 人工智能理学硕士 | 香港科技大学 (QS33) | 工学院
 - 机器学习算法: 机器学习, 深度学习, 强化学习, 计算机视觉, 自然语言处理, 大语言模型
-- 机器学习应用: 生成式软件工程
 - 机器学习系统: 训练系统, 推理系统
+- 机器学习应用: 生成式软件工程
 2021.09 - 2025.06 | 计算机科学与技术工学学士 | 北京林业大学 (211) | 信息学院, 人工智能学院
 - 数学: 微积分, 线性代数, 概率论与数理统计, 离散数学
 - 编程: C, C++, Java, Python
@@ -60,8 +60,8 @@ LinkedIn: jerrylitech
 Education
 2025.09 - 2027.01 | Master of Science in Artificial Intelligence | The Hong Kong University of Science and Technology | School of Engineering
 - ML Algorithms: Machine Learning, Deep Learning, Reinforcement Learning, Computer Vision, Natural Language Processing, Large Language Models
-- ML Applications: Generative Software Engineering
 - ML Systems: Training Systems, Inference Systems
+- ML Applications: Generative Software Engineering
 2021.09 - 2025.06 | Bachelor of Engineering in Computer Science and Technology | Beijing Forestry University | School of Information Science, School of Artificial Intelligence
 - Math: Calculus, Linear Algebra, Probability and Statistics, Discrete Mathematics
 - Coding: C, C++, Java, Python Programming
