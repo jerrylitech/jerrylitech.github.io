@@ -3,7 +3,7 @@
 \begin{cventry}{2026.07 - 2026.10}{Machine Learning Engineer Intern}{\cvlink{https://www.mi.com/}{Shanghai Xiaomi Technology}}{Code-model post-training}
 \cvbullet{Data}{\md{GLM5.3} synthesizes specs/traces/code/tests; extraction, dedup, normalization, length filtering, self-equivalence verification yield SFT/RL sets; kanban tracks volume and quality.}
 \cvbullet{Model}{Base selected: \md{Qwen2.5-Coder}, with long-context position-encoding extension, code-specific special tokens (FIM, repo-level file separators), and 5.5T-token code-mixed pretraining.}
-\cvbullet{Training}{Rejection-sampled \kw{SFT} (Full-Parameter/LoRA) + \kw{RL} \mbox{with Verifiable Reward} (GRPO/DAPO) on \tl{ms-swift} + \tl{verl}; designed code Verifiers; compared reward structures (syntax/function/performance) and computation (weighted/binary/linear).}
+\cvbullet{Training}{Rejection-sampled \kw{SFT} (Full-Parameter/LoRA) + \kw{RL} \mbox{with Verifiable Reward} (GRPO/DAPO) on \tl{ms-swift} + \tl{verl}; designed automated-test code Verifiers; compared reward structures (syntax/function/performance) and computation (weighted/binary/linear).}
 \cvbullet{Inference}{\tl{vLLM} serves sampling and eval at higher throughput.}
 \cvbullet{Harness}{Decoupled sampling from sandbox compile/sim; standardized tool-call/return APIs.}
 \cvbullet{Evaluation}{Business + community Benchmarks by \hl{pass@k} across base/post-trained/commercial models; attributed reward hacking and overfitting.}
