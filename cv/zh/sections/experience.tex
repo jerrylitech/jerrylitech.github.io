@@ -5,7 +5,7 @@
 \cvbullet{模型}{基座选型 \md{Qwen2.5-Coder}: 长上下文位置编码扩展, FIM 与仓库级文件分隔符特殊 Token, 5.5T token 代码混合预训练.}
 \cvbullet{训练}{\tl{ms-swift} + \tl{verl} 完成 Rejection-sampled \kw{SFT}(Full-Parameter/LoRA) 与 \kw{RL} \mbox{with Verifiable Reward}(GRPO/DAPO); 设计代码 Verifier, 对比 reward 结构(语法/功能/性能)与计算(加权/二值/线性).}
 \cvbullet{推理}{\tl{vLLM} 服务 sampling 与评测, 提升吞吐.}
-\cvbullet{Harness}{训推 sampling 与 sandbox 编译/仿真解耦; 统一工具调用与返回接口.}
+\cvbullet{Harness}{训推 sampling 与 sandbox 编译/仿真解耦; 标准化工具调用与返回接口.}
 \cvbullet{评测}{业务+社区 Benchmark 以 \hl{pass@k} 对比基座/后训练/商业模型, 归因 reward hacking 与 overfitting.}
 \cvbullet{运维}{收集工程师反馈与 bad case, 回流数据规范与训练配置.}
 \end{cventry}
