@@ -62,6 +62,7 @@
           <a href="#agent-ad" data-en="Advertising" data-zh="广告">Advertising</a>
           <a href="#agent-support" data-en="Customer Support" data-zh="客服">Customer Support</a>
           <a href="#agent-coding" data-en="Coding" data-zh="编程">Coding</a>
+          <a href="#agent-chip" data-en="Chip" data-zh="芯片">Chip</a>
           <a href="#agent-data" data-en="Data" data-zh="数据">Data</a>
           <a href="#agent-trading" data-en="Trading" data-zh="交易">Trading</a>
           <a href="#agent-med" data-en="Medical" data-zh="医疗">Medical</a>
@@ -91,9 +92,9 @@
       <div class="nav-item">
         <a class="nav-link" href="#projects" data-en="Projects" data-zh="项目">Projects<i class="nav-caret" aria-hidden="true"></i></a>
         <div class="nav-menu">
+          <a href="#chipagent">ChipAgent</a>
           <a href="#videoagent">VideoAgent</a>
-          <a href="#lmpool">LMPool</a>
-          <a href="#xiaomi" data-en="RTL post-training" data-zh="RTL 后训练">RTL post-training</a>
+          <!-- Temporarily hidden: <a href="#chipagent-oss">ChipAgent (OSS)</a> <a href="#lmpool">LMPool</a> -->
         </div>
       </div>
 
@@ -146,6 +147,7 @@
         <a href="#agent-ad">广告</a>
         <a href="#agent-support">客服</a>
         <a href="#agent-coding">编程</a>
+        <a href="#agent-chip">芯片</a>
         <a href="#agent-data">数据</a>
         <a href="#agent-trading">交易</a>
         <a href="#agent-med">医疗</a>
@@ -166,9 +168,9 @@
       </div>
     <a href="#projects"><span>05</span><span data-en="Projects" data-zh="项目">Projects</span></a>
       <div class="mobile-sub">
+        <a href="#chipagent">ChipAgent</a>
         <a href="#videoagent">VideoAgent</a>
-        <a href="#lmpool">LMPool</a>
-        <a href="#xiaomi">RTL 后训练</a>
+        <!-- Temporarily hidden: <a href="#chipagent-oss">ChipAgent (OSS)</a> <a href="#lmpool">LMPool</a> -->
       </div>
     <a class="nav-ainews" href="https://jerrylitech.github.io/AINews/" target="_blank" rel="noreferrer"><span>06</span><span class="mobile-ainews-label"><svg class="ainews-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l2.35 7.85L22.2 12l-7.85 2.35L12 22.2l-2.35-7.85L1.8 12l7.85-2.35z"/></svg>AINews</span></a>
   </nav>
@@ -1065,6 +1067,35 @@
           </div>
         </article>
 
+        <article class="usecase-card reveal" id="agent-chip">
+          <div class="usecase-meta">
+            <div class="usecase-meta-row">
+              <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
+              <span class="usecase-meta-tag" data-en="SEMICONDUCTOR" data-zh="半导体">SEMICONDUCTOR</span>
+              <span class="usecase-meta-tag" data-en="EDA" data-zh="EDA">EDA</span>
+            </div>
+            <div class="usecase-meta-row">
+              <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
+              <span class="usecase-meta-tag" data-en="CHIP DESIGN" data-zh="芯片设计">CHIP DESIGN</span>
+            </div>
+          </div>
+          <h3 data-project-url="https://jerrylitech.github.io/ChipAgent/" data-en="Chip Agent" data-zh="芯片 Agent">Chip Agent</h3>
+          <p data-en="Turn open RTL corpora into verified code models with a fully open-source, reproducible post-training pipeline." data-zh="用全开源、可复现的后训练管线，把开放 RTL 语料变成经过验证的代码模型。">Turn open RTL corpora into verified code models with a fully open-source, reproducible post-training pipeline.</p>
+          <ol class="usecase-flow">
+            <li><span class="usecase-stage">DATA</span><p data-en="Open RTL corpora, specs, testbenches; Ray Data funnel" data-zh="开放 RTL 语料、规范、测试平台；Ray Data 漏斗">Open RTL corpora, specs, testbenches; Ray Data funnel</p></li>
+            <li><span class="usecase-stage">MODEL</span><p data-en="MiMo-V2.6 Flash / Pro, MIT open weights" data-zh="MiMo-V2.6 Flash / Pro，MIT 开源权重">MiMo-V2.6 Flash / Pro, MIT open weights</p></li>
+            <li><span class="usecase-stage">TRAIN</span><p data-en="verl SFT / RFT / OPD / GRPO, progressive dense rewards" data-zh="verl SFT / RFT / OPD / GRPO，递进稠密奖励">verl SFT / RFT / OPD / GRPO, progressive dense rewards</p></li>
+            <li><span class="usecase-stage">INFER</span><p data-en="vLLM TP / PP / DP + expert parallel" data-zh="vLLM TP / PP / DP + 专家并行">vLLM TP / PP / DP + expert parallel</p></li>
+            <li><span class="usecase-stage">HARNESS</span><p data-en="Docker EDA sandbox, Icarus + Verilator dual sim" data-zh="Docker EDA 沙盒，Icarus + Verilator 双仿真">Docker EDA sandbox, Icarus + Verilator dual sim</p></li>
+            <li><span class="usecase-stage">EVAL</span><p data-en="VerilogEval / RTLLM / CVDP pass@k + regression gate" data-zh="VerilogEval / RTLLM / CVDP pass@k + 回归门">VerilogEval / RTLLM / CVDP pass@k + regression gate</p></li>
+            <li><span class="usecase-stage">OPS</span><p data-en="OTel + Prometheus + Grafana, release gates, bad-case mining" data-zh="OTel + Prometheus + Grafana，发布门与坏例挖掘">OTel + Prometheus + Grafana, release gates, bad-case mining</p></li>
+          </ol>
+          <div class="usecase-cost">
+            <span data-en="COST" data-zh="成本">COST</span>
+            <span data-en="GPU + simulation walltime" data-zh="GPU + 仿真墙钟">GPU + simulation walltime</span>
+          </div>
+        </article>
+
         <article class="usecase-card reveal" id="agent-data">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
@@ -1489,16 +1520,149 @@
     <section class="work-section project-dossier-section section-shell" id="projects" data-nav-target="#projects">
       <div class="section-heading project-dossier-heading reveal">
         <span class="section-index">05 / <span data-en="PROJECTS" data-zh="项目">PROJECTS</span></span>
-        <h2 data-en="Projects: HARNESS + TRAIN + INFER" data-zh="项目：Harness + 训练 + 推理">Projects: HARNESS + TRAIN + INFER</h2>
-        <p data-en="Built an Agent application, a verifiable-reward post-training pipeline, and a multi-GPU inference serving system. Each project presents the core problem, my work, key technical decisions, and verifiable evidence." data-zh="做过 Agent 应用、可验证奖励的后训练与多 GPU 推理服务系统。每个项目直接呈现核心问题、我的职责、关键技术决策与可核验证据。">
-          Built an Agent application, a verifiable-reward post-training pipeline, and a multi-GPU inference serving system. Each project presents the core problem, my work, key technical decisions, and verifiable evidence.
+        <h2 data-en="Projects: HARNESS + TRAIN" data-zh="项目：Harness + 训练">Projects: HARNESS + TRAIN</h2>
+        <p data-en="Built an Agent application and a verifiable-reward post-training pipeline. Each project presents the core problem, my work, key technical decisions, and verifiable evidence." data-zh="做过 Agent 应用与可验证奖励的后训练。每个项目直接呈现核心问题、我的职责、关键技术决策与可核验证据。">
+          Built an Agent application and a verifiable-reward post-training pipeline. Each project presents the core problem, my work, key technical decisions, and verifiable evidence.
         </p>
       </div>
 
       <div class="project-dossier-list">
-        <article class="project-dossier reveal" id="videoagent" data-index="01">
+        <article class="project-dossier reveal" id="chipagent" data-index="01">
           <header class="project-dossier-head">
             <span class="work-number">01</span>
+            <span class="work-type" data-en="TRAIN" data-zh="训练">TRAIN</span>
+            <span class="project-dossier-period">2026</span>
+          </header>
+
+          <div class="project-dossier-title">
+            <div>
+              <span class="project-dossier-label">CHIPAGENT</span>
+              <h3 data-en="Verifiable-reward post-training for domain-specific RTL code generation." data-zh="面向领域 RTL 代码生成的可验证奖励后训练。">
+                Verifiable-reward post-training for domain-specific RTL code generation.
+              </h3>
+            </div>
+            <p data-en="How can a code model pass executable RTL tests without learning the wrong hardware semantics?" data-zh="如何让代码模型通过可执行 RTL 测试，同时避免它学到错误的硬件语义？">
+              How can a code model pass executable RTL tests without learning the wrong hardware semantics?
+            </p>
+          </div>
+
+          <div class="project-dossier-overview">
+            <figure class="project-dossier-proof">
+              <a class="lightbox-trigger" href="assets/xiaomi/dataset.png" data-lightbox-src="assets/xiaomi/dataset.png" data-lightbox-alt="RTL dataset construction pipeline">
+                <img src="assets/xiaomi/dataset.png" alt="" loading="lazy">
+              </a>
+              <figcaption>
+                <span data-en="DATA SYSTEM" data-zh="数据系统">DATA SYSTEM</span>
+                <strong data-en="Specifications, reasoning traces, testbenches, and executable verification become training data." data-zh="规范、推理轨迹、测试平台与可执行验证共同构成训练数据。">Specifications, reasoning traces, testbenches, and executable verification become training data.</strong>
+              </figcaption>
+            </figure>
+
+            <div class="project-dossier-summary">
+              <div class="project-dossier-point">
+                <span data-en="CONTEXT" data-zh="问题">CONTEXT</span>
+                <p data-en="A code model can pass syntax and shallow tests without preserving ports, timing behavior, or design intent. Reliable RTL post-training needs executable evidence at both data and reward boundaries." data-zh="代码模型可能通过语法与浅层测试，却没有保持端口、时序行为或设计意图。可靠的 RTL 后训练必须在数据与奖励两层都引入可执行证据。">
+                  A code model can pass syntax and shallow tests without preserving ports, timing behavior, or design intent. Reliable RTL post-training needs executable evidence at both data and reward boundaries.
+                </p>
+              </div>
+              <div class="project-dossier-point">
+                <span data-en="MY WORK" data-zh="我的工作">MY WORK</span>
+                <p data-en="Owned the applied data-to-training loop for smaller-model experiments: synthesis, extraction, normalization, deduplication, verification, port alignment, SFT and RLVR runs, reward comparison, and failure analysis." data-zh="负责小模型实验的完整数据到训练闭环：合成、抽取、规范化、去重、验证、端口对齐、SFT 与 RLVR 训练、奖励对比与失败分析。">
+                  Owned the applied data-to-training loop for smaller-model experiments: synthesis, extraction, normalization, deduplication, verification, port alignment, SFT and RLVR runs, reward comparison, and failure analysis.
+                </p>
+              </div>
+              <div class="project-dossier-point">
+                <span data-en="EVIDENCE" data-zh="结果">EVIDENCE</span>
+                <p data-en="Built SFT and RL business datasets, compared binary and linear rewards, and identified out-of-domain degradation before in-domain gains plateaued. The verified data and training path then informed the larger-model handoff." data-zh="构建 SFT 与 RL 业务数据集，对比二值奖励与线性奖励，并在域内收益收敛前识别出域外性能回退。经过验证的数据与训练路径随后支撑大模型训练交接。">
+                  Built SFT and RL business datasets, compared binary and linear rewards, and identified out-of-domain degradation before in-domain gains plateaued. The verified data and training path then informed the larger-model handoff.
+                </p>
+              </div>
+
+              <div class="project-tags" aria-label="ChipAgent project technology stack">
+                <span>SFT</span>
+                <span>RLVR</span>
+                <span>DAPO</span>
+                <span>Qwen2.5-Coder</span>
+                <span>GLM5.3</span>
+                <span>UVM</span>
+                <span>Cocotb</span>
+                <span>Benchmark</span>
+                <span>Dataset</span>
+                <span>LoRA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-dossier-metrics" aria-label="ChipAgent project evidence">
+            <div><strong>2</strong><span data-en="training paradigms" data-zh="训练范式">training paradigms</span></div>
+            <div><strong>3</strong><span data-en="validation methods" data-zh="验证方法">validation methods</span></div>
+            <div><strong>+31.6%</strong><span data-en="training gain" data-zh="训练收益">training gain</span></div>
+          </div>
+
+          <section class="project-dossier-details" aria-label="ChipAgent full project details">
+            <div class="project-dossier-detail-body">
+              <div class="dossier-detail-grid dossier-detail-grid-three">
+                <section>
+                  <span>01 / DATA</span>
+                  <h4 data-en="Build training data around executable semantics." data-zh="围绕可执行语义构建训练数据。">Build training data around executable semantics.</h4>
+                  <p data-en="GLM5.3 synthesized golden-code specifications, reasoning traces, and Random, UVM, and Cocotb testbenches. The pipeline applied extraction, normalization, deduplication, verification, bilateral port alignment, and self-equivalence filtering before publishing SFT and RL datasets." data-zh="GLM5.3 合成黄金代码规范、推理轨迹与 Random、UVM、Cocotb 测试平台。流水线在发布 SFT 与 RL 数据集前完成抽取、规范化、去重、验证、双边端口对齐与自等价过滤。">
+                    GLM5.3 synthesized golden-code specifications, reasoning traces, and Random, UVM, and Cocotb testbenches. The pipeline applied extraction, normalization, deduplication, verification, bilateral port alignment, and self-equivalence filtering before publishing SFT and RL datasets.
+                  </p>
+                </section>
+                <section>
+                  <span>02 / TRAINING</span>
+                  <h4 data-en="Two paths: imitate accepted traces, then optimize verified outcomes." data-zh="两条路径：先学习被接受的轨迹，再优化可验证结果。">Two paths: imitate accepted traces, then optimize verified outcomes.</h4>
+                  <p data-en="On Qwen2.5-Coder, rejection-sampled SFT used full-parameter and LoRA variants. RLVR with DAPO used compilation and executable tests as the verifier. The final pipeline decoupled GPU training from simulation and handed the data and training path to GLM5.3." data-zh="在 Qwen2.5-Coder 上完成全参数与 LoRA 的拒绝采样 SFT；使用编译与可执行测试作为 Verifier，通过 DAPO 做 RLVR。最终将 GPU 训练与仿真环境解耦，并把数据与训练路径交付 GLM5.3。">
+                    On Qwen2.5-Coder, rejection-sampled SFT used full-parameter and LoRA variants. RLVR with DAPO used compilation and executable tests as the verifier. The final pipeline decoupled GPU training from simulation and handed the data and training path to GLM5.3.
+                  </p>
+                </section>
+                <section>
+                  <span>03 / EVALUATION</span>
+                  <h4 data-en="Measure pass@k, reward, generalization, and cost together." data-zh="同时衡量 pass@k、奖励、泛化与成本。">Measure pass@k, reward, generalization, and cost together.</h4>
+                  <p data-en="Built business Benchmarks and used community Benchmarks to compare open-source, post-trained, and commercial models in non-agentic and agentic RTL generation. Reward curves were checked against downstream correctness and out-of-domain behavior rather than treated as accuracy." data-zh="构建业务 Benchmark，并使用社区 Benchmark 对比开源、后训练与商业模型在 Non-Agentic/Agentic RTL 生成上的表现。奖励曲线与下游正确率和域外行为联合检查，而不是把奖励当作准确率。">
+                    Built business Benchmarks and used community Benchmarks to compare open-source, post-trained, and commercial models in non-agentic and agentic RTL generation. Reward curves were checked against downstream correctness and out-of-domain behavior rather than treated as accuracy.
+                  </p>
+                </section>
+              </div>
+
+              <div class="dossier-evidence-grid">
+                <figure class="dossier-evidence-card">
+                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/xiaomi/rl.png" data-lightbox-alt="RTL reinforcement-learning reward loop">
+                    <img src="assets/xiaomi/rl.png" alt="" loading="lazy">
+                  </button>
+                  <figcaption>
+                    <span>01 / RL LOOP</span>
+                    <strong data-en="Generate, execute, verify, and update from reward." data-zh="生成、执行、验证，并用奖励更新策略。">Generate, execute, verify, and update from reward.</strong>
+                  </figcaption>
+                </figure>
+                <figure class="dossier-evidence-card dossier-curve-card">
+                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/xiaomi/pass-at-1-4.png" data-lightbox-alt="Qwen2.5-Coder-7B RLVR Spec2RTL validation pass at 1 and pass at 4 curves">
+                    <img src="assets/xiaomi/pass-at-1-4.png" alt="" loading="lazy">
+                  </button>
+                  <figcaption>
+                    <span data-en="02 / PASS@1 + PASS@4" data-zh="02 / PASS@1 + PASS@4">02 / PASS@1 + PASS@4</span>
+                    <strong data-en="Qwen2.5-Coder-7B RLVR Spec2RTL validation curves under the same verification setting." data-zh="统一验证设置下 Qwen2.5-Coder-7B RLVR Spec2RTL 的 pass@1 与 pass@4 验证曲线。">Qwen2.5-Coder-7B RLVR Spec2RTL validation curves under the same verification setting.</strong>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <div class="dossier-verification">
+                <div>
+                  <span data-en="WHAT I LEARNED" data-zh="复盘">WHAT I LEARNED</span>
+                  <h4 data-en="Reward quality is a data and systems problem." data-zh="奖励质量本质上是数据与系统问题。">Reward quality is a data and systems problem.</h4>
+                </div>
+                <ul>
+                  <li data-en="Align rewards with hardware semantics, not tool loopholes." data-zh="奖励应对齐硬件语义，而不是激励工具漏洞。">Align rewards with hardware semantics, not tool loopholes.</li>
+                  <li data-en="Inspect generalization throughout training, not only at the final checkpoint." data-zh="在整个训练过程中观察泛化，而不是只看最终 checkpoint。">Inspect generalization throughout training, not only at the final checkpoint.</li>
+                  <li data-en="Treat verification, data filtering, and training infrastructure as one closed loop." data-zh="把验证、数据过滤与训练基础设施视为同一个闭环。">Treat verification, data filtering, and training infrastructure as one closed loop.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <article class="project-dossier reveal" id="videoagent" data-index="02">
+          <header class="project-dossier-head">
+            <span class="work-number">02</span>
             <span class="work-type" data-en="HARNESS" data-zh="Harness">HARNESS</span>
             <span class="project-dossier-period">2026</span>
           </header>
@@ -1658,142 +1822,166 @@
           </section>
         </article>
 
-        <article class="project-dossier reveal" id="xiaomi" data-index="02">
+        <!-- Temporarily hidden from the rendered page: chipagent-oss dossier.
+        <article class="project-dossier reveal" id="chipagent-oss" data-index="03">
           <header class="project-dossier-head">
-            <span class="work-number">02</span>
-            <span class="work-type" data-en="TRAIN" data-zh="训练">TRAIN</span>
+            <span class="work-number">03</span>
+            <span class="work-type" data-en="OPEN SOURCE" data-zh="开源">OPEN SOURCE</span>
             <span class="project-dossier-period">2026</span>
           </header>
 
           <div class="project-dossier-title">
             <div>
-              <span class="project-dossier-label" data-en="XIAOMI" data-zh="小米">XIAOMI</span>
-              <h3 data-en="Verifiable-reward post-training for domain-specific RTL code generation." data-zh="面向领域 RTL 代码生成的可验证奖励后训练。">
-                Verifiable-reward post-training for domain-specific RTL code generation.
+              <span class="project-dossier-label">CHIPAGENT (OSS)</span>
+              <h3 data-en="Open-source post-training pipeline for RTL code models." data-zh="面向 RTL 代码模型的开源后训练管线。">
+                Open-source post-training pipeline for RTL code models.
               </h3>
             </div>
-            <p data-en="How can a code model pass executable RTL tests without learning the wrong hardware semantics?" data-zh="如何让代码模型通过可执行 RTL 测试，同时避免它学到错误的硬件语义？">
-              How can a code model pass executable RTL tests without learning the wrong hardware semantics?
+            <p data-en="How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?" data-zh="如何让生命周期每一阶段都可由脚本复现，全开源技术栈，运维以 telemetry 为本？">
+              How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?
             </p>
           </div>
 
           <div class="project-dossier-overview">
             <figure class="project-dossier-proof">
-              <a class="lightbox-trigger" href="assets/xiaomi/dataset.png" data-lightbox-src="assets/xiaomi/dataset.png" data-lightbox-alt="RTL dataset construction pipeline">
-                <img src="assets/xiaomi/dataset.png" alt="" loading="lazy">
-              </a>
+              <div class="dossier-pipeline" aria-label="ChipAgent lifecycle pipeline">
+                <span>data</span><i>→</i><span>model</span><i>→</i><span>training</span><i>→</i><span>inference</span><i>→</i><span>harness</span><i>→</i><span>evaluation</span><i>→</i><span>operations</span>
+              </div>
               <figcaption>
-                <span data-en="DATA SYSTEM" data-zh="数据系统">DATA SYSTEM</span>
-                <strong data-en="Specifications, reasoning traces, testbenches, and executable verification become training data." data-zh="规范、推理轨迹、测试平台与可执行验证共同构成训练数据。">Specifications, reasoning traces, testbenches, and executable verification become training data.</strong>
+                <span data-en="LIFECYCLE" data-zh="生命周期">LIFECYCLE</span>
+                <strong data-en="Seven stages, each reproducible from repository scripts on open-source tooling." data-zh="七个阶段，每一阶段都可由仓库脚本在开源工具上复现。">Seven stages, each reproducible from repository scripts on open-source tooling.</strong>
               </figcaption>
             </figure>
 
             <div class="project-dossier-summary">
               <div class="project-dossier-point">
                 <span data-en="CONTEXT" data-zh="问题">CONTEXT</span>
-                <p data-en="A code model can pass syntax and shallow tests without preserving ports, timing behavior, or design intent. Reliable RTL post-training needs executable evidence at both data and reward boundaries." data-zh="代码模型可能通过语法与浅层测试，却没有保持端口、时序行为或设计意图。可靠的 RTL 后训练必须在数据与奖励两层都引入可执行证据。">
-                  A code model can pass syntax and shallow tests without preserving ports, timing behavior, or design intent. Reliable RTL post-training needs executable evidence at both data and reward boundaries.
+                <p data-en="RTL code models can pass syntax checks and shallow tests while breaking ports, timing behavior, or design intent. Training needs executable evidence at both the data and reward boundaries, without commercial EDA licenses." data-zh="RTL 代码模型可能通过语法与浅层测试，却破坏端口、时序行为或设计意图。训练需要在数据与奖励两层都引入可执行证据，且不依赖商业 EDA license。">
+                  RTL code models can pass syntax checks and shallow tests while breaking ports, timing behavior, or design intent. Training needs executable evidence at both the data and reward boundaries, without commercial EDA licenses.
                 </p>
               </div>
               <div class="project-dossier-point">
-                <span data-en="MY WORK" data-zh="我的工作">MY WORK</span>
-                <p data-en="Owned the applied data-to-training loop for smaller-model experiments: synthesis, extraction, normalization, deduplication, verification, port alignment, SFT and RLVR runs, reward comparison, and failure analysis." data-zh="负责小模型实验的完整数据到训练闭环：合成、抽取、规范化、去重、验证、端口对齐、SFT 与 RLVR 训练、奖励对比与失败分析。">
-                  Owned the applied data-to-training loop for smaller-model experiments: synthesis, extraction, normalization, deduplication, verification, port alignment, SFT and RLVR runs, reward comparison, and failure analysis.
+                <span data-en="DESIGN" data-zh="设计">DESIGN</span>
+                <p data-en="A Ray Data funnel with MinHash dedup and dual-simulator verification feeds verl SFT / RFT / OPD / GRPO. A progressive syntax-to-function-to-PPA dense reward keeps GRPO groups informative; vLLM serves rollout, eval, and consumers from one endpoint." data-zh="Ray Data 漏斗经 MinHash 去重与双仿真验证后供给 verl SFT / RFT / OPD / GRPO。语法→功能→PPA 的递进稠密奖励让 GRPO 组内始终有信号；vLLM 用同一端点服务 rollout、评测与消费者。">
+                  A Ray Data funnel with MinHash dedup and dual-simulator verification feeds verl SFT / RFT / OPD / GRPO. A progressive syntax-to-function-to-PPA dense reward keeps GRPO groups informative; vLLM serves rollout, eval, and consumers from one endpoint.
                 </p>
               </div>
               <div class="project-dossier-point">
-                <span data-en="EVIDENCE" data-zh="结果">EVIDENCE</span>
-                <p data-en="Built SFT and RL business datasets, compared binary and linear rewards, and identified out-of-domain degradation before in-domain gains plateaued. The verified data and training path then informed the larger-model handoff." data-zh="构建 SFT 与 RL 业务数据集，对比二值奖励与线性奖励，并在域内收益收敛前识别出域外性能回退。经过验证的数据与训练路径随后支撑大模型训练交接。">
-                  Built SFT and RL business datasets, compared binary and linear rewards, and identified out-of-domain degradation before in-domain gains plateaued. The verified data and training path then informed the larger-model handoff.
+                <span data-en="EVIDENCE" data-zh="证据">EVIDENCE</span>
+                <p data-en="Every stage ships with scripts, configs, bilingual design docs, and a homepage tutorial. CPU-only tests, pass@k regression gates, and OpenTelemetry spans make runs auditable end to end." data-zh="每个阶段都配有脚本、配置、双语设计文档与主页教程。纯 CPU 测试、pass@k 回归门与 OpenTelemetry span 让运行全程可审计。">
+                  Every stage ships with scripts, configs, bilingual design docs, and a homepage tutorial. CPU-only tests, pass@k regression gates, and OpenTelemetry spans make runs auditable end to end.
                 </p>
               </div>
 
-              <div class="project-tags" aria-label="Xiaomi project technology stack">
-                <span>SFT</span>
-                <span>RLVR</span>
-                <span>DAPO</span>
-                <span>Qwen2.5-Coder</span>
-                <span>GLM5.3</span>
-                <span>UVM</span>
-                <span>Cocotb</span>
-                <span>Benchmark</span>
-                <span>Dataset</span>
-                <span>LoRA</span>
+              <div class="project-tags" aria-label="ChipAgent technology stack">
+                <span>Ray Data</span>
+                <span>verl</span>
+                <span>vLLM</span>
+                <span>FSDP</span>
+                <span>Megatron</span>
+                <span>GRPO / DAPO</span>
+                <span>OPD</span>
+                <span>cocotb</span>
+                <span>Yosys</span>
+                <span>OpenSTA</span>
               </div>
             </div>
           </div>
 
-          <div class="project-dossier-metrics" aria-label="Xiaomi project evidence">
-            <div><strong>2</strong><span data-en="training paradigms" data-zh="训练范式">training paradigms</span></div>
-            <div><strong>3</strong><span data-en="validation methods" data-zh="验证方法">validation methods</span></div>
-            <div><strong>+31.6%</strong><span data-en="training gain" data-zh="训练收益">training gain</span></div>
+          <div class="project-dossier-metrics" aria-label="ChipAgent project scope">
+            <div><strong>7</strong><span data-en="lifecycle stages" data-zh="生命周期阶段">lifecycle stages</span></div>
+            <div><strong>3</strong><span data-en="reward layers" data-zh="奖励层级">reward layers</span></div>
+            <div><strong>2</strong><span data-en="simulators cross-check" data-zh="仿真器交叉验证">simulators cross-check</span></div>
           </div>
 
-          <section class="project-dossier-details" aria-label="Xiaomi full project details">
+          <div class="project-dossier-actions">
+            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/ChipAgent/" target="_blank" rel="noreferrer">
+              <svg class="project-page-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M7 7h.01M10 7h.01"/><path d="M8 13h6"/></svg>
+              <span>ChipAgent</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="project-action" href="https://github.com/jerrylitech/ChipAgent" target="_blank" rel="noreferrer">
+              <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7C5.7.7.7 5.7.7 12c0 5 3.3 9.2 7.8 10.7.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.7 7.8-10.7C23.3 5.7 18.3.7 12 .7z"/></svg>
+              <span>ChipAgent</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <section class="project-dossier-details" aria-label="ChipAgent full project details">
             <div class="project-dossier-detail-body">
               <div class="dossier-detail-grid dossier-detail-grid-three">
                 <section>
                   <span>01 / DATA</span>
                   <h4 data-en="Build training data around executable semantics." data-zh="围绕可执行语义构建训练数据。">Build training data around executable semantics.</h4>
-                  <p data-en="GLM5.3 synthesized golden-code specifications, reasoning traces, and Random, UVM, and Cocotb testbenches. The pipeline applied extraction, normalization, deduplication, verification, bilateral port alignment, and self-equivalence filtering before publishing SFT and RL datasets." data-zh="GLM5.3 合成黄金代码规范、推理轨迹与 Random、UVM、Cocotb 测试平台。流水线在发布 SFT 与 RL 数据集前完成抽取、规范化、去重、验证、双边端口对齐与自等价过滤。">
-                    GLM5.3 synthesized golden-code specifications, reasoning traces, and Random, UVM, and Cocotb testbenches. The pipeline applied extraction, normalization, deduplication, verification, bilateral port alignment, and self-equivalence filtering before publishing SFT and RL datasets.
+                  <p data-en="Open RTL corpora pass through ingestion, normalization, MinHash dedup, teacher-annotated specs and cocotb testbenches, parser-based port alignment, and dual-simulator verification. The funnel runs single-node or distributed on Ray Data with shared dedup and stats actors." data-zh="开放 RTL 语料经抽取、规范化、MinHash 去重、教师标注规范与 cocotb 测试平台、基于解析器的端口对齐、双仿真验证。漏斗可单机运行，也可在 Ray Data 上分布式运行，共享去重与统计 actor。">
+                    Open RTL corpora pass through ingestion, normalization, MinHash dedup, teacher-annotated specs and cocotb testbenches, parser-based port alignment, and dual-simulator verification. The funnel runs single-node or distributed on Ray Data with shared dedup and stats actors.
                   </p>
                 </section>
                 <section>
                   <span>02 / TRAINING</span>
-                  <h4 data-en="Two paths: imitate accepted traces, then optimize verified outcomes." data-zh="两条路径：先学习被接受的轨迹，再优化可验证结果。">Two paths: imitate accepted traces, then optimize verified outcomes.</h4>
-                  <p data-en="On Qwen2.5-Coder, rejection-sampled SFT used full-parameter and LoRA variants. RLVR with DAPO used compilation and executable tests as the verifier. The final pipeline decoupled GPU training from simulation and handed the data and training path to GLM5.3." data-zh="在 Qwen2.5-Coder 上完成全参数与 LoRA 的拒绝采样 SFT；使用编译与可执行测试作为 Verifier，通过 DAPO 做 RLVR。最终将 GPU 训练与仿真环境解耦，并把数据与训练路径交付 GLM5.3。">
-                    On Qwen2.5-Coder, rejection-sampled SFT used full-parameter and LoRA variants. RLVR with DAPO used compilation and executable tests as the verifier. The final pipeline decoupled GPU training from simulation and handed the data and training path to GLM5.3.
+                  <h4 data-en="A ladder: imitate verified traces, distill on-policy, then optimize verified outcomes." data-zh="阶梯式训练：先学验证轨迹，再在线蒸馏，最后优化可验证结果。">A ladder: imitate verified traces, distill on-policy, then optimize verified outcomes.</h4>
+                  <p data-en="verl runs SFT on plain, CoT, and tool-integrated traces, rejection-sampled RFT, on-policy distillation with a dense teacher-KL bonus, and GRPO / DAPO with a progressive syntax-to-function-to-PPA reward. Flash iterates on FSDP; Pro scales on Megatron TP/PP/EP across nodes." data-zh="verl 在 plain、CoT 与工具集成轨迹上做 SFT，拒绝采样 RFT，带稠密教师 KL 加成的在线蒸馏，以及使用语法→功能→PPA 递进奖励的 GRPO / DAPO。Flash 线用 FSDP 迭代，Pro 线用 Megatron TP/PP/EP 跨节点扩展。">
+                    verl runs SFT on plain, CoT, and tool-integrated traces, rejection-sampled RFT, on-policy distillation with a dense teacher-KL bonus, and GRPO / DAPO with a progressive syntax-to-function-to-PPA reward. Flash iterates on FSDP; Pro scales on Megatron TP/PP/EP across nodes.
                   </p>
                 </section>
                 <section>
-                  <span>03 / EVALUATION</span>
-                  <h4 data-en="Measure pass@k, reward, generalization, and cost together." data-zh="同时衡量 pass@k、奖励、泛化与成本。">Measure pass@k, reward, generalization, and cost together.</h4>
-                  <p data-en="Built business Benchmarks and used community Benchmarks to compare open-source, post-trained, and commercial models in non-agentic and agentic RTL generation. Reward curves were checked against downstream correctness and out-of-domain behavior rather than treated as accuracy." data-zh="构建业务 Benchmark，并使用社区 Benchmark 对比开源、后训练与商业模型在 Non-Agentic/Agentic RTL 生成上的表现。奖励曲线与下游正确率和域外行为联合检查，而不是把奖励当作准确率。">
-                    Built business Benchmarks and used community Benchmarks to compare open-source, post-trained, and commercial models in non-agentic and agentic RTL generation. Reward curves were checked against downstream correctness and out-of-domain behavior rather than treated as accuracy.
+                  <span>03 / EVALUATION &amp; OPS</span>
+                  <h4 data-en="Measure pass@k with failure attribution, gate every release." data-zh="带失败归因的 pass@k 评测，每次发布过门。">Measure pass@k with failure attribution, gate every release.</h4>
+                  <p data-en="VerilogEval, RTLLM, and CVDP run through the same harness and sandbox as training, with a pass@k reporter and a regression gate. OpenTelemetry spans, Prometheus metrics, and Grafana dashboards track funnel health, reward stages, and bad cases for mining." data-zh="VerilogEval、RTLLM、CVDP 经与训练相同的 harness 与沙盒运行，配 pass@k reporter 与回归门。OpenTelemetry span、Prometheus 指标与 Grafana 看板跟踪漏斗健康、奖励阶段分布，并挖掘坏例。">
+                    VerilogEval, RTLLM, and CVDP run through the same harness and sandbox as training, with a pass@k reporter and a regression gate. OpenTelemetry spans, Prometheus metrics, and Grafana dashboards track funnel health, reward stages, and bad cases for mining.
                   </p>
                 </section>
               </div>
 
               <div class="dossier-evidence-grid">
                 <figure class="dossier-evidence-card">
-                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/xiaomi/rl.png" data-lightbox-alt="RTL reinforcement-learning reward loop">
-                    <img src="assets/xiaomi/rl.png" alt="" loading="lazy">
-                  </button>
+                  <div class="dossier-evidence-text" aria-label="Progressive reward ladder example values">
+                    <span>parse&nbsp;&nbsp;0.017</span>
+                    <span>elab&nbsp;&nbsp;&nbsp;0.063</span>
+                    <span>compile&nbsp;0.125</span>
+                    <span>partial&nbsp;0.575</span>
+                    <span>ppa&nbsp;&nbsp;&nbsp;&nbsp;0.990</span>
+                  </div>
                   <figcaption>
-                    <span>01 / RL LOOP</span>
-                    <strong data-en="Generate, execute, verify, and update from reward." data-zh="生成、执行、验证，并用奖励更新策略。">Generate, execute, verify, and update from reward.</strong>
+                    <span>01 / REWARD LADDER</span>
+                    <strong data-en="Dense per-layer credit keeps within-group variance alive for GRPO." data-zh="逐层连续部分分让 GRPO 组内方差始终存在。">Dense per-layer credit keeps within-group variance alive for GRPO.</strong>
                   </figcaption>
                 </figure>
-                <figure class="dossier-evidence-card dossier-curve-card">
-                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/xiaomi/pass-at-1-4.png" data-lightbox-alt="Qwen2.5-Coder-7B RLVR Spec2RTL validation pass at 1 and pass at 4 curves">
-                    <img src="assets/xiaomi/pass-at-1-4.png" alt="" loading="lazy">
-                  </button>
+                <figure class="dossier-evidence-card">
+                  <div class="dossier-evidence-text" aria-label="Distributed stack per stage">
+                    <span>data&nbsp;&nbsp;&nbsp;&nbsp;Ray Data</span>
+                    <span>train&nbsp;&nbsp;&nbsp;verl FSDP / Megatron</span>
+                    <span>infer&nbsp;&nbsp;&nbsp;vLLM TP/PP/DP+EP</span>
+                    <span>verify&nbsp;&nbsp;sandbox replica pool</span>
+                    <span>ops&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OTel + Prometheus</span>
+                  </div>
                   <figcaption>
-                    <span data-en="02 / PASS@1 + PASS@4" data-zh="02 / PASS@1 + PASS@4">02 / PASS@1 + PASS@4</span>
-                    <strong data-en="Qwen2.5-Coder-7B RLVR Spec2RTL validation curves under the same verification setting." data-zh="统一验证设置下 Qwen2.5-Coder-7B RLVR Spec2RTL 的 pass@1 与 pass@4 验证曲线。">Qwen2.5-Coder-7B RLVR Spec2RTL validation curves under the same verification setting.</strong>
+                    <span>02 / DISTRIBUTED</span>
+                    <strong data-en="Data, training, inference, and verification each scale on their own axis." data-zh="数据、训练、推理、验证各自沿自己的并行轴扩展。">Data, training, inference, and verification each scale on their own axis.</strong>
                   </figcaption>
                 </figure>
               </div>
 
               <div class="dossier-verification">
                 <div>
-                  <span data-en="WHAT I LEARNED" data-zh="复盘">WHAT I LEARNED</span>
+                  <span data-en="DESIGN PRINCIPLES" data-zh="设计原则">DESIGN PRINCIPLES</span>
                   <h4 data-en="Reward quality is a data and systems problem." data-zh="奖励质量本质上是数据与系统问题。">Reward quality is a data and systems problem.</h4>
                 </div>
                 <ul>
-                  <li data-en="Align rewards with hardware semantics, not tool loopholes." data-zh="奖励应对齐硬件语义，而不是激励工具漏洞。">Align rewards with hardware semantics, not tool loopholes.</li>
-                  <li data-en="Inspect generalization throughout training, not only at the final checkpoint." data-zh="在整个训练过程中观察泛化，而不是只看最终 checkpoint。">Inspect generalization throughout training, not only at the final checkpoint.</li>
-                  <li data-en="Treat verification, data filtering, and training infrastructure as one closed loop." data-zh="把验证、数据过滤与训练基础设施视为同一个闭环。">Treat verification, data filtering, and training infrastructure as one closed loop.</li>
+                  <li data-en="Align rewards with hardware semantics, not tool loopholes; dual-sim disagreement is capped and alerted." data-zh="奖励对齐硬件语义而非工具漏洞；双仿真分歧被封顶并告警。">Align rewards with hardware semantics, not tool loopholes; dual-sim disagreement is capped and alerted.</li>
+                  <li data-en="Gate expensive verification: synthesis and STA only run after full functional pass." data-zh="昂贵验证按门控执行：综合与 STA 只在功能全过后运行。">Gate expensive verification: synthesis and STA only run after full functional pass.</li>
+                  <li data-en="Treat verification, data filtering, and training infrastructure as one closed loop, observable end to end." data-zh="把验证、数据过滤与训练基础设施视为同一个闭环，全程可观测。">Treat verification, data filtering, and training infrastructure as one closed loop, observable end to end.</li>
                 </ul>
               </div>
             </div>
           </section>
         </article>
+        -->
 
-        <article class="project-dossier reveal" id="lmpool" data-index="03">
+        <!-- Temporarily hidden from the rendered page: lmpool dossier.
+        <article class="project-dossier reveal" id="lmpool" data-index="04">
           <header class="project-dossier-head">
-            <span class="work-number">03</span>
+            <span class="work-number">04</span>
             <span class="work-type" data-en="INFER" data-zh="推理">INFER</span>
             <span class="project-dossier-period">2026</span>
           </header>
@@ -1943,6 +2131,7 @@
             </div>
           </section>
         </article>
+        -->
       </div>
     </section>
 
