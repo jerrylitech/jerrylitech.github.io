@@ -5359,39 +5359,19 @@ html[lang="en"] .hero-title > span:first-child {
     box-shadow 280ms ease;
 }
 
-.usecase-card:nth-child(2) {
+.usecase-card:nth-child(5n + 2) {
   background: var(--module-2);
 }
 
-.usecase-card:nth-child(3) {
+.usecase-card:nth-child(5n + 3) {
   background: var(--module-3);
 }
 
-.usecase-card:nth-child(4) {
+.usecase-card:nth-child(5n + 4) {
   background: var(--module-4);
 }
 
-.usecase-card:nth-child(5) {
-  background: var(--module-5);
-}
-
-.usecase-card:nth-child(6) {
-  background: var(--module-1);
-}
-
-.usecase-card:nth-child(7) {
-  background: var(--module-2);
-}
-
-.usecase-card:nth-child(8) {
-  background: var(--module-3);
-}
-
-.usecase-card:nth-child(9) {
-  background: var(--module-4);
-}
-
-.usecase-card:nth-child(10) {
+.usecase-card:nth-child(5n + 5) {
   background: var(--module-5);
 }
 

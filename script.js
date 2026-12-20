@@ -417,8 +417,23 @@
   function openLightbox(trigger) {
     if (!lightbox || !lightboxImage) return;
     activeLightboxTrigger = trigger;
-    lightboxImage.src = trigger.dataset.lightboxSrc || trigger.getAttribute("href");
-    lightboxImage.alt = trigger.dataset.lightboxAlt || "";
+    const triggerImage = trigger.querySelector("img");
+    const enSrc = triggerImage?.dataset.enSrc || trigger.dataset.lightboxSrc || trigger.getAttribute("href");
+    const zhSrc = triggerImage?.dataset.zhSrc || enSrc;
+    const enAlt = triggerImage?.dataset.enAlt || trigger.dataset.lightboxAlt || "";
+    const zhAlt = triggerImage?.dataset.zhAlt || enAlt;
+    lightboxImage.dataset.enSrc = enSrc;
+    lightboxImage.dataset.zhSrc = zhSrc;
+    lightboxImage.dataset.enAlt = enAlt;
+    lightboxImage.dataset.zhAlt = zhAlt;
+    lightboxImage.src = currentLanguage === "zh" ? zhSrc : enSrc;
+    lightboxImage.alt = currentLanguage === "zh" ? zhAlt : enAlt;
+    const lightboxTitle = document.getElementById("lightbox-title");
+    if (lightboxTitle) {
+      lightboxTitle.dataset.en = enAlt;
+      lightboxTitle.dataset.zh = zhAlt;
+      lightboxTitle.textContent = currentLanguage === "zh" ? zhAlt : enAlt;
+    }
     lightbox.hidden = false;
     body.classList.add("lightbox-open");
     lightboxClose?.focus();
@@ -428,6 +443,12 @@
     if (!lightbox || lightbox.hidden) return;
     lightbox.hidden = true;
     lightboxImage?.removeAttribute("src");
+    if (lightboxImage) {
+      delete lightboxImage.dataset.enSrc;
+      delete lightboxImage.dataset.zhSrc;
+      delete lightboxImage.dataset.enAlt;
+      delete lightboxImage.dataset.zhAlt;
+    }
     body.classList.remove("lightbox-open");
     activeLightboxTrigger?.focus();
     activeLightboxTrigger = null;

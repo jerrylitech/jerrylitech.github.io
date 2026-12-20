@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">VoiceAgent 生命周期架构</title>
+  <desc id="desc">四层开源语音生命周期：许可证门控的数据飞轮、SFT/GRPO/DPO 训练、带种子的座舱 Harness，以及评测/安全/运维发布门，并以坏例闭环回流。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}.amber{fill:#b45309}
+      .panel{fill:#ffffff;stroke:#b5c4d8;stroke-width:1.5}.panel-soft{fill:#edf4fd;stroke:#c1d1e4;stroke-width:1.2}
+      .accent{fill:#e8f1ff;stroke:#2268d8;stroke-width:2}.accent-cyan{fill:#e8f8fa;stroke:#158ba3;stroke-width:2}
+      .accent-amber{fill:#fdf3e3;stroke:#d97706;stroke-width:2}
+      .label{font:700 16px 'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;letter-spacing:2px}.title{font:700 44px 'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;letter-spacing:-1.5px}
+      .subtitle{font:400 21px 'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif}.box-title{font:700 20px 'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif}
+      .box-copy{font:400 15px 'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif}
+      .mono{font:600 13px 'Cascadia Code',Consolas,'PingFang SC','Microsoft YaHei',monospace;letter-spacing:.4px}
+      .arrow{fill:none;stroke:#2164d8;stroke-width:2.4}.arrow-soft{fill:none;stroke:#7f96b5;stroke-width:1.8;stroke-dasharray:7 7}
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#2164d8"/>
+    </marker>
+    <marker id="arrowhead-soft" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#7f96b5"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1000"/>
+  <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
+  <text class="title ink" x="60" y="62">VoiceAgent</text>
+  <text class="subtitle muted" x="340" y="60">开源语音全生命周期架构</text>
+  <text class="mono blue" x="1408" y="58">方案蓝图 · 2026</text>
+
+  <!-- 01 / 数据飞轮 -->
+  <rect class="panel" x="50" y="130" width="390" height="700"/>
+  <text class="label blue" x="78" y="170">01 / 数据飞轮</text>
+  <text class="box-title ink" x="78" y="208">语料 → 门控训练数据</text>
+  <rect class="panel-soft" x="78" y="236" width="334" height="104"/>
+  <text class="mono blue" x="96" y="261">许可证门</text>
+  <text class="box-title ink" x="96" y="289">5 个公开语料库过审</text>
+  <text class="box-copy muted" x="96" y="312">WenetSpeech · AISHELL-3 · Common Voice</text>
+  <text class="box-copy muted" x="96" y="331">LibriSpeech · GigaSpeech</text>
+  <path class="arrow" d="M245 340V363" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="78" y="364" width="334" height="104"/>
+  <text class="mono blue" x="96" y="389">音频漏斗</text>
+  <text class="box-title ink" x="96" y="417">解码 → 16 kHz 单声道 → VAD</text>
+  <text class="box-copy muted" x="96" y="440">对齐 → 语种 → 去重 → 信噪比</text>
+  <text class="box-copy muted" x="96" y="459">Ray Data · 版本化阶段</text>
+  <path class="arrow" d="M245 468V491" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="78" y="492" width="334" height="104"/>
+  <text class="mono blue" x="96" y="517">合成质检</text>
+  <text class="box-title ink" x="96" y="545">CosyVoice2 补长尾</text>
+  <text class="box-copy muted" x="96" y="568">防失真 / 防偏移 / 防答案污染</text>
+  <text class="box-copy muted" x="96" y="587">座舱噪声 · 打断 · 口音</text>
+  <path class="arrow" d="M245 596V619" marker-end="url(#arrowhead)"/>
+  <rect class="accent" x="78" y="620" width="334" height="104"/>
+  <text class="mono blue" x="96" y="645">版本化发布</text>
+  <text class="box-title ink" x="96" y="673">只发清单，不回传原始音频</text>
+  <text class="box-copy muted" x="96" y="696">闭环飞轮 · 五路挖掘信号</text>
+  <text class="box-copy muted" x="96" y="715">按任务划分 SFT / RL 集</text>
+  <text class="mono muted" x="78" y="768">许可证待审的源永不进入发布</text>
+
+  <!-- 02 / 训练 -->
+  <rect class="panel" x="470" y="130" width="390" height="700"/>
+  <text class="label blue" x="498" y="170">02 / 训练</text>
+  <text class="box-title ink" x="498" y="208">SFT → GRPO / DPO 阶梯</text>
+  <rect class="panel-soft" x="498" y="236" width="334" height="104"/>
+  <text class="mono blue" x="516" y="261">SFT</text>
+  <text class="box-title ink" x="516" y="289">ASR SFT + 拒绝采样</text>
+  <text class="box-copy muted" x="516" y="312">教师：Whisper-large-v3</text>
+  <text class="box-copy muted" x="516" y="331">全参数与 LoRA 变体</text>
+  <path class="arrow" d="M665 340V363" marker-end="url(#arrowhead)"/>
+  <rect class="accent-cyan" x="498" y="364" width="334" height="104"/>
+  <text class="mono cyan" x="516" y="389">GRPO · ASR</text>
+  <text class="box-title ink" x="516" y="417">R = gate(langID) · (1 − CER)</text>
+  <text class="box-copy muted" x="516" y="440">门控部分分 · 防奖励作弊</text>
+  <text class="box-copy muted" x="516" y="459">组内优势归一化</text>
+  <path class="arrow" d="M665 468V491" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="498" y="492" width="334" height="104"/>
+  <text class="mono blue" x="516" y="517">DPO · TTS</text>
+  <text class="box-title ink" x="516" y="545">CosyVoice2 偏好对</text>
+  <text class="box-copy muted" x="516" y="568">UTMOS / NISQA 离线标注</text>
+  <text class="box-copy muted" x="516" y="587">韵律 · 自然度 · 座舱适配</text>
+  <path class="arrow" d="M665 596V619" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="498" y="620" width="334" height="104"/>
+  <text class="mono blue" x="516" y="645">GRPO · AGENT</text>
+  <text class="box-title ink" x="516" y="673">轨迹 + 过程奖励</text>
+  <text class="box-copy muted" x="516" y="696">工具调用准确率 · 任务成功率</text>
+  <text class="box-copy muted" x="516" y="715">单策略、按任务条件化</text>
+  <text class="mono muted" x="498" y="768">verl + Ray · 见 docs/distributed.md</text>
+
+  <!-- 03 / 座舱 Harness -->
+  <rect class="panel" x="890" y="130" width="390" height="700"/>
+  <text class="label blue" x="918" y="170">03 / 座舱 HARNESS</text>
+  <text class="box-title ink" x="918" y="208">带种子的座舱回合</text>
+  <rect class="panel-soft" x="918" y="236" width="334" height="104"/>
+  <text class="mono blue" x="936" y="261">座舱模拟</text>
+  <text class="box-title ink" x="936" y="289">噪声 · 打断 · 多音区</text>
+  <text class="box-copy muted" x="936" y="312">确定性可复现回合</text>
+  <text class="box-copy muted" x="936" y="331">口音 · 指代 · 歧义指令</text>
+  <path class="arrow" d="M1085 340V363" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="918" y="364" width="334" height="104"/>
+  <text class="mono blue" x="936" y="389">闭环</text>
+  <text class="box-title ink" x="936" y="417">ASR → 规划 → 工具 → TTS</text>
+  <text class="box-copy muted" x="936" y="440">热词偏置 · 说话人 ≤ 8</text>
+  <text class="box-copy muted" x="936" y="459">流式部分提交</text>
+  <path class="arrow" d="M1085 468V491" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="918" y="492" width="334" height="104"/>
+  <text class="mono blue" x="936" y="517">轨迹</text>
+  <text class="box-title ink" x="936" y="545">六段式轨迹模式</text>
+  <text class="box-copy muted" x="936" y="568">每个决策可回放取证</text>
+  <text class="box-copy muted" x="936" y="587">分段上下文预算</text>
+  <path class="arrow" d="M1085 596V619" marker-end="url(#arrowhead)"/>
+  <rect class="accent" x="918" y="620" width="334" height="104"/>
+  <text class="mono blue" x="936" y="645">工具沙箱</text>
+  <text class="box-title ink" x="936" y="673">封闭动作集</text>
+  <text class="box-copy muted" x="936" y="696">座舱内不允许自由 shell</text>
+  <text class="box-copy muted" x="936" y="715">确定性门，而非 LLM 自述</text>
+  <text class="mono muted" x="918" y="768">make sim 输出带种子回合（JSON）</text>
+
+  <!-- 04 / 评测 安全 运维 -->
+  <rect class="panel" x="1310" y="130" width="390" height="700"/>
+  <text class="label blue" x="1338" y="170">04 / 评测 · 安全 · 运维</text>
+  <text class="box-title ink" x="1338" y="208">发布前先过门</text>
+  <rect class="panel-soft" x="1338" y="236" width="334" height="104"/>
+  <text class="mono blue" x="1356" y="261">评测</text>
+  <text class="box-title ink" x="1356" y="289">WER/CER · UTMOS · RTF</text>
+  <text class="box-copy muted" x="1356" y="312">任务成功 · 打断恢复</text>
+  <text class="box-copy muted" x="1356" y="331">停说后等待 · 污染检查</text>
+  <path class="arrow" d="M1505 340V363" marker-end="url(#arrowhead)"/>
+  <rect class="accent-amber" x="1338" y="364" width="334" height="104"/>
+  <text class="mono amber" x="1356" y="389">安全</text>
+  <text class="box-title ink" x="1356" y="417">红蓝发布前门</text>
+  <text class="box-copy muted" x="1356" y="440">克隆授权 · 注入 · 隐私</text>
+  <text class="box-copy muted" x="1356" y="459">深伪滥用 · 水印检查</text>
+  <path class="arrow" d="M1505 468V491" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="1338" y="492" width="334" height="104"/>
+  <text class="mono blue" x="1356" y="517">运维</text>
+  <text class="box-title ink" x="1356" y="545">OTel · Prometheus · Grafana</text>
+  <text class="box-copy muted" x="1356" y="568">SLO · 金丝雀 + 回滚门</text>
+  <text class="box-copy muted" x="1356" y="587">本地优先的隐私默认</text>
+  <path class="arrow" d="M1505 596V619" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="1338" y="620" width="334" height="104"/>
+  <text class="mono blue" x="1356" y="645">坏例看板</text>
+  <text class="box-title ink" x="1356" y="673">五路挖掘信号</text>
+  <text class="box-copy muted" x="1356" y="696">失败案例回流数据飞轮</text>
+  <text class="box-copy muted" x="1356" y="715">发布门拥有最终决定权</text>
+  <text class="mono muted" x="1338" y="768">playbook 不过，绝不上线</text>
+
+  <!-- 层间箭头 -->
+  <path class="arrow" d="M443 480H466" marker-end="url(#arrowhead)"/>
+  <path class="arrow" d="M863 480H886" marker-end="url(#arrowhead)"/>
+  <path class="arrow" d="M1283 480H1306" marker-end="url(#arrowhead)"/>
+
+  <!-- 闭环飞轮回流 -->
+  <path class="arrow-soft" d="M1505 830V848H245V834" marker-end="url(#arrowhead-soft)"/>
+  <text class="mono muted" x="875" y="843" text-anchor="middle">闭环飞轮 · 坏例 → 数据</text>
+
+  <!-- 推理服务 -->
+  <rect class="panel-soft" x="50" y="868" width="1650" height="82"/>
+  <text class="mono blue" x="78" y="897">推理服务</text>
+  <text class="box-title ink" x="78" y="926">SGLang-Omni MLX 端侧 · vLLM / faster-whisper 服务端</text>
+  <text class="box-copy muted" x="900" y="926">流式部分提交 · 停说后等待作为一等指标</text>
+</svg>
