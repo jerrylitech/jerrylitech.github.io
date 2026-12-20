@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f3f1ea">
   <title>李嘉梁（Jerry）</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon-JL.svg?v=20261028-9">
-  <link rel="stylesheet" href="styles.css?v=20261220-3">
+  <link rel="stylesheet" href="styles.css?v=20261220-5">
   <script>
     document.documentElement.classList.add("js");
     try {
@@ -1185,7 +1185,7 @@
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/ChipAgent/" data-en="Chip Agent" data-zh="芯片 Agent">Chip Agent</h3>
-          <p data-en="Turn open RTL corpora into verified code models with a fully open-source, reproducible post-training pipeline." data-zh="用全开源、可复现的后训练管线，把开放 RTL 语料变成经过验证的代码模型。">Turn open RTL corpora into verified code models with a fully open-source, reproducible post-training pipeline.</p>
+          <p data-en="Turn open RTL corpora into verified code models with a reproducible post-training pipeline." data-zh="用可复现的后训练管线，把开放 RTL 语料变成经过验证的代码模型。">Turn open RTL corpora into verified code models with a reproducible post-training pipeline.</p>
           <ol class="usecase-flow">
             <li><span class="usecase-stage">DATA</span><p data-en="Open RTL corpora, specs, testbenches; Ray Data funnel" data-zh="开放 RTL 语料、规范、测试平台；Ray Data 漏斗">Open RTL corpora, specs, testbenches; Ray Data funnel</p></li>
             <li><span class="usecase-stage">MODEL</span><p data-en="MiMo-V2.6 Flash / Pro, MIT open weights" data-zh="MiMo-V2.6 Flash / Pro，MIT 开源权重">MiMo-V2.6 Flash / Pro, MIT open weights</p></li>
@@ -1692,7 +1692,11 @@
         <article class="project-dossier reveal" id="chipagent" data-index="01">
           <header class="project-dossier-head">
             <span class="work-number">01</span>
+            <span class="work-type" data-en="DATA" data-zh="数据">DATA</span>
             <span class="work-type" data-en="TRAIN" data-zh="训练">TRAIN</span>
+            <span class="work-type" data-en="INFER" data-zh="推理">INFER</span>
+            <span class="work-type" data-en="HARNESS" data-zh="Harness">HARNESS</span>
+            <span class="work-type" data-en="EVAL" data-zh="评测">EVAL</span>
             <span class="project-dossier-period">2026</span>
           </header>
 
@@ -1739,21 +1743,6 @@
                 </p>
               </div>
 
-              <div class="project-tags" aria-label="ChipAgent project technology stack">
-                <span>SFT</span>
-                <span>RLVR</span>
-                <span>DAPO</span>
-                <span>Rejection Sampling</span>
-                <span>LoRA</span>
-                <span>Qwen2.5-Coder</span>
-                <span>GLM5.3</span>
-                <span>UVM</span>
-                <span>Cocotb</span>
-                <span>Spec2RTL</span>
-                <span>pass@k</span>
-                <span>Benchmark</span>
-                <span>Dataset</span>
-              </div>
             </div>
           </div>
 
@@ -1828,19 +1817,25 @@
         <article class="project-dossier reveal" id="chipagent-oss" data-index="02">
           <header class="project-dossier-head">
             <span class="work-number">02</span>
-            <span class="work-type" data-en="OPEN SOURCE" data-zh="开源">OPEN SOURCE</span>
+            <span class="work-type" data-en="DATA" data-zh="数据">DATA</span>
+            <span class="work-type" data-en="MODEL" data-zh="模型">MODEL</span>
+            <span class="work-type" data-en="TRAIN" data-zh="训练">TRAIN</span>
+            <span class="work-type" data-en="INFER" data-zh="推理">INFER</span>
+            <span class="work-type" data-en="HARNESS" data-zh="Harness">HARNESS</span>
+            <span class="work-type" data-en="EVAL" data-zh="评测">EVAL</span>
+            <span class="work-type" data-en="OPS" data-zh="运维">OPS</span>
             <span class="project-dossier-period">2026</span>
           </header>
 
           <div class="project-dossier-title">
             <div>
               <span class="project-dossier-label">CHIPAGENT (OSS)</span>
-              <h3 data-en="Open-source post-training pipeline for RTL code models." data-zh="面向 RTL 代码模型的开源后训练管线。">
-                Open-source post-training pipeline for RTL code models.
+              <h3 data-en="Post-training pipeline for RTL code models." data-zh="面向 RTL 代码模型的后训练管线。">
+                Post-training pipeline for RTL code models.
               </h3>
             </div>
-            <p data-en="How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?" data-zh="如何让生命周期每一阶段都可由脚本复现，全开源技术栈，运维以 telemetry 为本？">
-              How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?
+            <p data-en="How can every lifecycle stage stay reproducible from scripts, with telemetry-first operations?" data-zh="如何让生命周期每一阶段都可由脚本复现，运维以 telemetry 为本？">
+              How can every lifecycle stage stay reproducible from scripts, with telemetry-first operations?
             </p>
           </div>
 
@@ -1875,39 +1870,6 @@
                 </p>
               </div>
 
-              <div class="project-tags" aria-label="ChipAgent technology stack">
-                <span>Ray Data</span>
-                <span>Ray</span>
-                <span>KubeRay</span>
-                <span>verl</span>
-                <span>FSDP</span>
-                <span>Megatron</span>
-                <span>vLLM</span>
-                <span>SFT</span>
-                <span>RFT</span>
-                <span>OPD</span>
-                <span>GRPO</span>
-                <span>DAPO</span>
-                <span>MiMo-V2.6</span>
-                <span>MinHash</span>
-                <span>DuckDB</span>
-                <span>Parquet</span>
-                <span>slang</span>
-                <span>verible</span>
-                <span>Icarus</span>
-                <span>Verilator</span>
-                <span>cocotb</span>
-                <span>Yosys</span>
-                <span>OpenSTA</span>
-                <span>Docker</span>
-                <span>VerilogEval</span>
-                <span>RTLLM</span>
-                <span>CVDP</span>
-                <span>OpenTelemetry</span>
-                <span>Prometheus</span>
-                <span>Grafana</span>
-                <span>Streamlit</span>
-              </div>
             </div>
           </div>
 
@@ -1957,27 +1919,19 @@
               </div>
 
               <div class="dossier-evidence-grid">
-                <figure class="dossier-evidence-card">
-                  <div class="dossier-evidence-text" aria-label="Progressive reward ladder example values">
-                    <span>parse&nbsp;&nbsp;0.017</span>
-                    <span>elab&nbsp;&nbsp;&nbsp;0.063</span>
-                    <span>compile&nbsp;0.125</span>
-                    <span>partial&nbsp;0.575</span>
-                    <span>ppa&nbsp;&nbsp;&nbsp;&nbsp;0.990</span>
-                  </div>
+                <figure class="dossier-evidence-card dossier-evidence-card-figure">
+                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/chipagent-oss/reward-ladder.svg" data-lightbox-alt="Progressive reward ladder example values">
+                    <img src="assets/chipagent-oss/reward-ladder.svg" alt="" loading="lazy" data-en-src="assets/chipagent-oss/reward-ladder.svg" data-zh-src="assets/chipagent-oss/reward-ladder-zh.svg" data-en-alt="Progressive reward ladder example values" data-zh-alt="递进奖励阶梯示例分值">
+                  </button>
                   <figcaption>
                     <span>01 / REWARD LADDER</span>
                     <strong data-en="Dense per-layer credit keeps within-group variance alive for GRPO." data-zh="逐层连续部分分让 GRPO 组内方差始终存在。">Dense per-layer credit keeps within-group variance alive for GRPO.</strong>
                   </figcaption>
                 </figure>
-                <figure class="dossier-evidence-card">
-                  <div class="dossier-evidence-text" aria-label="Distributed stack per stage">
-                    <span>data&nbsp;&nbsp;&nbsp;&nbsp;Ray Data</span>
-                    <span>train&nbsp;&nbsp;&nbsp;verl FSDP / Megatron</span>
-                    <span>infer&nbsp;&nbsp;&nbsp;vLLM TP/PP/DP+EP</span>
-                    <span>verify&nbsp;&nbsp;sandbox replica pool</span>
-                    <span>ops&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OTel + Prometheus</span>
-                  </div>
+                <figure class="dossier-evidence-card dossier-evidence-card-figure">
+                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/chipagent-oss/distributed.svg" data-lightbox-alt="Distributed stack per stage">
+                    <img src="assets/chipagent-oss/distributed.svg" alt="" loading="lazy" data-en-src="assets/chipagent-oss/distributed.svg" data-zh-src="assets/chipagent-oss/distributed-zh.svg" data-en-alt="Distributed stack per stage" data-zh-alt="各阶段分布式栈">
+                  </button>
                   <figcaption>
                     <span>02 / DISTRIBUTED</span>
                     <strong data-en="Data, training, inference, and verification each scale on their own axis." data-zh="数据、训练、推理、验证各自沿自己的并行轴扩展。">Data, training, inference, and verification each scale on their own axis.</strong>
@@ -2003,15 +1957,22 @@
         <article class="project-dossier reveal" id="voiceagent" data-index="03">
           <header class="project-dossier-head">
             <span class="work-number">03</span>
+            <span class="work-type" data-en="DATA" data-zh="数据">DATA</span>
+            <span class="work-type" data-en="MODEL" data-zh="模型">MODEL</span>
             <span class="work-type" data-en="TRAIN" data-zh="训练">TRAIN</span>
+            <span class="work-type" data-en="INFER" data-zh="推理">INFER</span>
+            <span class="work-type" data-en="HARNESS" data-zh="Harness">HARNESS</span>
+            <span class="work-type" data-en="EVAL" data-zh="评测">EVAL</span>
+            <span class="work-type" data-en="SAFETY" data-zh="安全">SAFETY</span>
+            <span class="work-type" data-en="OPS" data-zh="运维">OPS</span>
             <span class="project-dossier-period">2026</span>
           </header>
 
           <div class="project-dossier-title">
             <div>
               <span class="project-dossier-label">VOICEAGENT</span>
-              <h3 data-en="An open-source post-training lifecycle for in-vehicle voice agents." data-zh="面向车载语音 Agent 的开源后训练全生命周期。">
-                An open-source post-training lifecycle for in-vehicle voice agents.
+              <h3 data-en="A post-training lifecycle for in-vehicle voice agents." data-zh="面向车载语音 Agent 的后训练全生命周期。">
+                A post-training lifecycle for in-vehicle voice agents.
               </h3>
             </div>
             <p data-en="How can a voice agent stay accurate, interruptible, and safe under cabin noise, accents, and ambiguous commands?" data-zh="在座舱噪声、口音与歧义指令下，语音 Agent 如何保持准确、可打断、可安全放行？">
@@ -2050,33 +2011,6 @@
                 </p>
               </div>
 
-              <div class="project-tags" aria-label="VoiceAgent technology stack">
-                <span>Ray Data</span>
-                <span>verl</span>
-                <span>SFT</span>
-                <span>Rejection Sampling</span>
-                <span>GRPO</span>
-                <span>DPO</span>
-                <span>Qwen3-ASR</span>
-                <span>SenseVoice</span>
-                <span>MOSS-Transcribe-Diarize</span>
-                <span>Whisper</span>
-                <span>CosyVoice2</span>
-                <span>Higgs Audio v3</span>
-                <span>Qwen2.5-Omni</span>
-                <span>SGLang-Omni</span>
-                <span>MLX</span>
-                <span>vLLM</span>
-                <span>faster-whisper</span>
-                <span>silero-VAD</span>
-                <span>UTMOS</span>
-                <span>NISQA</span>
-                <span>DNSMOS</span>
-                <span>seed-tts-eval</span>
-                <span>OpenTelemetry</span>
-                <span>Prometheus</span>
-                <span>Grafana</span>
-              </div>
             </div>
           </div>
 
@@ -2165,7 +2099,10 @@
         <article class="project-dossier reveal" id="videoagent" data-index="04">
           <header class="project-dossier-head">
             <span class="work-number">04</span>
+            <span class="work-type" data-en="INFER" data-zh="推理">INFER</span>
             <span class="work-type" data-en="HARNESS" data-zh="Harness">HARNESS</span>
+            <span class="work-type" data-en="EVAL" data-zh="评测">EVAL</span>
+            <span class="work-type" data-en="OPS" data-zh="运维">OPS</span>
             <span class="project-dossier-period">2026</span>
           </header>
 
@@ -2212,26 +2149,6 @@
                 </p>
               </div>
 
-              <div class="project-tags" aria-label="VideoAgent technology stack">
-                <span>Next.js</span>
-                <span>React</span>
-                <span>TypeScript</span>
-                <span>Tailwind CSS</span>
-                <span>FastAPI</span>
-                <span>LangGraph</span>
-                <span>DeepSeek</span>
-                <span>Pippit</span>
-                <span>Kling</span>
-                <span>Celery</span>
-                <span>Redis</span>
-                <span>FFmpeg</span>
-                <span>MinIO</span>
-                <span>PostgreSQL</span>
-                <span>SQLite</span>
-                <span>pytest</span>
-                <span>Vitest</span>
-                <span>Playwright</span>
-              </div>
             </div>
           </div>
 
@@ -2334,6 +2251,7 @@
           <header class="project-dossier-head">
             <span class="work-number">05</span>
             <span class="work-type" data-en="INFER" data-zh="推理">INFER</span>
+            <span class="work-type" data-en="EVAL" data-zh="评测">EVAL</span>
             <span class="project-dossier-period">2026</span>
           </header>
 
@@ -2380,22 +2298,6 @@
                 </p>
               </div>
 
-              <div class="project-tags" aria-label="LMPool technology stack">
-                <span>KV Cache</span>
-                <span>KV Routing</span>
-                <span>Prefix Caching</span>
-                <span>PagedAttention</span>
-                <span>Block Table</span>
-                <span>Cost-Aware Scheduling</span>
-                <span>Transactional Transfer</span>
-                <span>NCCL</span>
-                <span>NVLink</span>
-                <span>RTX 3090</span>
-                <span>Qwen3</span>
-                <span>vLLM</span>
-                <span>TTFT</span>
-                <span>Benchmark</span>
-              </div>
             </div>
           </div>
 

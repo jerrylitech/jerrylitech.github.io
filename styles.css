@@ -6854,6 +6854,7 @@ html[lang="zh"] .usecase-meta::before {
 
 .project-dossier-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 14px;
   padding-bottom: 18px;
@@ -7016,21 +7017,6 @@ html[lang="zh"] .usecase-meta::before {
   font-size: 0.92rem;
   font-weight: 500;
   line-height: 1.45;
-}
-
-.dossier-evidence-text {
-  display: grid;
-  min-height: 260px;
-  align-content: center;
-  gap: 9px;
-  padding: 24px 22px;
-  border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--dossier-panel) 66%, white);
-  color: var(--dossier-accent);
-  font-family: var(--font-mono);
-  font-size: 0.88rem;
-  line-height: 1.5;
-  white-space: pre;
 }
 
 .project-dossier-summary {
@@ -7360,6 +7346,17 @@ html[lang="zh"] .usecase-meta::before {
   height: auto;
   max-height: none;
   object-fit: contain;
+}
+
+.dossier-evidence-card.dossier-evidence-card-figure > button {
+  min-height: 0;
+  aspect-ratio: 900 / 560;
+  background: #f5f9ff;
+}
+
+.dossier-evidence-card.dossier-evidence-card-figure > button img {
+  height: auto;
+  max-height: none;
 }
 
 .dossier-evidence-card > button:hover img {

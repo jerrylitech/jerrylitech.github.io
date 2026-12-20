@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">递进奖励阶梯</title>
+  <desc id="desc">从 parse 到 PPA 的五级递进奖励台阶与示例分值，按语法、功能、功能加 PPA 三层分组。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}
+      .panel-soft{fill:#edf4fd;stroke:#c1d1e4;stroke-width:1.2}
+      .accent{fill:#e8f1ff;stroke:#2268d8;stroke-width:2}.accent-cyan{fill:#e8f8fa;stroke:#158ba3;stroke-width:2}
+      .label{font:700 16px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:2px}.title{font:700 30px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:-0.8px}
+      .box-title{font:700 20px 'Cascadia Code',Consolas,'PingFang SC',monospace}
+      .mono{font:600 16px 'Cascadia Code',Consolas,'PingFang SC',monospace;letter-spacing:.4px}
+      .arrow{fill:none;stroke:#2164d8;stroke-width:2.4}
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#2164d8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="560"/>
+  <text class="label blue" x="40" y="48">稠密奖励</text>
+  <text class="mono blue" x="860" y="48" text-anchor="end">GRPO · 示例分值</text>
+  <text class="title ink" x="40" y="90">语法 → 功能 → PPA</text>
+
+  <rect class="panel-soft" x="40" y="390" width="140" height="70"/>
+  <text class="mono blue" x="56" y="418">0.017</text>
+  <text class="box-title ink" x="56" y="444">parse</text>
+  <path class="arrow" d="M182 376H206" marker-end="url(#arrowhead)"/>
+
+  <rect class="panel-soft" x="210" y="350" width="140" height="110"/>
+  <text class="mono blue" x="226" y="378">0.063</text>
+  <text class="box-title ink" x="226" y="404">elab</text>
+  <path class="arrow" d="M352 326H376" marker-end="url(#arrowhead)"/>
+
+  <rect class="panel-soft" x="380" y="300" width="140" height="160"/>
+  <text class="mono blue" x="396" y="328">0.125</text>
+  <text class="box-title ink" x="396" y="354">compile</text>
+  <path class="arrow" d="M522 246H546" marker-end="url(#arrowhead)"/>
+
+  <rect class="accent-cyan" x="550" y="220" width="140" height="240"/>
+  <text class="mono cyan" x="566" y="248">0.575</text>
+  <text class="box-title ink" x="566" y="274">partial</text>
+  <path class="arrow" d="M692 156H716" marker-end="url(#arrowhead)"/>
+
+  <rect class="accent" x="720" y="130" width="140" height="330"/>
+  <text class="mono blue" x="736" y="158">0.990</text>
+  <text class="box-title ink" x="736" y="184">ppa</text>
+
+  <path d="M40 460H860" stroke="#b5c4d8" stroke-width="1.5"/>
+  <path d="M40 478H520" stroke="#c1d1e4" stroke-width="1.2"/>
+  <path d="M550 478H690" stroke="#c1d1e4" stroke-width="1.2"/>
+  <path d="M720 478H860" stroke="#c1d1e4" stroke-width="1.2"/>
+  <text class="mono blue" x="280" y="502" text-anchor="middle">语法</text>
+  <text class="mono cyan" x="620" y="502" text-anchor="middle">功能</text>
+  <text class="mono blue" x="790" y="502" text-anchor="middle">功能 + PPA</text>
+  <text class="mono muted" x="40" y="536">逐层连续部分分 · GRPO 组内方差始终存在</text>
+</svg>

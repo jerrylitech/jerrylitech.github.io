@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">各阶段分布式栈</title>
+  <desc id="desc">数据、训练、推理、验证、运维五行，每行有自己的运行时与独立扩展轴。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}
+      .panel{fill:#ffffff;stroke:#b5c4d8;stroke-width:1.5}.panel-soft{fill:#edf4fd;stroke:#c1d1e4;stroke-width:1.2}
+      .accent-cyan{fill:#e8f8fa;stroke:#158ba3;stroke-width:2}
+      .label{font:700 16px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:2px}.title{font:700 30px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:-0.8px}
+      .box-title{font:700 20px 'Cascadia Code',Consolas,'PingFang SC',monospace}
+      .box-copy{font:400 16px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .mono{font:600 16px 'Cascadia Code',Consolas,'PingFang SC',monospace;letter-spacing:.4px}
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="560"/>
+  <text class="label blue" x="40" y="48">横向扩展</text>
+  <text class="mono blue" x="860" y="48" text-anchor="end">逐阶段并行轴</text>
+  <text class="title ink" x="40" y="90">每个阶段一条并行轴</text>
+
+  <rect class="panel-soft" x="40" y="120" width="130" height="64"/>
+  <text class="mono blue" x="105" y="158" text-anchor="middle">data</text>
+  <rect class="panel" x="190" y="120" width="670" height="64"/>
+  <text class="box-title ink" x="210" y="147">Ray Data</text>
+  <text class="box-copy muted" x="210" y="170">共享去重与统计 actor · 单机或集群</text>
+
+  <rect class="panel-soft" x="40" y="196" width="130" height="64"/>
+  <text class="mono blue" x="105" y="234" text-anchor="middle">train</text>
+  <rect class="accent-cyan" x="190" y="196" width="670" height="64"/>
+  <text class="box-title ink" x="210" y="223">verl FSDP / Megatron</text>
+  <text class="box-copy muted" x="210" y="246">Flash：FSDP · Pro：跨节点 TP/PP/EP</text>
+
+  <rect class="panel-soft" x="40" y="272" width="130" height="64"/>
+  <text class="mono blue" x="105" y="310" text-anchor="middle">infer</text>
+  <rect class="panel" x="190" y="272" width="670" height="64"/>
+  <text class="box-title ink" x="210" y="299">vLLM</text>
+  <text class="box-copy muted" x="210" y="322">TP/PP/DP+EP · rollout、评测、消费者同一端点</text>
+
+  <rect class="panel-soft" x="40" y="348" width="130" height="64"/>
+  <text class="mono blue" x="105" y="386" text-anchor="middle">verify</text>
+  <rect class="panel" x="190" y="348" width="670" height="64"/>
+  <text class="box-title ink" x="210" y="375">sandbox replica pool</text>
+  <text class="box-copy muted" x="210" y="398">双仿真 worker 独立于训练扩缩</text>
+
+  <rect class="panel-soft" x="40" y="424" width="130" height="64"/>
+  <text class="mono blue" x="105" y="462" text-anchor="middle">ops</text>
+  <rect class="panel" x="190" y="424" width="670" height="64"/>
+  <text class="box-title ink" x="210" y="451">OTel + Prometheus</text>
+  <text class="box-copy muted" x="210" y="474">span、指标与 Grafana 看板覆盖每个阶段</text>
+
+  <text class="mono muted" x="40" y="536">各阶段沿自己的并行轴扩展 · 无共享瓶颈</text>
+</svg>
