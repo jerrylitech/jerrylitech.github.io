@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f3f1ea">
   <title>李嘉梁（Jerry）</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon-JL.svg?v=20261028-9">
-  <link rel="stylesheet" href="styles.css?v=20261213-3">
+  <link rel="stylesheet" href="styles.css?v=20261220-1">
   <script>
     document.documentElement.classList.add("js");
     try {
@@ -64,6 +64,7 @@
           <a href="#agent-support" data-en="Customer Support" data-zh="客服">Customer Support</a>
           <a href="#agent-coding" data-en="Coding" data-zh="编程">Coding</a>
           <a href="#agent-chip" data-en="Chip" data-zh="芯片">Chip</a>
+          <a href="#agent-voice" data-en="Voice" data-zh="语音">Voice</a>
           <a href="#agent-data" data-en="Data" data-zh="数据">Data</a>
           <a href="#agent-trading" data-en="Trading" data-zh="交易">Trading</a>
           <a href="#agent-med" data-en="Medical" data-zh="医疗">Medical</a>
@@ -77,16 +78,16 @@
       <div class="nav-item">
         <a class="nav-link" href="#education" data-en="Education" data-zh="教育">Education<i class="nav-caret" aria-hidden="true"></i></a>
         <div class="nav-menu">
-          <a href="#edu-hkust" data-en="HKUST - MSc in AI" data-zh="港科大-人工智能硕士">HKUST - MSc in AI</a>
-          <a href="#edu-bjfu" data-en="BJFU - BSc in CS" data-zh="北林大-计算机学士">BJFU - BSc in CS</a>
+          <a href="#edu-hkust" data-en="HKUST MSc in AI" data-zh="港科大 人工智能硕士">HKUST MSc in AI</a>
+          <a href="#edu-bjfu" data-en="BJFU BSc in CS" data-zh="北林大 计算机学士">BJFU BSc in CS</a>
         </div>
       </div>
 
       <div class="nav-item">
         <a class="nav-link" href="#work" data-en="Work" data-zh="工作">Work<i class="nav-caret" aria-hidden="true"></i></a>
         <div class="nav-menu">
-          <a href="#work-xiaomi" data-en="Xiaomi - RTL post-training" data-zh="小米-RTL 后训练">Xiaomi - RTL post-training</a>
-          <a href="#work-hkust" data-en="Hong Kong - trilingual ASR" data-zh="香港-三语 ASR">Hong Kong - trilingual ASR</a>
+          <a href="#work-xiaomi" data-en="Xiaomi RTL post-training" data-zh="小米 RTL 后训练">Xiaomi RTL post-training</a>
+          <a href="#work-hkust" data-en="Hong Kong trilingual ASR" data-zh="香港 三语 ASR">Hong Kong trilingual ASR</a>
         </div>
       </div>
 
@@ -94,9 +95,10 @@
         <a class="nav-link" href="#projects" data-en="Projects" data-zh="项目">Projects<i class="nav-caret" aria-hidden="true"></i></a>
         <div class="nav-menu">
           <a href="#chipagent">ChipAgent</a>
+          <a href="#chipagent-oss">ChipAgent (OSS)</a>
           <a href="#voiceagent">VoiceAgent</a>
           <a href="#videoagent">VideoAgent</a>
-          <!-- Temporarily hidden: <a href="#chipagent-oss">ChipAgent (OSS)</a> <a href="#lmpool">LMPool</a> -->
+          <!-- Temporarily hidden: <a href="#lmpool">LMPool</a> -->
         </div>
       </div>
 
@@ -151,6 +153,7 @@
         <a href="#agent-support">客服</a>
         <a href="#agent-coding">编程</a>
         <a href="#agent-chip">芯片</a>
+        <a href="#agent-voice">语音</a>
         <a href="#agent-data">数据</a>
         <a href="#agent-trading">交易</a>
         <a href="#agent-med">医疗</a>
@@ -161,20 +164,21 @@
       </div>
     <a href="#education"><span>03</span><span data-en="Education" data-zh="教育">Education</span></a>
       <div class="mobile-sub">
-        <a href="#edu-hkust">港科大-人工智能硕士</a>
-        <a href="#edu-bjfu">北林大-计算机学士</a>
+        <a href="#edu-hkust">港科大 人工智能硕士</a>
+        <a href="#edu-bjfu">北林大 计算机学士</a>
       </div>
     <a href="#work"><span>04</span><span data-en="Work" data-zh="工作">Work</span></a>
       <div class="mobile-sub">
-        <a href="#work-xiaomi">小米-RTL 后训练</a>
-        <a href="#work-hkust">香港-三语 ASR</a>
+        <a href="#work-xiaomi">小米 RTL 后训练</a>
+        <a href="#work-hkust">香港 三语 ASR</a>
       </div>
     <a href="#projects"><span>05</span><span data-en="Projects" data-zh="项目">Projects</span></a>
       <div class="mobile-sub">
         <a href="#chipagent">ChipAgent</a>
+        <a href="#chipagent-oss">ChipAgent (OSS)</a>
         <a href="#voiceagent">VoiceAgent</a>
         <a href="#videoagent">VideoAgent</a>
-        <!-- Temporarily hidden: <a href="#chipagent-oss">ChipAgent (OSS)</a> <a href="#lmpool">LMPool</a> -->
+        <!-- Temporarily hidden: <a href="#lmpool">LMPool</a> -->
       </div>
     <a class="nav-ainews" href="https://jerrylitech.github.io/AINews/" target="_blank" rel="noreferrer"><span>06</span><span class="mobile-ainews-label"><svg class="ainews-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l2.35 7.85L22.2 12l-7.85 2.35L12 22.2l-2.35-7.85L1.8 12l7.85-2.35z"/></svg>AINews</span></a>
   </nav>
@@ -1013,6 +1017,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="SEARCH &amp; RANKING" data-zh="搜索与排序">SEARCH &amp; RANKING</span>
+              <span class="usecase-meta-tag" data-en="QUERY UNDERSTANDING" data-zh="查询理解">QUERY UNDERSTANDING</span>
+              <span class="usecase-meta-tag" data-en="RETRIEVAL" data-zh="召回">RETRIEVAL</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/SearchAgent/" data-en="Search Agent" data-zh="搜索 Agent">Search Agent</h3>
@@ -1044,6 +1050,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="RECOMMENDATION" data-zh="推荐">RECOMMENDATION</span>
+              <span class="usecase-meta-tag" data-en="RANKING" data-zh="排序">RANKING</span>
+              <span class="usecase-meta-tag" data-en="RETRIEVAL" data-zh="召回">RETRIEVAL</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/RecAgent/" data-en="Recommendation Agent" data-zh="推荐 Agent">Recommendation Agent</h3>
@@ -1075,6 +1083,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="AD CREATIVE &amp; TARGETING" data-zh="广告创意与投放">AD CREATIVE &amp; TARGETING</span>
+              <span class="usecase-meta-tag" data-en="CREATIVE GENERATION" data-zh="创意生成">CREATIVE GENERATION</span>
+              <span class="usecase-meta-tag" data-en="CAMPAIGN OPTIMIZATION" data-zh="投放优化">CAMPAIGN OPTIMIZATION</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/AdAgent/" data-en="Advertising Agent" data-zh="广告 Agent">Advertising Agent</h3>
@@ -1106,6 +1116,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="CUSTOMER SERVICE" data-zh="客户服务">CUSTOMER SERVICE</span>
+              <span class="usecase-meta-tag" data-en="TOOL EXECUTION" data-zh="工具执行">TOOL EXECUTION</span>
+              <span class="usecase-meta-tag" data-en="ESCALATION" data-zh="转人工">ESCALATION</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/SupportAgent/" data-en="Customer Support Agent" data-zh="客服 Agent">Customer Support Agent</h3>
@@ -1136,6 +1148,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="SOFTWARE ENGINEERING" data-zh="软件工程">SOFTWARE ENGINEERING</span>
+              <span class="usecase-meta-tag" data-en="CODE GENERATION" data-zh="代码生成">CODE GENERATION</span>
+              <span class="usecase-meta-tag" data-en="TEST &amp; DEBUG" data-zh="测试与调试">TEST &amp; DEBUG</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/CodingAgent/" data-en="Coding Agent" data-zh="编程 Agent">Coding Agent</h3>
@@ -1166,6 +1180,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="CHIP DESIGN" data-zh="芯片设计">CHIP DESIGN</span>
+              <span class="usecase-meta-tag" data-en="VERIFICATION" data-zh="验证">VERIFICATION</span>
+              <span class="usecase-meta-tag" data-en="TESTBENCH" data-zh="测试平台">TESTBENCH</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/ChipAgent/" data-en="Chip Agent" data-zh="芯片 Agent">Chip Agent</h3>
@@ -1196,6 +1212,9 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="VOICE INTERACTION" data-zh="语音交互">VOICE INTERACTION</span>
+              <span class="usecase-meta-tag" data-en="ASR" data-zh="语音识别">ASR</span>
+              <span class="usecase-meta-tag" data-en="TTS" data-zh="语音合成">TTS</span>
+              <span class="usecase-meta-tag" data-en="S2S DIALOGUE" data-zh="端到端对话">S2S DIALOGUE</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/VoiceAgent/" data-en="Voice Agent" data-zh="语音 Agent">Voice Agent</h3>
@@ -1227,6 +1246,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="ANALYTICS &amp; BI" data-zh="分析与 BI">ANALYTICS &amp; BI</span>
+              <span class="usecase-meta-tag" data-en="TEXT-TO-SQL" data-zh="文本转 SQL">TEXT-TO-SQL</span>
+              <span class="usecase-meta-tag" data-en="REPORTING" data-zh="报告">REPORTING</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/DataAgent/" data-en="Data Agent" data-zh="数据 Agent">Data Agent</h3>
@@ -1257,6 +1278,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="RISK OPERATIONS" data-zh="风控运营">RISK OPERATIONS</span>
+              <span class="usecase-meta-tag" data-en="MARKET RESEARCH" data-zh="市场研究">MARKET RESEARCH</span>
+              <span class="usecase-meta-tag" data-en="BACKTESTING" data-zh="回测">BACKTESTING</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/TradingAgent/" data-en="Trading Agent" data-zh="量化交易 Agent">Trading Agent</h3>
@@ -1288,6 +1311,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="CLINICAL TRIAGE" data-zh="临床分诊">CLINICAL TRIAGE</span>
+              <span class="usecase-meta-tag" data-en="PATIENT INTAKE" data-zh="问诊采集">PATIENT INTAKE</span>
+              <span class="usecase-meta-tag" data-en="CLINICAL QA" data-zh="临床问答">CLINICAL QA</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/MedAgent/" data-en="Medical Consultation Agent" data-zh="医疗问诊 Agent">Medical Consultation Agent</h3>
@@ -1318,6 +1343,9 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="CREATIVE PRODUCTION" data-zh="创意制作">CREATIVE PRODUCTION</span>
+              <span class="usecase-meta-tag" data-en="STORYBOARD" data-zh="分镜">STORYBOARD</span>
+              <span class="usecase-meta-tag" data-en="EDITING" data-zh="剪辑">EDITING</span>
+              <span class="usecase-meta-tag" data-en="PUBLISHING" data-zh="发布">PUBLISHING</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/VideoAgent/" data-en="Video Generation Agent" data-zh="视频生成 Agent">Video Generation Agent</h3>
@@ -1348,6 +1376,9 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="AUTONOMOUS OPERATIONS" data-zh="自主运营">AUTONOMOUS OPERATIONS</span>
+              <span class="usecase-meta-tag" data-en="PERCEPTION" data-zh="感知">PERCEPTION</span>
+              <span class="usecase-meta-tag" data-en="PLANNING" data-zh="规划">PLANNING</span>
+              <span class="usecase-meta-tag" data-en="CONTROL" data-zh="控制">CONTROL</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/EmbodiedAgent/" data-en="Embodied Intelligence Agent" data-zh="具身智能 Agent">Embodied Intelligence Agent</h3>
@@ -1376,7 +1407,9 @@
             </div>
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
-              <span class="usecase-meta-tag" data-en="TUTORING &amp; ASSESSMENT" data-zh="辅导与评测">TUTORING &amp; ASSESSMENT</span>
+              <span class="usecase-meta-tag" data-en="TUTORING" data-zh="辅导">TUTORING</span>
+              <span class="usecase-meta-tag" data-en="ASSESSMENT" data-zh="评测">ASSESSMENT</span>
+              <span class="usecase-meta-tag" data-en="EXPLANATION" data-zh="讲解">EXPLANATION</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/EduAgent/" data-en="Education Agent" data-zh="教育 Agent">Education Agent</h3>
@@ -1406,6 +1439,8 @@
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
               <span class="usecase-meta-tag" data-en="CONTRACT REVIEW" data-zh="合同审查">CONTRACT REVIEW</span>
+              <span class="usecase-meta-tag" data-en="LEGAL RESEARCH" data-zh="法律检索">LEGAL RESEARCH</span>
+              <span class="usecase-meta-tag" data-en="DRAFTING" data-zh="起草">DRAFTING</span>
             </div>
           </div>
           <h3 data-project-url="https://jerrylitech.github.io/LawAgent/" data-en="Legal Agent" data-zh="法律 Agent">Legal Agent</h3>
@@ -1708,13 +1743,16 @@
                 <span>SFT</span>
                 <span>RLVR</span>
                 <span>DAPO</span>
+                <span>Rejection Sampling</span>
+                <span>LoRA</span>
                 <span>Qwen2.5-Coder</span>
                 <span>GLM5.3</span>
                 <span>UVM</span>
                 <span>Cocotb</span>
+                <span>Spec2RTL</span>
+                <span>pass@k</span>
                 <span>Benchmark</span>
                 <span>Dataset</span>
-                <span>LoRA</span>
               </div>
             </div>
           </div>
@@ -1787,9 +1825,184 @@
           </section>
         </article>
 
-        <article class="project-dossier reveal" id="voiceagent" data-index="02">
+        <article class="project-dossier reveal" id="chipagent-oss" data-index="02">
           <header class="project-dossier-head">
             <span class="work-number">02</span>
+            <span class="work-type" data-en="OPEN SOURCE" data-zh="开源">OPEN SOURCE</span>
+            <span class="project-dossier-period">2026</span>
+          </header>
+
+          <div class="project-dossier-title">
+            <div>
+              <span class="project-dossier-label">CHIPAGENT (OSS)</span>
+              <h3 data-en="Open-source post-training pipeline for RTL code models." data-zh="面向 RTL 代码模型的开源后训练管线。">
+                Open-source post-training pipeline for RTL code models.
+              </h3>
+            </div>
+            <p data-en="How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?" data-zh="如何让生命周期每一阶段都可由脚本复现，全开源技术栈，运维以 telemetry 为本？">
+              How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?
+            </p>
+          </div>
+
+          <div class="project-dossier-overview">
+            <figure class="project-dossier-proof">
+              <div class="dossier-pipeline" aria-label="ChipAgent lifecycle pipeline">
+                <span>data</span><i>→</i><span>model</span><i>→</i><span>training</span><i>→</i><span>inference</span><i>→</i><span>harness</span><i>→</i><span>evaluation</span><i>→</i><span>operations</span>
+              </div>
+              <figcaption>
+                <span data-en="LIFECYCLE" data-zh="生命周期">LIFECYCLE</span>
+                <strong data-en="Seven stages, each reproducible from repository scripts on open-source tooling." data-zh="七个阶段，每一阶段都可由仓库脚本在开源工具上复现。">Seven stages, each reproducible from repository scripts on open-source tooling.</strong>
+              </figcaption>
+            </figure>
+
+            <div class="project-dossier-summary">
+              <div class="project-dossier-point">
+                <span data-en="CONTEXT" data-zh="问题">CONTEXT</span>
+                <p data-en="RTL code models can pass syntax checks and shallow tests while breaking ports, timing behavior, or design intent. Training needs executable evidence at both the data and reward boundaries, without commercial EDA licenses." data-zh="RTL 代码模型可能通过语法与浅层测试，却破坏端口、时序行为或设计意图。训练需要在数据与奖励两层都引入可执行证据，且不依赖商业 EDA license。">
+                  RTL code models can pass syntax checks and shallow tests while breaking ports, timing behavior, or design intent. Training needs executable evidence at both the data and reward boundaries, without commercial EDA licenses.
+                </p>
+              </div>
+              <div class="project-dossier-point">
+                <span data-en="DESIGN" data-zh="设计">DESIGN</span>
+                <p data-en="A Ray Data funnel with MinHash dedup and dual-simulator verification feeds verl SFT / RFT / OPD / GRPO. A progressive syntax-to-function-to-PPA dense reward keeps GRPO groups informative; vLLM serves rollout, eval, and consumers from one endpoint." data-zh="Ray Data 漏斗经 MinHash 去重与双仿真验证后供给 verl SFT / RFT / OPD / GRPO。语法→功能→PPA 的递进稠密奖励让 GRPO 组内始终有信号；vLLM 用同一端点服务 rollout、评测与消费者。">
+                  A Ray Data funnel with MinHash dedup and dual-simulator verification feeds verl SFT / RFT / OPD / GRPO. A progressive syntax-to-function-to-PPA dense reward keeps GRPO groups informative; vLLM serves rollout, eval, and consumers from one endpoint.
+                </p>
+              </div>
+              <div class="project-dossier-point">
+                <span data-en="EVIDENCE" data-zh="证据">EVIDENCE</span>
+                <p data-en="Every stage ships with scripts, configs, bilingual design docs, and a homepage tutorial. CPU-only tests, pass@k regression gates, and OpenTelemetry spans make runs auditable end to end." data-zh="每个阶段都配有脚本、配置、双语设计文档与主页教程。纯 CPU 测试、pass@k 回归门与 OpenTelemetry span 让运行全程可审计。">
+                  Every stage ships with scripts, configs, bilingual design docs, and a homepage tutorial. CPU-only tests, pass@k regression gates, and OpenTelemetry spans make runs auditable end to end.
+                </p>
+              </div>
+
+              <div class="project-tags" aria-label="ChipAgent technology stack">
+                <span>Ray Data</span>
+                <span>Ray</span>
+                <span>KubeRay</span>
+                <span>verl</span>
+                <span>FSDP</span>
+                <span>Megatron</span>
+                <span>vLLM</span>
+                <span>SFT</span>
+                <span>RFT</span>
+                <span>OPD</span>
+                <span>GRPO</span>
+                <span>DAPO</span>
+                <span>MiMo-V2.6</span>
+                <span>MinHash</span>
+                <span>DuckDB</span>
+                <span>Parquet</span>
+                <span>slang</span>
+                <span>verible</span>
+                <span>Icarus</span>
+                <span>Verilator</span>
+                <span>cocotb</span>
+                <span>Yosys</span>
+                <span>OpenSTA</span>
+                <span>Docker</span>
+                <span>VerilogEval</span>
+                <span>RTLLM</span>
+                <span>CVDP</span>
+                <span>OpenTelemetry</span>
+                <span>Prometheus</span>
+                <span>Grafana</span>
+                <span>Streamlit</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-dossier-metrics" aria-label="ChipAgent project scope">
+            <div><strong>7</strong><span data-en="lifecycle stages" data-zh="生命周期阶段">lifecycle stages</span></div>
+            <div><strong>3</strong><span data-en="reward layers" data-zh="奖励层级">reward layers</span></div>
+            <div><strong>2</strong><span data-en="simulators cross-check" data-zh="仿真器交叉验证">simulators cross-check</span></div>
+          </div>
+
+          <div class="project-dossier-actions">
+            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/ChipAgent/" target="_blank" rel="noreferrer">
+              <svg class="project-page-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M7 7h.01M10 7h.01"/><path d="M8 13h6"/></svg>
+              <span>ChipAgent</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="project-action" href="https://github.com/jerrylitech/ChipAgent" target="_blank" rel="noreferrer">
+              <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7C5.7.7.7 5.7.7 12c0 5 3.3 9.2 7.8 10.7.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.7 7.8-10.7C23.3 5.7 18.3.7 12 .7z"/></svg>
+              <span>ChipAgent</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <section class="project-dossier-details" aria-label="ChipAgent full project details">
+            <div class="project-dossier-detail-body">
+              <div class="dossier-detail-grid dossier-detail-grid-three">
+                <section>
+                  <span>01 / DATA</span>
+                  <h4 data-en="Build training data around executable semantics." data-zh="围绕可执行语义构建训练数据。">Build training data around executable semantics.</h4>
+                  <p data-en="Open RTL corpora pass through ingestion, normalization, MinHash dedup, teacher-annotated specs and cocotb testbenches, parser-based port alignment, and dual-simulator verification. The funnel runs single-node or distributed on Ray Data with shared dedup and stats actors." data-zh="开放 RTL 语料经抽取、规范化、MinHash 去重、教师标注规范与 cocotb 测试平台、基于解析器的端口对齐、双仿真验证。漏斗可单机运行，也可在 Ray Data 上分布式运行，共享去重与统计 actor。">
+                    Open RTL corpora pass through ingestion, normalization, MinHash dedup, teacher-annotated specs and cocotb testbenches, parser-based port alignment, and dual-simulator verification. The funnel runs single-node or distributed on Ray Data with shared dedup and stats actors.
+                  </p>
+                </section>
+                <section>
+                  <span>02 / TRAINING</span>
+                  <h4 data-en="A ladder: imitate verified traces, distill on-policy, then optimize verified outcomes." data-zh="阶梯式训练：先学验证轨迹，再在线蒸馏，最后优化可验证结果。">A ladder: imitate verified traces, distill on-policy, then optimize verified outcomes.</h4>
+                  <p data-en="verl runs SFT on plain, CoT, and tool-integrated traces, rejection-sampled RFT, on-policy distillation with a dense teacher-KL bonus, and GRPO / DAPO with a progressive syntax-to-function-to-PPA reward. Flash iterates on FSDP; Pro scales on Megatron TP/PP/EP across nodes." data-zh="verl 在 plain、CoT 与工具集成轨迹上做 SFT，拒绝采样 RFT，带稠密教师 KL 加成的在线蒸馏，以及使用语法→功能→PPA 递进奖励的 GRPO / DAPO。Flash 线用 FSDP 迭代，Pro 线用 Megatron TP/PP/EP 跨节点扩展。">
+                    verl runs SFT on plain, CoT, and tool-integrated traces, rejection-sampled RFT, on-policy distillation with a dense teacher-KL bonus, and GRPO / DAPO with a progressive syntax-to-function-to-PPA reward. Flash iterates on FSDP; Pro scales on Megatron TP/PP/EP across nodes.
+                  </p>
+                </section>
+                <section>
+                  <span>03 / EVALUATION &amp; OPS</span>
+                  <h4 data-en="Measure pass@k with failure attribution, gate every release." data-zh="带失败归因的 pass@k 评测，每次发布过门。">Measure pass@k with failure attribution, gate every release.</h4>
+                  <p data-en="VerilogEval, RTLLM, and CVDP run through the same harness and sandbox as training, with a pass@k reporter and a regression gate. OpenTelemetry spans, Prometheus metrics, and Grafana dashboards track funnel health, reward stages, and bad cases for mining." data-zh="VerilogEval、RTLLM、CVDP 经与训练相同的 harness 与沙盒运行，配 pass@k reporter 与回归门。OpenTelemetry span、Prometheus 指标与 Grafana 看板跟踪漏斗健康、奖励阶段分布，并挖掘坏例。">
+                    VerilogEval, RTLLM, and CVDP run through the same harness and sandbox as training, with a pass@k reporter and a regression gate. OpenTelemetry spans, Prometheus metrics, and Grafana dashboards track funnel health, reward stages, and bad cases for mining.
+                  </p>
+                </section>
+              </div>
+
+              <div class="dossier-evidence-grid">
+                <figure class="dossier-evidence-card">
+                  <div class="dossier-evidence-text" aria-label="Progressive reward ladder example values">
+                    <span>parse&nbsp;&nbsp;0.017</span>
+                    <span>elab&nbsp;&nbsp;&nbsp;0.063</span>
+                    <span>compile&nbsp;0.125</span>
+                    <span>partial&nbsp;0.575</span>
+                    <span>ppa&nbsp;&nbsp;&nbsp;&nbsp;0.990</span>
+                  </div>
+                  <figcaption>
+                    <span>01 / REWARD LADDER</span>
+                    <strong data-en="Dense per-layer credit keeps within-group variance alive for GRPO." data-zh="逐层连续部分分让 GRPO 组内方差始终存在。">Dense per-layer credit keeps within-group variance alive for GRPO.</strong>
+                  </figcaption>
+                </figure>
+                <figure class="dossier-evidence-card">
+                  <div class="dossier-evidence-text" aria-label="Distributed stack per stage">
+                    <span>data&nbsp;&nbsp;&nbsp;&nbsp;Ray Data</span>
+                    <span>train&nbsp;&nbsp;&nbsp;verl FSDP / Megatron</span>
+                    <span>infer&nbsp;&nbsp;&nbsp;vLLM TP/PP/DP+EP</span>
+                    <span>verify&nbsp;&nbsp;sandbox replica pool</span>
+                    <span>ops&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OTel + Prometheus</span>
+                  </div>
+                  <figcaption>
+                    <span>02 / DISTRIBUTED</span>
+                    <strong data-en="Data, training, inference, and verification each scale on their own axis." data-zh="数据、训练、推理、验证各自沿自己的并行轴扩展。">Data, training, inference, and verification each scale on their own axis.</strong>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <div class="dossier-verification">
+                <div>
+                  <span data-en="DESIGN PRINCIPLES" data-zh="设计原则">DESIGN PRINCIPLES</span>
+                  <h4 data-en="Reward quality is a data and systems problem." data-zh="奖励质量本质上是数据与系统问题。">Reward quality is a data and systems problem.</h4>
+                </div>
+                <ul>
+                  <li data-en="Align rewards with hardware semantics, not tool loopholes; dual-sim disagreement is capped and alerted." data-zh="奖励对齐硬件语义而非工具漏洞；双仿真分歧被封顶并告警。">Align rewards with hardware semantics, not tool loopholes; dual-sim disagreement is capped and alerted.</li>
+                  <li data-en="Gate expensive verification: synthesis and STA only run after full functional pass." data-zh="昂贵验证按门控执行：综合与 STA 只在功能全过后运行。">Gate expensive verification: synthesis and STA only run after full functional pass.</li>
+                  <li data-en="Treat verification, data filtering, and training infrastructure as one closed loop, observable end to end." data-zh="把验证、数据过滤与训练基础设施视为同一个闭环，全程可观测。">Treat verification, data filtering, and training infrastructure as one closed loop, observable end to end.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <article class="project-dossier reveal" id="voiceagent" data-index="03">
+          <header class="project-dossier-head">
+            <span class="work-number">03</span>
             <span class="work-type" data-en="TRAIN" data-zh="训练">TRAIN</span>
             <span class="project-dossier-period">2026</span>
           </header>
@@ -1840,14 +2053,29 @@
               <div class="project-tags" aria-label="VoiceAgent technology stack">
                 <span>Ray Data</span>
                 <span>verl</span>
+                <span>SFT</span>
+                <span>Rejection Sampling</span>
                 <span>GRPO</span>
                 <span>DPO</span>
                 <span>Qwen3-ASR</span>
                 <span>SenseVoice</span>
+                <span>MOSS-Transcribe-Diarize</span>
+                <span>Whisper</span>
                 <span>CosyVoice2</span>
+                <span>Higgs Audio v3</span>
+                <span>Qwen2.5-Omni</span>
                 <span>SGLang-Omni</span>
+                <span>MLX</span>
                 <span>vLLM</span>
+                <span>faster-whisper</span>
+                <span>silero-VAD</span>
+                <span>UTMOS</span>
+                <span>NISQA</span>
+                <span>DNSMOS</span>
+                <span>seed-tts-eval</span>
                 <span>OpenTelemetry</span>
+                <span>Prometheus</span>
+                <span>Grafana</span>
               </div>
             </div>
           </div>
@@ -1934,9 +2162,9 @@
           </section>
         </article>
 
-        <article class="project-dossier reveal" id="videoagent" data-index="03">
+        <article class="project-dossier reveal" id="videoagent" data-index="04">
           <header class="project-dossier-head">
-            <span class="work-number">03</span>
+            <span class="work-number">04</span>
             <span class="work-type" data-en="HARNESS" data-zh="Harness">HARNESS</span>
             <span class="project-dossier-period">2026</span>
           </header>
@@ -1988,6 +2216,7 @@
                 <span>Next.js</span>
                 <span>React</span>
                 <span>TypeScript</span>
+                <span>Tailwind CSS</span>
                 <span>FastAPI</span>
                 <span>LangGraph</span>
                 <span>DeepSeek</span>
@@ -1996,6 +2225,11 @@
                 <span>Celery</span>
                 <span>Redis</span>
                 <span>FFmpeg</span>
+                <span>MinIO</span>
+                <span>PostgreSQL</span>
+                <span>SQLite</span>
+                <span>pytest</span>
+                <span>Vitest</span>
                 <span>Playwright</span>
               </div>
             </div>
@@ -2095,162 +2329,6 @@
             </div>
           </section>
         </article>
-
-        <!-- Temporarily hidden from the rendered page: chipagent-oss dossier.
-        <article class="project-dossier reveal" id="chipagent-oss" data-index="04">
-          <header class="project-dossier-head">
-            <span class="work-number">04</span>
-            <span class="work-type" data-en="OPEN SOURCE" data-zh="开源">OPEN SOURCE</span>
-            <span class="project-dossier-period">2026</span>
-          </header>
-
-          <div class="project-dossier-title">
-            <div>
-              <span class="project-dossier-label">CHIPAGENT (OSS)</span>
-              <h3 data-en="Open-source post-training pipeline for RTL code models." data-zh="面向 RTL 代码模型的开源后训练管线。">
-                Open-source post-training pipeline for RTL code models.
-              </h3>
-            </div>
-            <p data-en="How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?" data-zh="如何让生命周期每一阶段都可由脚本复现，全开源技术栈，运维以 telemetry 为本？">
-              How can every lifecycle stage stay reproducible from scripts, on a fully open-source stack with telemetry-first operations?
-            </p>
-          </div>
-
-          <div class="project-dossier-overview">
-            <figure class="project-dossier-proof">
-              <div class="dossier-pipeline" aria-label="ChipAgent lifecycle pipeline">
-                <span>data</span><i>→</i><span>model</span><i>→</i><span>training</span><i>→</i><span>inference</span><i>→</i><span>harness</span><i>→</i><span>evaluation</span><i>→</i><span>operations</span>
-              </div>
-              <figcaption>
-                <span data-en="LIFECYCLE" data-zh="生命周期">LIFECYCLE</span>
-                <strong data-en="Seven stages, each reproducible from repository scripts on open-source tooling." data-zh="七个阶段，每一阶段都可由仓库脚本在开源工具上复现。">Seven stages, each reproducible from repository scripts on open-source tooling.</strong>
-              </figcaption>
-            </figure>
-
-            <div class="project-dossier-summary">
-              <div class="project-dossier-point">
-                <span data-en="CONTEXT" data-zh="问题">CONTEXT</span>
-                <p data-en="RTL code models can pass syntax checks and shallow tests while breaking ports, timing behavior, or design intent. Training needs executable evidence at both the data and reward boundaries, without commercial EDA licenses." data-zh="RTL 代码模型可能通过语法与浅层测试，却破坏端口、时序行为或设计意图。训练需要在数据与奖励两层都引入可执行证据，且不依赖商业 EDA license。">
-                  RTL code models can pass syntax checks and shallow tests while breaking ports, timing behavior, or design intent. Training needs executable evidence at both the data and reward boundaries, without commercial EDA licenses.
-                </p>
-              </div>
-              <div class="project-dossier-point">
-                <span data-en="DESIGN" data-zh="设计">DESIGN</span>
-                <p data-en="A Ray Data funnel with MinHash dedup and dual-simulator verification feeds verl SFT / RFT / OPD / GRPO. A progressive syntax-to-function-to-PPA dense reward keeps GRPO groups informative; vLLM serves rollout, eval, and consumers from one endpoint." data-zh="Ray Data 漏斗经 MinHash 去重与双仿真验证后供给 verl SFT / RFT / OPD / GRPO。语法→功能→PPA 的递进稠密奖励让 GRPO 组内始终有信号；vLLM 用同一端点服务 rollout、评测与消费者。">
-                  A Ray Data funnel with MinHash dedup and dual-simulator verification feeds verl SFT / RFT / OPD / GRPO. A progressive syntax-to-function-to-PPA dense reward keeps GRPO groups informative; vLLM serves rollout, eval, and consumers from one endpoint.
-                </p>
-              </div>
-              <div class="project-dossier-point">
-                <span data-en="EVIDENCE" data-zh="证据">EVIDENCE</span>
-                <p data-en="Every stage ships with scripts, configs, bilingual design docs, and a homepage tutorial. CPU-only tests, pass@k regression gates, and OpenTelemetry spans make runs auditable end to end." data-zh="每个阶段都配有脚本、配置、双语设计文档与主页教程。纯 CPU 测试、pass@k 回归门与 OpenTelemetry span 让运行全程可审计。">
-                  Every stage ships with scripts, configs, bilingual design docs, and a homepage tutorial. CPU-only tests, pass@k regression gates, and OpenTelemetry spans make runs auditable end to end.
-                </p>
-              </div>
-
-              <div class="project-tags" aria-label="ChipAgent technology stack">
-                <span>Ray Data</span>
-                <span>verl</span>
-                <span>vLLM</span>
-                <span>FSDP</span>
-                <span>Megatron</span>
-                <span>GRPO / DAPO</span>
-                <span>OPD</span>
-                <span>cocotb</span>
-                <span>Yosys</span>
-                <span>OpenSTA</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-dossier-metrics" aria-label="ChipAgent project scope">
-            <div><strong>7</strong><span data-en="lifecycle stages" data-zh="生命周期阶段">lifecycle stages</span></div>
-            <div><strong>3</strong><span data-en="reward layers" data-zh="奖励层级">reward layers</span></div>
-            <div><strong>2</strong><span data-en="simulators cross-check" data-zh="仿真器交叉验证">simulators cross-check</span></div>
-          </div>
-
-          <div class="project-dossier-actions">
-            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/ChipAgent/" target="_blank" rel="noreferrer">
-              <svg class="project-page-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M7 7h.01M10 7h.01"/><path d="M8 13h6"/></svg>
-              <span>ChipAgent</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a class="project-action" href="https://github.com/jerrylitech/ChipAgent" target="_blank" rel="noreferrer">
-              <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7C5.7.7.7 5.7.7 12c0 5 3.3 9.2 7.8 10.7.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.7 7.8-10.7C23.3 5.7 18.3.7 12 .7z"/></svg>
-              <span>ChipAgent</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-
-          <section class="project-dossier-details" aria-label="ChipAgent full project details">
-            <div class="project-dossier-detail-body">
-              <div class="dossier-detail-grid dossier-detail-grid-three">
-                <section>
-                  <span>01 / DATA</span>
-                  <h4 data-en="Build training data around executable semantics." data-zh="围绕可执行语义构建训练数据。">Build training data around executable semantics.</h4>
-                  <p data-en="Open RTL corpora pass through ingestion, normalization, MinHash dedup, teacher-annotated specs and cocotb testbenches, parser-based port alignment, and dual-simulator verification. The funnel runs single-node or distributed on Ray Data with shared dedup and stats actors." data-zh="开放 RTL 语料经抽取、规范化、MinHash 去重、教师标注规范与 cocotb 测试平台、基于解析器的端口对齐、双仿真验证。漏斗可单机运行，也可在 Ray Data 上分布式运行，共享去重与统计 actor。">
-                    Open RTL corpora pass through ingestion, normalization, MinHash dedup, teacher-annotated specs and cocotb testbenches, parser-based port alignment, and dual-simulator verification. The funnel runs single-node or distributed on Ray Data with shared dedup and stats actors.
-                  </p>
-                </section>
-                <section>
-                  <span>02 / TRAINING</span>
-                  <h4 data-en="A ladder: imitate verified traces, distill on-policy, then optimize verified outcomes." data-zh="阶梯式训练：先学验证轨迹，再在线蒸馏，最后优化可验证结果。">A ladder: imitate verified traces, distill on-policy, then optimize verified outcomes.</h4>
-                  <p data-en="verl runs SFT on plain, CoT, and tool-integrated traces, rejection-sampled RFT, on-policy distillation with a dense teacher-KL bonus, and GRPO / DAPO with a progressive syntax-to-function-to-PPA reward. Flash iterates on FSDP; Pro scales on Megatron TP/PP/EP across nodes." data-zh="verl 在 plain、CoT 与工具集成轨迹上做 SFT，拒绝采样 RFT，带稠密教师 KL 加成的在线蒸馏，以及使用语法→功能→PPA 递进奖励的 GRPO / DAPO。Flash 线用 FSDP 迭代，Pro 线用 Megatron TP/PP/EP 跨节点扩展。">
-                    verl runs SFT on plain, CoT, and tool-integrated traces, rejection-sampled RFT, on-policy distillation with a dense teacher-KL bonus, and GRPO / DAPO with a progressive syntax-to-function-to-PPA reward. Flash iterates on FSDP; Pro scales on Megatron TP/PP/EP across nodes.
-                  </p>
-                </section>
-                <section>
-                  <span>03 / EVALUATION &amp; OPS</span>
-                  <h4 data-en="Measure pass@k with failure attribution, gate every release." data-zh="带失败归因的 pass@k 评测，每次发布过门。">Measure pass@k with failure attribution, gate every release.</h4>
-                  <p data-en="VerilogEval, RTLLM, and CVDP run through the same harness and sandbox as training, with a pass@k reporter and a regression gate. OpenTelemetry spans, Prometheus metrics, and Grafana dashboards track funnel health, reward stages, and bad cases for mining." data-zh="VerilogEval、RTLLM、CVDP 经与训练相同的 harness 与沙盒运行，配 pass@k reporter 与回归门。OpenTelemetry span、Prometheus 指标与 Grafana 看板跟踪漏斗健康、奖励阶段分布，并挖掘坏例。">
-                    VerilogEval, RTLLM, and CVDP run through the same harness and sandbox as training, with a pass@k reporter and a regression gate. OpenTelemetry spans, Prometheus metrics, and Grafana dashboards track funnel health, reward stages, and bad cases for mining.
-                  </p>
-                </section>
-              </div>
-
-              <div class="dossier-evidence-grid">
-                <figure class="dossier-evidence-card">
-                  <div class="dossier-evidence-text" aria-label="Progressive reward ladder example values">
-                    <span>parse&nbsp;&nbsp;0.017</span>
-                    <span>elab&nbsp;&nbsp;&nbsp;0.063</span>
-                    <span>compile&nbsp;0.125</span>
-                    <span>partial&nbsp;0.575</span>
-                    <span>ppa&nbsp;&nbsp;&nbsp;&nbsp;0.990</span>
-                  </div>
-                  <figcaption>
-                    <span>01 / REWARD LADDER</span>
-                    <strong data-en="Dense per-layer credit keeps within-group variance alive for GRPO." data-zh="逐层连续部分分让 GRPO 组内方差始终存在。">Dense per-layer credit keeps within-group variance alive for GRPO.</strong>
-                  </figcaption>
-                </figure>
-                <figure class="dossier-evidence-card">
-                  <div class="dossier-evidence-text" aria-label="Distributed stack per stage">
-                    <span>data&nbsp;&nbsp;&nbsp;&nbsp;Ray Data</span>
-                    <span>train&nbsp;&nbsp;&nbsp;verl FSDP / Megatron</span>
-                    <span>infer&nbsp;&nbsp;&nbsp;vLLM TP/PP/DP+EP</span>
-                    <span>verify&nbsp;&nbsp;sandbox replica pool</span>
-                    <span>ops&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OTel + Prometheus</span>
-                  </div>
-                  <figcaption>
-                    <span>02 / DISTRIBUTED</span>
-                    <strong data-en="Data, training, inference, and verification each scale on their own axis." data-zh="数据、训练、推理、验证各自沿自己的并行轴扩展。">Data, training, inference, and verification each scale on their own axis.</strong>
-                  </figcaption>
-                </figure>
-              </div>
-
-              <div class="dossier-verification">
-                <div>
-                  <span data-en="DESIGN PRINCIPLES" data-zh="设计原则">DESIGN PRINCIPLES</span>
-                  <h4 data-en="Reward quality is a data and systems problem." data-zh="奖励质量本质上是数据与系统问题。">Reward quality is a data and systems problem.</h4>
-                </div>
-                <ul>
-                  <li data-en="Align rewards with hardware semantics, not tool loopholes; dual-sim disagreement is capped and alerted." data-zh="奖励对齐硬件语义而非工具漏洞；双仿真分歧被封顶并告警。">Align rewards with hardware semantics, not tool loopholes; dual-sim disagreement is capped and alerted.</li>
-                  <li data-en="Gate expensive verification: synthesis and STA only run after full functional pass." data-zh="昂贵验证按门控执行：综合与 STA 只在功能全过后运行。">Gate expensive verification: synthesis and STA only run after full functional pass.</li>
-                  <li data-en="Treat verification, data filtering, and training infrastructure as one closed loop, observable end to end." data-zh="把验证、数据过滤与训练基础设施视为同一个闭环，全程可观测。">Treat verification, data filtering, and training infrastructure as one closed loop, observable end to end.</li>
-                </ul>
-              </div>
-            </div>
-          </section>
-        </article>
-        -->
 
         <!-- Temporarily hidden from the rendered page: lmpool dossier.
         <article class="project-dossier reveal" id="lmpool" data-index="05">

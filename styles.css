@@ -5825,6 +5825,10 @@ html[lang="zh"] .usecase-meta::before {
     inset: var(--header-height) 0 auto;
     display: flex;
     flex-direction: column;
+    max-height: calc(100vh - var(--header-height));
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 32px 24px 42px;
     border-bottom: 1px solid var(--line);
     background: var(--paper);
