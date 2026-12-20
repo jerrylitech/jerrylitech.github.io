@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f3f1ea">
   <title>李嘉梁（Jerry）</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon-JL.svg?v=20261028-9">
-  <link rel="stylesheet" href="styles.css?v=20261220-1">
+  <link rel="stylesheet" href="styles.css?v=20261220-3">
   <script>
     document.documentElement.classList.add("js");
     try {
@@ -98,7 +98,7 @@
           <a href="#chipagent-oss">ChipAgent (OSS)</a>
           <a href="#voiceagent">VoiceAgent</a>
           <a href="#videoagent">VideoAgent</a>
-          <!-- Temporarily hidden: <a href="#lmpool">LMPool</a> -->
+          <a href="#lmpool">LMPool</a>
         </div>
       </div>
 
@@ -178,7 +178,7 @@
         <a href="#chipagent-oss">ChipAgent (OSS)</a>
         <a href="#voiceagent">VoiceAgent</a>
         <a href="#videoagent">VideoAgent</a>
-        <!-- Temporarily hidden: <a href="#lmpool">LMPool</a> -->
+        <a href="#lmpool">LMPool</a>
       </div>
     <a class="nav-ainews" href="https://jerrylitech.github.io/AINews/" target="_blank" rel="noreferrer"><span>06</span><span class="mobile-ainews-label"><svg class="ainews-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.8l2.35 7.85L22.2 12l-7.85 2.35L12 22.2l-2.35-7.85L1.8 12l7.85-2.35z"/></svg>AINews</span></a>
   </nav>
@@ -1845,13 +1845,13 @@
           </div>
 
           <div class="project-dossier-overview">
-            <figure class="project-dossier-proof">
-              <div class="dossier-pipeline" aria-label="ChipAgent lifecycle pipeline">
-                <span>data</span><i>→</i><span>model</span><i>→</i><span>training</span><i>→</i><span>inference</span><i>→</i><span>harness</span><i>→</i><span>evaluation</span><i>→</i><span>operations</span>
-              </div>
+            <figure class="project-dossier-proof project-dossier-proof-video">
+              <a class="lightbox-trigger" href="assets/chipagent-oss/chipagent-oss-architecture.svg" data-lightbox-src="assets/chipagent-oss/chipagent-oss-architecture.svg" data-lightbox-alt="ChipAgent OSS lifecycle architecture">
+                <img src="assets/chipagent-oss/chipagent-oss-architecture.svg" alt="" loading="lazy" data-en-src="assets/chipagent-oss/chipagent-oss-architecture.svg" data-zh-src="assets/chipagent-oss/chipagent-oss-architecture-zh.svg" data-en-alt="ChipAgent OSS lifecycle architecture" data-zh-alt="ChipAgent OSS 生命周期架构">
+              </a>
               <figcaption>
-                <span data-en="LIFECYCLE" data-zh="生命周期">LIFECYCLE</span>
-                <strong data-en="Seven stages, each reproducible from repository scripts on open-source tooling." data-zh="七个阶段，每一阶段都可由仓库脚本在开源工具上复现。">Seven stages, each reproducible from repository scripts on open-source tooling.</strong>
+                <span data-en="TECHNICAL ARCHITECTURE" data-zh="技术架构">TECHNICAL ARCHITECTURE</span>
+                <strong data-en="A dual-sim-verified data funnel, an SFT/RFT/OPD/GRPO ladder, an executable EDA harness, and regression release gates form one closed lifecycle." data-zh="双仿真验证的数据漏斗、SFT/RFT/OPD/GRPO 阶梯、可执行 EDA Harness 与回归发布门构成一条闭环生命周期。">A dual-sim-verified data funnel, an SFT/RFT/OPD/GRPO ladder, an executable EDA harness, and regression release gates form one closed lifecycle.</strong>
               </figcaption>
             </figure>
 
@@ -2330,7 +2330,6 @@
           </section>
         </article>
 
-        <!-- Temporarily hidden from the rendered page: lmpool dossier.
         <article class="project-dossier reveal" id="lmpool" data-index="05">
           <header class="project-dossier-head">
             <span class="work-number">05</span>
@@ -2384,11 +2383,17 @@
               <div class="project-tags" aria-label="LMPool technology stack">
                 <span>KV Cache</span>
                 <span>KV Routing</span>
+                <span>Prefix Caching</span>
                 <span>PagedAttention</span>
+                <span>Block Table</span>
+                <span>Cost-Aware Scheduling</span>
+                <span>Transactional Transfer</span>
                 <span>NCCL</span>
                 <span>NVLink</span>
+                <span>RTX 3090</span>
                 <span>Qwen3</span>
                 <span>vLLM</span>
+                <span>TTFT</span>
                 <span>Benchmark</span>
               </div>
             </div>
@@ -2483,7 +2488,6 @@
             </div>
           </section>
         </article>
-        -->
       </div>
     </section>
 

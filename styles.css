@@ -7018,28 +7018,6 @@ html[lang="zh"] .usecase-meta::before {
   line-height: 1.45;
 }
 
-.dossier-pipeline {
-  display: flex;
-  min-height: clamp(260px, 31vw, 430px);
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 10px 12px;
-  padding: 28px;
-  background:
-    linear-gradient(135deg, color-mix(in srgb, var(--dossier-panel) 88%, white), var(--dossier-panel));
-  color: var(--dossier-accent);
-  font-family: var(--font-mono);
-  font-size: clamp(0.9rem, 1.4vw, 1.15rem);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-
-.dossier-pipeline i {
-  color: var(--muted);
-  font-style: normal;
-}
-
 .dossier-evidence-text {
   display: grid;
   min-height: 260px;
