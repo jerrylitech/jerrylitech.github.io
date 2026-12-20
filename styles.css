@@ -1604,6 +1604,14 @@ html[lang="en"] .hero-title > span:first-child {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
+.workflow-stage-safety {
+  grid-column: 1 / -1;
+}
+
+.workflow-stage-safety .workflow-anatomy {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .workflow-stage:nth-of-type(1)::after,
 .workflow-stage:nth-of-type(2)::after,
 .workflow-stage:nth-of-type(4)::after,
@@ -1790,6 +1798,10 @@ html[lang="en"] .hero-title > span:first-child {
 }
 
 .workflow-stage-ops .workflow-anatomy > div {
+  order: initial;
+}
+
+.workflow-stage-safety .workflow-anatomy > div {
   order: initial;
 }
 
@@ -5905,6 +5917,10 @@ html[lang="zh"] .usecase-meta::before {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .workflow-stage-safety .workflow-anatomy {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .workflow-stage:nth-of-type(1)::after,
   .workflow-stage:nth-of-type(2)::after,
   .workflow-stage:nth-of-type(4)::after,
@@ -8467,12 +8483,6 @@ html.explode-open {
 .nav-menu a:hover {
   background: rgba(47, 107, 255, 0.09);
   color: var(--ink);
-}
-
-.nav-menu-key {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  color: var(--muted);
 }
 
 .nav-menu-grid {

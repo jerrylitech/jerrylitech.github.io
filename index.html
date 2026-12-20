@@ -44,13 +44,14 @@
       <div class="nav-item">
         <a class="nav-link" href="#roadmap" data-en="Engineering" data-zh="工程">Engineering<i class="nav-caret" aria-hidden="true"></i></a>
         <div class="nav-menu">
-          <a href="#stage-data"><span>DATA</span><span class="nav-menu-key">01</span></a>
-          <a href="#stage-model"><span>MODEL</span><span class="nav-menu-key">02</span></a>
-          <a href="#stage-train"><span>TRAIN</span><span class="nav-menu-key">03</span></a>
-          <a href="#stage-infer"><span>INFER</span><span class="nav-menu-key">04</span></a>
-          <a href="#stage-harness"><span>HARNESS</span><span class="nav-menu-key">05</span></a>
-          <a href="#stage-eval"><span>EVAL</span><span class="nav-menu-key">06</span></a>
-          <a href="#stage-ops"><span>OPS</span><span class="nav-menu-key">07</span></a>
+          <a href="#stage-data" data-en="DATA" data-zh="数据">DATA</a>
+          <a href="#stage-model" data-en="MODEL" data-zh="模型">MODEL</a>
+          <a href="#stage-train" data-en="TRAIN" data-zh="训练">TRAIN</a>
+          <a href="#stage-infer" data-en="INFER" data-zh="推理">INFER</a>
+          <a href="#stage-harness" data-en="HARNESS" data-zh="Harness">HARNESS</a>
+          <a href="#stage-eval" data-en="EVAL" data-zh="评测">EVAL</a>
+          <a href="#stage-safety" data-en="SAFETY" data-zh="安全">SAFETY</a>
+          <a href="#stage-ops" data-en="OPS" data-zh="运维">OPS</a>
         </div>
       </div>
 
@@ -132,13 +133,14 @@
     <a href="#intro"><span>00</span><span data-en="Intro" data-zh="介绍">Intro</span></a>
     <a href="#roadmap"><span>01</span><span data-en="Engineering" data-zh="工程">Engineering</span></a>
       <div class="mobile-sub">
-        <a href="#stage-data">DATA</a>
-        <a href="#stage-model">MODEL</a>
-        <a href="#stage-train">TRAIN</a>
-        <a href="#stage-infer">INFER</a>
-        <a href="#stage-harness">HARNESS</a>
-        <a href="#stage-eval">EVAL</a>
-        <a href="#stage-ops">OPS</a>
+        <a href="#stage-data" data-en="DATA" data-zh="数据">DATA</a>
+        <a href="#stage-model" data-en="MODEL" data-zh="模型">MODEL</a>
+        <a href="#stage-train" data-en="TRAIN" data-zh="训练">TRAIN</a>
+        <a href="#stage-infer" data-en="INFER" data-zh="推理">INFER</a>
+        <a href="#stage-harness" data-en="HARNESS" data-zh="Harness">HARNESS</a>
+        <a href="#stage-eval" data-en="EVAL" data-zh="评测">EVAL</a>
+        <a href="#stage-safety" data-en="SAFETY" data-zh="安全">SAFETY</a>
+        <a href="#stage-ops" data-en="OPS" data-zh="运维">OPS</a>
       </div>
     <a href="#use-cases"><span>02</span><span data-en="Business" data-zh="业务">Business</span></a>
       <div class="mobile-sub">
@@ -185,8 +187,8 @@
           <span class="hero-title-accent" data-en="Agent Engineer" data-zh="Agent 工程师">Agent Engineer</span>
         </h1>
 
-        <p class="hero-intro" data-en="Agent engineering is rocket science: data, models, training, inference, orchestration, eval, and ops—it all stacks up into a massive puzzle. Having spent time in the trenches and mapped out the common pitfalls, I’m always looking for like-minded collaborators to tackle these challenges together and build toward super RSI &amp; AGI." data-zh="Agent 工程就像造火箭：数据、模型、训练、推理、Harness、评测与运维层层交织。这一路上的坑我已经踩过不少，深知其中的繁杂与不易。我一直在寻找志同道合的伙伴，一起扫清工程障碍，打造超级 RSI &amp; AGI！">
-          Agent engineering is rocket science: data, models, training, inference, orchestration, eval, and ops—it all stacks up into a massive puzzle. Having spent time in the trenches and mapped out the common pitfalls, I’m always looking for like-minded collaborators to tackle these challenges together and build toward super RSI &amp; AGI.
+        <p class="hero-intro" data-en="Agent engineering is rocket science: data, models, training, inference, harness, eval, safety, and ops—it all stacks up into a massive puzzle. Having spent time in the trenches and mapped out the common pitfalls, I’m always looking for like-minded collaborators to tackle these challenges together and build toward super RSI &amp; AGI." data-zh="Agent 工程就像造火箭：数据、模型、训练、推理、Harness、评测、安全与运维层层交织。这一路上的坑我已经踩过不少，深知其中的繁杂与不易。我一直在寻找志同道合的伙伴，一起扫清工程障碍，打造超级 RSI &amp; AGI！">
+          Agent engineering is rocket science: data, models, training, inference, harness, eval, safety, and ops—it all stacks up into a massive puzzle. Having spent time in the trenches and mapped out the common pitfalls, I’m always looking for like-minded collaborators to tackle these challenges together and build toward super RSI &amp; AGI.
         </p>
       </div>
 
@@ -806,9 +808,89 @@
                 <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
                 <div class="workflow-row-arrow" aria-hidden="true"><span>←</span></div>
 
-                <article class="workflow-stage workflow-stage-ops" id="stage-ops">
+                <article class="workflow-stage workflow-stage-safety" id="stage-safety">
                   <div class="workflow-stage-head">
                     <span>07</span>
+                    <p>SAFETY</p>
+                    <div class="workflow-links">
+                      <a class="workflow-project-link" href="https://jerrylitech.github.io/AgentSafetyAgent/" target="_blank" rel="noreferrer" aria-label="Open AgentSafetyAgent project page">
+                        <span>AgentSafetyAgent</span><b aria-hidden="true">↗</b>
+                      </a>
+                      <a class="workflow-project-link workflow-project-link-gh" href="https://github.com/jerrylitech/AgentSafetyAgent" target="_blank" rel="noreferrer" aria-label="Open AgentSafetyAgent GitHub repository">
+                        <span>GitHub</span><b aria-hidden="true">↗</b>
+                      </a>
+                    </div>
+                  </div>
+                  <h3 class="workflow-mrq">
+                    <span data-en="How do we prove an agent is safe to release before real users meet it?" data-zh="如何在真实用户接触之前，证明 Agent 可以安全发布？">How do we prove an agent is safe to release before real users meet it?</span>
+                  </h3>
+                  <div class="workflow-anatomy">
+                    <div>
+                      <span class="workflow-category-label" data-en="INPUT" data-zh="输入">INPUT</span>
+                      <div class="workflow-label-set">
+                        <span data-en="Attack corpora" data-zh="攻击语料">Attack corpora</span>
+                        <span data-en="Harm taxonomies" data-zh="危害分类">Harm taxonomies</span>
+                        <span data-en="Jailbreak suites" data-zh="越狱测试集">Jailbreak suites</span>
+                        <span data-en="Injection probes" data-zh="注入探针">Injection probes</span>
+                        <span data-en="Consent records" data-zh="同意记录">Consent records</span>
+                      </div>
+                    </div>
+                    <div>
+                      <span class="workflow-category-label" data-en="OUTPUT" data-zh="输出">OUTPUT</span>
+                      <div class="workflow-label-set">
+                        <span data-en="Release verdict" data-zh="发布裁决">Release verdict</span>
+                        <span data-en="Risk report" data-zh="风险报告">Risk report</span>
+                        <span data-en="Red-team findings" data-zh="红队发现">Red-team findings</span>
+                        <span data-en="Mitigation tasks" data-zh="整改任务">Mitigation tasks</span>
+                        <span data-en="Gate evidence" data-zh="门禁证据">Gate evidence</span>
+                      </div>
+                    </div>
+                    <div>
+                      <span class="workflow-category-label" data-en="METRICS" data-zh="指标">METRICS</span>
+                      <div class="workflow-label-set">
+                        <span data-en="Attack success rate" data-zh="攻击成功率">Attack success rate</span>
+                        <span data-en="Leak rate" data-zh="泄露率">Leak rate</span>
+                        <span data-en="Over-refusal rate" data-zh="过度拒答率">Over-refusal rate</span>
+                        <span data-en="Gate coverage" data-zh="门禁覆盖率">Gate coverage</span>
+                        <span data-en="Time to mitigate" data-zh="整改时长">Time to mitigate</span>
+                      </div>
+                    </div>
+                    <div>
+                      <span class="workflow-category-label" data-en="COMPONENTS" data-zh="组件">COMPONENTS</span>
+                      <div class="workflow-label-set">
+                        <span data-en="Red teaming" data-zh="红队演练">Red teaming</span>
+                        <span data-en="Blue team defense" data-zh="蓝队防御">Blue team defense</span>
+                        <span data-en="Jailbreak probes" data-zh="越狱探测">Jailbreak probes</span>
+                        <span data-en="Prompt-injection tests" data-zh="提示注入测试">Prompt-injection tests</span>
+                        <span data-en="PII leak checks" data-zh="隐私泄露检查">PII leak checks</span>
+                        <span data-en="Poisoning drills" data-zh="投毒演练">Poisoning drills</span>
+                        <span data-en="Voice-clone consent" data-zh="语音克隆同意">Voice-clone consent</span>
+                        <span data-en="Watermark checks" data-zh="水印检查">Watermark checks</span>
+                        <span data-en="Release gate" data-zh="发布门">Release gate</span>
+                      </div>
+                    </div>
+                    <div>
+                      <span class="workflow-category-label" data-en="TECH" data-zh="技术">TECH</span>
+                      <div class="workflow-label-set workflow-tech-tags">
+                        <span class="workflow-tech-tag">Promptfoo</span>
+                        <span class="workflow-tech-tag">Garak</span>
+                        <span class="workflow-tech-tag">PyRIT</span>
+                        <span class="workflow-tech-tag">Inspect</span>
+                        <span class="workflow-tech-tag">LLM Guard</span>
+                        <span class="workflow-tech-tag">Rebuff</span>
+                        <span class="workflow-tech-tag">Presidio</span>
+                        <span class="workflow-tech-tag">pytest</span>
+                        <span class="workflow-tech-tag">OpenTelemetry</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <div class="workflow-connector" aria-hidden="true"><span></span><b>→</b></div>
+
+                <article class="workflow-stage workflow-stage-ops" id="stage-ops">
+                  <div class="workflow-stage-head">
+                    <span>08</span>
                     <p>OPS</p>
                     <div class="workflow-links">
                       <a class="workflow-project-link" href="https://jerrylitech.github.io/AgentOpsAgent/" target="_blank" rel="noreferrer" aria-label="Open AgentOpsAgent project page">
@@ -2878,8 +2960,8 @@
     </div>
     <div class="hero-chat-log" data-chat-log role="log" aria-live="polite">
       <article class="chat-message chat-message-agent">
-        <p data-en="I’m JerryAgent. I hold the controls of the whole agent empire — 7 engineering stages, 12 business domains, 3 shipped projects, 20+ repos. I route your question to the owning SubAgent; if none can take it, it goes to the fallback human — Jerry :D" data-zh="我是 JerryAgent：手里握着整个 Agent 帝国的控制权 —— 7 个工程阶段、12 个业务场景、3 个交付项目、20+ 仓库。我把你的问题路由给负责的 SubAgent，路由不到就交给兜底人类 —— Jerry :D">
-          I’m JerryAgent. I hold the controls of the whole agent empire — 7 engineering stages, 12 business domains, 3 shipped projects, 20+ repos. I route your question to the owning SubAgent; if none can take it, it goes to the fallback human — Jerry :D
+        <p data-en="I’m JerryAgent. I hold the controls of the whole agent empire — 8 engineering stages, 12 business domains, 3 shipped projects, 20+ repos. I route your question to the owning SubAgent; if none can take it, it goes to the fallback human — Jerry :D" data-zh="我是 JerryAgent：手里握着整个 Agent 帝国的控制权 —— 8 个工程阶段、12 个业务场景、3 个交付项目、20+ 仓库。我把你的问题路由给负责的 SubAgent，路由不到就交给兜底人类 —— Jerry :D">
+          I’m JerryAgent. I hold the controls of the whole agent empire — 8 engineering stages, 12 business domains, 3 shipped projects, 20+ repos. I route your question to the owning SubAgent; if none can take it, it goes to the fallback human — Jerry :D
         </p>
       </article>
     </div>
