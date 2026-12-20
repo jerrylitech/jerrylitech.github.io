@@ -1596,26 +1596,11 @@ html[lang="en"] .hero-title > span:first-child {
     box-shadow 300ms ease;
 }
 
-.workflow-stage-ops {
-  grid-column: 1 / -1;
-}
-
-.workflow-stage-ops .workflow-anatomy {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-}
-
-.workflow-stage-safety {
-  grid-column: 1 / -1;
-}
-
-.workflow-stage-safety .workflow-anatomy {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-}
-
 .workflow-stage:nth-of-type(1)::after,
 .workflow-stage:nth-of-type(2)::after,
 .workflow-stage:nth-of-type(4)::after,
-.workflow-stage:nth-of-type(5)::after {
+.workflow-stage:nth-of-type(5)::after,
+.workflow-stage:nth-of-type(7)::after {
   position: absolute;
   top: 15px;
   right: -21px;
@@ -5594,6 +5579,8 @@ html[lang="zh"] .usecase-meta::before {
 .usecase-flow li:nth-child(4) .usecase-stage { --tag-color: var(--tag-4); }
 .usecase-flow li:nth-child(5) .usecase-stage { --tag-color: var(--tag-5); }
 .usecase-flow li:nth-child(6) .usecase-stage { --tag-color: var(--tag-1); }
+.usecase-flow li:nth-child(7) .usecase-stage { --tag-color: var(--tag-2); }
+.usecase-flow li:nth-child(8) .usecase-stage { --tag-color: var(--tag-3); }
 
 .usecase-flow p {
   color: var(--ink-soft);
@@ -5913,18 +5900,11 @@ html[lang="zh"] .usecase-meta::before {
     gap: 0;
   }
 
-  .workflow-stage-ops .workflow-anatomy {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .workflow-stage-safety .workflow-anatomy {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .workflow-stage:nth-of-type(1)::after,
   .workflow-stage:nth-of-type(2)::after,
   .workflow-stage:nth-of-type(4)::after,
-  .workflow-stage:nth-of-type(5)::after {
+  .workflow-stage:nth-of-type(5)::after,
+  .workflow-stage:nth-of-type(7)::after {
     display: none;
     content: none;
   }
