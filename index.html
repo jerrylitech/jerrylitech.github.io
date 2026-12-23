@@ -63,8 +63,9 @@
           <a href="#agent-ad" data-en="Advertising" data-zh="广告">Advertising</a>
           <a href="#agent-support" data-en="Customer Support" data-zh="客服">Customer Support</a>
           <a href="#agent-coding" data-en="Coding" data-zh="编程">Coding</a>
-          <a href="#agent-chip" data-en="Chip" data-zh="芯片">Chip</a>
+          <a href="#agent-rtl-coding" data-en="RTL Coding" data-zh="RTL 编程">RTL Coding</a>
           <a href="#agent-voice" data-en="Voice" data-zh="语音">Voice</a>
+          <a href="#agent-hk-voice" data-en="HK Voice" data-zh="香港语音">HK Voice</a>
           <a href="#agent-data" data-en="Data" data-zh="数据">Data</a>
           <a href="#agent-trading" data-en="Trading" data-zh="交易">Trading</a>
           <a href="#agent-med" data-en="Medical" data-zh="医疗">Medical</a>
@@ -94,9 +95,9 @@
       <div class="nav-item">
         <a class="nav-link" href="#projects" data-en="Projects" data-zh="项目">Projects<i class="nav-caret" aria-hidden="true"></i></a>
         <div class="nav-menu">
-          <a href="#chipagent">ChipAgent</a>
-          <a href="#chipagent-oss">ChipAgent (OSS)</a>
-          <a href="#voiceagent">VoiceAgent</a>
+          <a href="#rtl-coding-agent">RTL Coding Agent</a>
+          <a href="#rtl-coding-agent-oss">RTL Coding Agent (OSS)</a>
+          <a href="#hk-voice-agent">HK Voice Agent</a>
           <a href="#videoagent">VideoAgent</a>
           <a href="#lmpool">LMPool</a>
         </div>
@@ -152,8 +153,9 @@
         <a href="#agent-ad">广告</a>
         <a href="#agent-support">客服</a>
         <a href="#agent-coding">编程</a>
-        <a href="#agent-chip">芯片</a>
+        <a href="#agent-rtl-coding">RTL 编程</a>
         <a href="#agent-voice">语音</a>
+        <a href="#agent-hk-voice">香港语音</a>
         <a href="#agent-data">数据</a>
         <a href="#agent-trading">交易</a>
         <a href="#agent-med">医疗</a>
@@ -174,9 +176,9 @@
       </div>
     <a href="#projects"><span>05</span><span data-en="Projects" data-zh="项目">Projects</span></a>
       <div class="mobile-sub">
-        <a href="#chipagent">ChipAgent</a>
-        <a href="#chipagent-oss">ChipAgent (OSS)</a>
-        <a href="#voiceagent">VoiceAgent</a>
+        <a href="#rtl-coding-agent">RTL Coding Agent</a>
+        <a href="#rtl-coding-agent-oss">RTL Coding Agent (OSS)</a>
+        <a href="#hk-voice-agent">HK Voice Agent</a>
         <a href="#videoagent">VideoAgent</a>
         <a href="#lmpool">LMPool</a>
       </div>
@@ -1170,7 +1172,7 @@
           </div>
         </article>
 
-        <article class="usecase-card reveal" id="agent-chip">
+        <article class="usecase-card reveal" id="agent-rtl-coding">
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
@@ -1183,8 +1185,12 @@
               <span class="usecase-meta-tag" data-en="VERIFICATION" data-zh="验证">VERIFICATION</span>
               <span class="usecase-meta-tag" data-en="TESTBENCH" data-zh="测试平台">TESTBENCH</span>
             </div>
+            <div class="usecase-meta-row">
+              <span class="usecase-meta-label" data-en="DERIVED FROM" data-zh="派生自">DERIVED FROM</span>
+              <a class="usecase-meta-tag" href="#agent-coding" data-en="CODING AGENT" data-zh="编程 Agent">CODING AGENT</a>
+            </div>
           </div>
-          <h3 data-project-url="https://jerrylitech.github.io/ChipAgent/" data-en="Chip Agent" data-zh="芯片 Agent">Chip Agent</h3>
+          <h3 data-project-url="https://jerrylitech.github.io/RTLCodingAgent/" data-en="RTL Coding Agent" data-zh="RTL 编程 Agent">RTL Coding Agent</h3>
           <p data-en="Turn open RTL corpora into verified code models with a reproducible post-training pipeline." data-zh="用可复现的后训练管线，把开放 RTL 语料变成经过验证的代码模型。">Turn open RTL corpora into verified code models with a reproducible post-training pipeline.</p>
           <ol class="usecase-flow">
             <li><span class="usecase-stage">DATA</span><p data-en="Open RTL corpora, specs, testbenches; Ray Data funnel" data-zh="开放 RTL 语料、规范、测试平台；Ray Data 漏斗">Open RTL corpora, specs, testbenches; Ray Data funnel</p></li>
@@ -1206,28 +1212,67 @@
           <div class="usecase-meta">
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
+              <span class="usecase-meta-tag" data-en="CONSUMER" data-zh="消费">CONSUMER</span>
+              <span class="usecase-meta-tag" data-en="ENTERPRISE" data-zh="企业">ENTERPRISE</span>
               <span class="usecase-meta-tag" data-en="AUTOMOTIVE" data-zh="汽车">AUTOMOTIVE</span>
-              <span class="usecase-meta-tag" data-en="SMART COCKPIT" data-zh="智能座舱">SMART COCKPIT</span>
             </div>
             <div class="usecase-meta-row">
               <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
-              <span class="usecase-meta-tag" data-en="VOICE INTERACTION" data-zh="语音交互">VOICE INTERACTION</span>
+              <span class="usecase-meta-tag" data-en="ASR" data-zh="语音识别">ASR</span>
+              <span class="usecase-meta-tag" data-en="TTS" data-zh="语音合成">TTS</span>
+              <span class="usecase-meta-tag" data-en="S2S DIALOGUE" data-zh="端到端对话">S2S DIALOGUE</span>
+              <span class="usecase-meta-tag" data-en="STREAMING" data-zh="流式">STREAMING</span>
+            </div>
+          </div>
+          <h3 data-en="Voice Agent" data-zh="语音 Agent">Voice Agent</h3>
+          <p data-en="Turn open speech corpora into voice agents that hear, understand and speak — ASR, dialogue and TTS under one latency budget." data-zh="用开源语音语料构建能听、懂、说的语音 Agent：语音识别、对话、语音合成，压在同一条延迟预算里。">Turn open speech corpora into voice agents that hear, understand and speak — ASR, dialogue and TTS under one latency budget.</p>
+          <ol class="usecase-flow">
+            <li><span class="usecase-stage">DATA</span><p data-en="Open speech corpora, audio mixes; license-gated Ray Data funnel" data-zh="开源语音语料、音频混合；许可证门控的 Ray Data 漏斗">Open speech corpora, audio mixes; license-gated Ray Data funnel</p></li>
+            <li><span class="usecase-stage">MODEL</span><p data-en="Qwen3-ASR / SenseVoice + CosyVoice2, open weights" data-zh="Qwen3-ASR / SenseVoice + CosyVoice2，开源权重">Qwen3-ASR / SenseVoice + CosyVoice2, open weights</p></li>
+            <li><span class="usecase-stage">TRAIN</span><p data-en="verl SFT / GRPO for ASR, DPO for TTS, GRPO for the agent" data-zh="verl SFT / GRPO 训 ASR，DPO 训 TTS，GRPO 训 Agent">verl SFT / GRPO for ASR, DPO for TTS, GRPO for the agent</p></li>
+            <li><span class="usecase-stage">INFER</span><p data-en="SGLang-Omni MLX edge + vLLM server, streaming barge-in" data-zh="SGLang-Omni MLX 端侧 + vLLM 服务端，流式打断">SGLang-Omni MLX edge + vLLM server, streaming barge-in</p></li>
+            <li><span class="usecase-stage">HARNESS</span><p data-en="Scenario simulator, tool sandbox, trajectory replay" data-zh="场景模拟器、工具沙箱、轨迹回放">Scenario simulator, tool sandbox, trajectory replay</p></li>
+            <li><span class="usecase-stage">EVAL</span><p data-en="WER/CER, UTMOS, RTF, task success + latency gate" data-zh="WER/CER、UTMOS、RTF、任务成功率 + 延迟门">WER/CER, UTMOS, RTF, task success + latency gate</p></li>
+            <li><span class="usecase-stage">SAFETY</span><p data-en="Voice-clone consent, audio-injection probes, release gate" data-zh="声音克隆授权、音频注入探针、发布门">Voice-clone consent, audio-injection probes, release gate</p></li>
+            <li><span class="usecase-stage">OPS</span><p data-en="OTel + Prometheus, latency SLOs, bad-case flywheel" data-zh="OTel + Prometheus，延迟 SLO 与坏例飞轮">OTel + Prometheus, latency SLOs, bad-case flywheel</p></li>
+          </ol>
+          <div class="usecase-cost">
+            <span data-en="COST" data-zh="成本">COST</span>
+            <span data-en="GPU + audio walltime" data-zh="GPU + 音频墙钟">GPU + audio walltime</span>
+          </div>
+        </article>
+
+        <article class="usecase-card reveal" id="agent-hk-voice">
+          <div class="usecase-meta">
+            <div class="usecase-meta-row">
+              <span class="usecase-meta-label" data-en="INDUSTRY" data-zh="行业">INDUSTRY</span>
+              <span class="usecase-meta-tag" data-en="CONSUMER" data-zh="消费">CONSUMER</span>
+              <span class="usecase-meta-tag" data-en="ENTERPRISE" data-zh="企业">ENTERPRISE</span>
+              <span class="usecase-meta-tag" data-en="AUTOMOTIVE" data-zh="汽车">AUTOMOTIVE</span>
+            </div>
+            <div class="usecase-meta-row">
+              <span class="usecase-meta-label" data-en="FUNCTION" data-zh="职能">FUNCTION</span>
+              <span class="usecase-meta-tag" data-en="TRILINGUAL VOICE" data-zh="三语语音">TRILINGUAL VOICE</span>
               <span class="usecase-meta-tag" data-en="ASR" data-zh="语音识别">ASR</span>
               <span class="usecase-meta-tag" data-en="TTS" data-zh="语音合成">TTS</span>
               <span class="usecase-meta-tag" data-en="S2S DIALOGUE" data-zh="端到端对话">S2S DIALOGUE</span>
             </div>
+            <div class="usecase-meta-row">
+              <span class="usecase-meta-label" data-en="DERIVED FROM" data-zh="派生自">DERIVED FROM</span>
+              <a class="usecase-meta-tag" href="#agent-voice" data-en="VOICE AGENT" data-zh="语音 Agent">VOICE AGENT</a>
+            </div>
           </div>
-          <h3 data-project-url="https://jerrylitech.github.io/VoiceAgent/" data-en="Voice Agent" data-zh="语音 Agent">Voice Agent</h3>
-          <p data-en="Turn open speech corpora into an in-vehicle voice assistant that stays accurate, interruptible, and safe under cabin noise." data-zh="用开源语音语料打造车载语音助手：在座舱噪声下依然准确、可打断、可安全放行。">Turn open speech corpora into an in-vehicle voice assistant that stays accurate, interruptible, and safe under cabin noise.</p>
+          <h3 data-project-url="https://jerrylitech.github.io/HKVoiceAgent/" data-en="HK Voice Agent" data-zh="香港语音 Agent">HK Voice Agent</h3>
+          <p data-en="Turn open speech corpora into a multilingual voice assistant that understands Cantonese, Mandarin and English mixed in one conversation, knows which language to answer in, and stays accurate, interruptible and safe across cockpit, office and daily scenarios." data-zh="用开源语音语料打造多语言语音助手：同一段对话里听懂粤语、普通话、英语混说，知道该用哪种语言回答，在座舱、办公、日常场景里都准确、可打断、可安全放行。">Turn open speech corpora into a multilingual voice assistant that understands Cantonese, Mandarin and English mixed in one conversation, knows which language to answer in, and stays accurate, interruptible and safe across cockpit, office and daily scenarios.</p>
           <ol class="usecase-flow">
-            <li><span class="usecase-stage">DATA</span><p data-en="Open speech corpora, cabin noise mixes; license-gated Ray Data funnel" data-zh="开源语音语料、座舱噪声混合；许可证门控的 Ray Data 漏斗">Open speech corpora, cabin noise mixes; license-gated Ray Data funnel</p></li>
+            <li><span class="usecase-stage">DATA</span><p data-en="Open speech corpora, trilingual code-switching, scenario noise mixes; license-gated Ray Data funnel" data-zh="开源语音语料、三语混说、场景噪声混合；许可证门控的 Ray Data 漏斗">Open speech corpora, trilingual code-switching, scenario noise mixes; license-gated Ray Data funnel</p></li>
             <li><span class="usecase-stage">MODEL</span><p data-en="Qwen3-ASR / SenseVoice + CosyVoice2, open weights" data-zh="Qwen3-ASR / SenseVoice + CosyVoice2，开源权重">Qwen3-ASR / SenseVoice + CosyVoice2, open weights</p></li>
             <li><span class="usecase-stage">TRAIN</span><p data-en="verl SFT / GRPO for ASR, DPO for TTS, GRPO for the agent" data-zh="verl SFT / GRPO 训 ASR，DPO 训 TTS，GRPO 训 Agent">verl SFT / GRPO for ASR, DPO for TTS, GRPO for the agent</p></li>
             <li><span class="usecase-stage">INFER</span><p data-en="SGLang-Omni MLX edge + vLLM server, streaming barge-in" data-zh="SGLang-Omni MLX 端侧 + vLLM 服务端，流式打断">SGLang-Omni MLX edge + vLLM server, streaming barge-in</p></li>
-            <li><span class="usecase-stage">HARNESS</span><p data-en="Seeded cockpit simulator, tool sandbox, trajectory replay" data-zh="带种子座舱模拟器、工具沙箱、轨迹回放">Seeded cockpit simulator, tool sandbox, trajectory replay</p></li>
-            <li><span class="usecase-stage">EVAL</span><p data-en="WER/CER, UTMOS, RTF, task success + latency gate" data-zh="WER/CER、UTMOS、RTF、任务成功率 + 延迟门">WER/CER, UTMOS, RTF, task success + latency gate</p></li>
+            <li><span class="usecase-stage">HARNESS</span><p data-en="Seeded scenario simulator (cockpit / office / daily), tool sandbox, trajectory replay" data-zh="带种子场景模拟器（座舱 / 办公 / 日常）、工具沙箱、轨迹回放">Seeded scenario simulator (cockpit / office / daily), tool sandbox, trajectory replay</p></li>
+            <li><span class="usecase-stage">EVAL</span><p data-en="WER/CER/MER, UTMOS, RTF, task success, language-consistency + latency gate" data-zh="WER/CER/MER、UTMOS、RTF、任务成功率、语言一致性 + 延迟门">WER/CER/MER, UTMOS, RTF, task success, language-consistency + latency gate</p></li>
             <li><span class="usecase-stage">SAFETY</span><p data-en="Voice-clone consent, audio-injection probes, release gate" data-zh="声音克隆授权、音频注入探针、发布门">Voice-clone consent, audio-injection probes, release gate</p></li>
-            <li><span class="usecase-stage">OPS</span><p data-en="OTel + Prometheus, cabin latency SLOs, bad-case flywheel" data-zh="OTel + Prometheus，座舱延迟 SLO 与坏例飞轮">OTel + Prometheus, cabin latency SLOs, bad-case flywheel</p></li>
+            <li><span class="usecase-stage">OPS</span><p data-en="OTel + Prometheus, latency SLOs, bad-case flywheel" data-zh="OTel + Prometheus，延迟 SLO 与坏例飞轮">OTel + Prometheus, latency SLOs, bad-case flywheel</p></li>
           </ol>
           <div class="usecase-cost">
             <span data-en="COST" data-zh="成本">COST</span>
@@ -1689,7 +1734,7 @@
       </div>
 
       <div class="project-dossier-list">
-        <article class="project-dossier reveal" id="chipagent" data-index="01">
+        <article class="project-dossier reveal" id="rtl-coding-agent" data-index="01">
           <header class="project-dossier-head">
             <span class="work-number">01</span>
             <span class="work-type" data-en="DATA" data-zh="数据">DATA</span>
@@ -1702,7 +1747,7 @@
 
           <div class="project-dossier-title">
             <div>
-              <span class="project-dossier-label">CHIPAGENT</span>
+              <span class="project-dossier-label">RTL CODING AGENT</span>
               <h3 data-en="Verifiable-reward post-training for domain-specific RTL code generation." data-zh="面向领域 RTL 代码生成的可验证奖励后训练。">
                 Verifiable-reward post-training for domain-specific RTL code generation.
               </h3>
@@ -1746,13 +1791,13 @@
             </div>
           </div>
 
-          <div class="project-dossier-metrics" aria-label="ChipAgent project evidence">
+          <div class="project-dossier-metrics" aria-label="RTL Coding Agent project evidence">
             <div><strong>2</strong><span data-en="training paradigms" data-zh="训练范式">training paradigms</span></div>
             <div><strong>3</strong><span data-en="validation methods" data-zh="验证方法">validation methods</span></div>
             <div><strong>+31.6%</strong><span data-en="training gain" data-zh="训练收益">training gain</span></div>
           </div>
 
-          <section class="project-dossier-details" aria-label="ChipAgent full project details">
+          <section class="project-dossier-details" aria-label="RTL Coding Agent full project details">
             <div class="project-dossier-detail-body">
               <div class="dossier-detail-grid dossier-detail-grid-three">
                 <section>
@@ -1814,7 +1859,7 @@
           </section>
         </article>
 
-        <article class="project-dossier reveal" id="chipagent-oss" data-index="02">
+        <article class="project-dossier reveal" id="rtl-coding-agent-oss" data-index="02">
           <header class="project-dossier-head">
             <span class="work-number">02</span>
             <span class="work-type" data-en="DATA" data-zh="数据">DATA</span>
@@ -1829,7 +1874,7 @@
 
           <div class="project-dossier-title">
             <div>
-              <span class="project-dossier-label">CHIPAGENT (OSS)</span>
+              <span class="project-dossier-label">RTL CODING AGENT (OSS)</span>
               <h3 data-en="Post-training pipeline for RTL code models." data-zh="面向 RTL 代码模型的后训练管线。">
                 Post-training pipeline for RTL code models.
               </h3>
@@ -1841,8 +1886,8 @@
 
           <div class="project-dossier-overview">
             <figure class="project-dossier-proof project-dossier-proof-video">
-              <a class="lightbox-trigger" href="assets/chipagent-oss/chipagent-oss-architecture.svg" data-lightbox-src="assets/chipagent-oss/chipagent-oss-architecture.svg" data-lightbox-alt="ChipAgent OSS lifecycle architecture">
-                <img src="assets/chipagent-oss/chipagent-oss-architecture.svg" alt="" loading="lazy" data-en-src="assets/chipagent-oss/chipagent-oss-architecture.svg" data-zh-src="assets/chipagent-oss/chipagent-oss-architecture-zh.svg" data-en-alt="ChipAgent OSS lifecycle architecture" data-zh-alt="ChipAgent OSS 生命周期架构">
+              <a class="lightbox-trigger" href="assets/rtl-coding-agent-oss/rtl-coding-agent-oss-architecture.svg" data-lightbox-src="assets/rtl-coding-agent-oss/rtl-coding-agent-oss-architecture.svg" data-lightbox-alt="RTL Coding Agent (OSS) lifecycle architecture">
+                <img src="assets/rtl-coding-agent-oss/rtl-coding-agent-oss-architecture.svg" alt="" loading="lazy" data-en-src="assets/rtl-coding-agent-oss/rtl-coding-agent-oss-architecture.svg" data-zh-src="assets/rtl-coding-agent-oss/rtl-coding-agent-oss-architecture-zh.svg" data-en-alt="RTL Coding Agent (OSS) lifecycle architecture" data-zh-alt="RTL Coding Agent (OSS) 生命周期架构">
               </a>
               <figcaption>
                 <span data-en="TECHNICAL ARCHITECTURE" data-zh="技术架构">TECHNICAL ARCHITECTURE</span>
@@ -1873,26 +1918,26 @@
             </div>
           </div>
 
-          <div class="project-dossier-metrics" aria-label="ChipAgent project scope">
+          <div class="project-dossier-metrics" aria-label="RTL Coding Agent project scope">
             <div><strong>7</strong><span data-en="lifecycle stages" data-zh="生命周期阶段">lifecycle stages</span></div>
             <div><strong>3</strong><span data-en="reward layers" data-zh="奖励层级">reward layers</span></div>
             <div><strong>2</strong><span data-en="simulators cross-check" data-zh="仿真器交叉验证">simulators cross-check</span></div>
           </div>
 
           <div class="project-dossier-actions">
-            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/ChipAgent/" target="_blank" rel="noreferrer">
+            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/RTLCodingAgent/" target="_blank" rel="noreferrer">
               <svg class="project-page-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M7 7h.01M10 7h.01"/><path d="M8 13h6"/></svg>
-              <span>ChipAgent</span>
+              <span>RTL Coding Agent</span>
               <span aria-hidden="true">↗</span>
             </a>
-            <a class="project-action" href="https://github.com/jerrylitech/ChipAgent" target="_blank" rel="noreferrer">
+            <a class="project-action" href="https://github.com/jerrylitech/RTLCodingAgent" target="_blank" rel="noreferrer">
               <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7C5.7.7.7 5.7.7 12c0 5 3.3 9.2 7.8 10.7.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.7 7.8-10.7C23.3 5.7 18.3.7 12 .7z"/></svg>
-              <span>ChipAgent</span>
+              <span>RTL Coding Agent</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <section class="project-dossier-details" aria-label="ChipAgent full project details">
+          <section class="project-dossier-details" aria-label="RTL Coding Agent full project details">
             <div class="project-dossier-detail-body">
               <div class="dossier-detail-grid dossier-detail-grid-three">
                 <section>
@@ -1920,8 +1965,8 @@
 
               <div class="dossier-evidence-grid">
                 <figure class="dossier-evidence-card dossier-evidence-card-figure">
-                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/chipagent-oss/reward-ladder.svg" data-lightbox-alt="Progressive reward ladder example values">
-                    <img src="assets/chipagent-oss/reward-ladder.svg" alt="" loading="lazy" data-en-src="assets/chipagent-oss/reward-ladder.svg" data-zh-src="assets/chipagent-oss/reward-ladder-zh.svg" data-en-alt="Progressive reward ladder example values" data-zh-alt="递进奖励阶梯示例分值">
+                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/rtl-coding-agent-oss/reward-ladder.svg" data-lightbox-alt="Progressive reward ladder example values">
+                    <img src="assets/rtl-coding-agent-oss/reward-ladder.svg" alt="" loading="lazy" data-en-src="assets/rtl-coding-agent-oss/reward-ladder.svg" data-zh-src="assets/rtl-coding-agent-oss/reward-ladder-zh.svg" data-en-alt="Progressive reward ladder example values" data-zh-alt="递进奖励阶梯示例分值">
                   </button>
                   <figcaption>
                     <span>01 / REWARD LADDER</span>
@@ -1929,8 +1974,8 @@
                   </figcaption>
                 </figure>
                 <figure class="dossier-evidence-card dossier-evidence-card-figure">
-                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/chipagent-oss/distributed.svg" data-lightbox-alt="Distributed stack per stage">
-                    <img src="assets/chipagent-oss/distributed.svg" alt="" loading="lazy" data-en-src="assets/chipagent-oss/distributed.svg" data-zh-src="assets/chipagent-oss/distributed-zh.svg" data-en-alt="Distributed stack per stage" data-zh-alt="各阶段分布式栈">
+                  <button class="lightbox-trigger" type="button" data-lightbox-src="assets/rtl-coding-agent-oss/distributed.svg" data-lightbox-alt="Distributed stack per stage">
+                    <img src="assets/rtl-coding-agent-oss/distributed.svg" alt="" loading="lazy" data-en-src="assets/rtl-coding-agent-oss/distributed.svg" data-zh-src="assets/rtl-coding-agent-oss/distributed-zh.svg" data-en-alt="Distributed stack per stage" data-zh-alt="各阶段分布式栈">
                   </button>
                   <figcaption>
                     <span>02 / DISTRIBUTED</span>
@@ -1954,7 +1999,7 @@
           </section>
         </article>
 
-        <article class="project-dossier reveal" id="voiceagent" data-index="03">
+        <article class="project-dossier reveal" id="hk-voice-agent" data-index="03">
           <header class="project-dossier-head">
             <span class="work-number">03</span>
             <span class="work-type" data-en="DATA" data-zh="数据">DATA</span>
@@ -1970,77 +2015,77 @@
 
           <div class="project-dossier-title">
             <div>
-              <span class="project-dossier-label">VOICEAGENT</span>
-              <h3 data-en="A post-training lifecycle for in-vehicle voice agents." data-zh="面向车载语音 Agent 的后训练全生命周期。">
-                A post-training lifecycle for in-vehicle voice agents.
+              <span class="project-dossier-label">HK VOICE AGENT</span>
+              <h3 data-en="A post-training lifecycle for multilingual voice agents." data-zh="面向多语言语音 Agent 的后训练全生命周期。">
+                A post-training lifecycle for multilingual voice agents.
               </h3>
             </div>
-            <p data-en="How can a voice agent stay accurate, interruptible, and safe under cabin noise, accents, and ambiguous commands?" data-zh="在座舱噪声、口音与歧义指令下，语音 Agent 如何保持准确、可打断、可安全放行？">
-              How can a voice agent stay accurate, interruptible, and safe under cabin noise, accents, and ambiguous commands?
+            <p data-en="How can a voice agent stay accurate, interruptible, and safe when Cantonese, Mandarin and English mix in one conversation — under noise, accents, and ambiguous commands?" data-zh="当粤语、普通话、英语在同一段对话里混说，语音 Agent 如何在噪声、口音与歧义指令下保持准确、可打断、可安全放行？">
+              How can a voice agent stay accurate, interruptible, and safe when Cantonese, Mandarin and English mix in one conversation — under noise, accents, and ambiguous commands?
             </p>
           </div>
 
           <div class="project-dossier-overview">
             <figure class="project-dossier-proof">
-              <a class="lightbox-trigger" href="assets/voiceagent/voiceagent-architecture.svg" data-lightbox-src="assets/voiceagent/voiceagent-architecture.svg" data-lightbox-alt="VoiceAgent lifecycle architecture">
-                <img src="assets/voiceagent/voiceagent-architecture.svg" alt="" loading="lazy" data-en-src="assets/voiceagent/voiceagent-architecture.svg" data-zh-src="assets/voiceagent/voiceagent-architecture-zh.svg" data-en-alt="VoiceAgent lifecycle architecture" data-zh-alt="VoiceAgent 生命周期架构">
+              <a class="lightbox-trigger" href="assets/hk-voice-agent/hk-voice-agent-architecture.svg" data-lightbox-src="assets/hk-voice-agent/hk-voice-agent-architecture.svg" data-lightbox-alt="HK Voice Agent lifecycle architecture">
+                <img src="assets/hk-voice-agent/hk-voice-agent-architecture.svg" alt="" loading="lazy" data-en-src="assets/hk-voice-agent/hk-voice-agent-architecture.svg" data-zh-src="assets/hk-voice-agent/hk-voice-agent-architecture-zh.svg" data-en-alt="HK Voice Agent lifecycle architecture" data-zh-alt="HK Voice Agent 生命周期架构">
               </a>
               <figcaption>
                 <span data-en="TECHNICAL ARCHITECTURE" data-zh="技术架构">TECHNICAL ARCHITECTURE</span>
-                <strong data-en="A license-gated data flywheel, gated rewards, a seeded cockpit harness, and red/blue release gates form one closed lifecycle." data-zh="许可证门控的数据飞轮、门控奖励、带种子的座舱 Harness 与红蓝发布门构成一条闭环生命周期。">A license-gated data flywheel, gated rewards, a seeded cockpit harness, and red/blue release gates form one closed lifecycle.</strong>
+                <strong data-en="A license-gated data flywheel, gated rewards, a seeded scenario harness, and red/blue release gates form one closed lifecycle." data-zh="许可证门控的数据飞轮、门控奖励、带种子的场景 Harness 与红蓝发布门构成一条闭环生命周期。">A license-gated data flywheel, gated rewards, a seeded scenario harness, and red/blue release gates form one closed lifecycle.</strong>
               </figcaption>
             </figure>
 
             <div class="project-dossier-summary">
               <div class="project-dossier-point">
                 <span data-en="CONTEXT" data-zh="问题">CONTEXT</span>
-                <p data-en="Cabin voice is a hard product condition: noise, barge-in, multi-zone mic arrays, accents, and ambiguous commands. A demo-grade ASR is not a trustworthy assistant; every lifecycle stage needs an executable contract, not a slide." data-zh="座舱语音是苛刻的产品条件：噪声、打断、多音区麦克风阵列、口音与歧义指令。演示级 ASR 不是可信助手；每个生命周期阶段都需要可执行契约，而不是幻灯片。">
-                  Cabin voice is a hard product condition: noise, barge-in, multi-zone mic arrays, accents, and ambiguous commands. A demo-grade ASR is not a trustworthy assistant; every lifecycle stage needs an executable contract, not a slide.
+                <p data-en="Hong Kong voice is a hard product condition: Cantonese, Mandarin and English code-switching inside one turn, noise, barge-in, multi-zone mic arrays, and ambiguous commands. A demo-grade ASR is not a trustworthy assistant; every lifecycle stage needs an executable contract, not a slide." data-zh="香港语音是苛刻的产品条件：粤语、普通话、英语在同一话轮内混说，加上噪声、打断、多音区麦克风阵列与歧义指令。演示级 ASR 不是可信助手；每个生命周期阶段都需要可执行契约，而不是幻灯片。">
+                  Hong Kong voice is a hard product condition: Cantonese, Mandarin and English code-switching inside one turn, noise, barge-in, multi-zone mic arrays, and ambiguous commands. A demo-grade ASR is not a trustworthy assistant; every lifecycle stage needs an executable contract, not a slide.
                 </p>
               </div>
               <div class="project-dossier-point">
                 <span data-en="MY WORK" data-zh="我的工作">MY WORK</span>
-                <p data-en="Designed and built the bilingual lifecycle blueprint end to end: license-gated audio funnel and synthesis QC, SFT/GRPO/DPO training configs, a seeded cockpit simulator with a six-segment trajectory schema, metric and safety gates, telemetry, and an ops runbook — all reproducible from the public repo." data-zh="端到端设计并构建双语生命周期蓝图：许可证门控的音频漏斗与合成质检、SFT/GRPO/DPO 训练配置、带种子的座舱模拟器与六段式轨迹模式、指标与安全门、遥测与运维手册——全部可从公开仓库复现。">
-                  Designed and built the bilingual lifecycle blueprint end to end: license-gated audio funnel and synthesis QC, SFT/GRPO/DPO training configs, a seeded cockpit simulator with a six-segment trajectory schema, metric and safety gates, telemetry, and an ops runbook — all reproducible from the public repo.
+                <p data-en="Designed and built the bilingual lifecycle blueprint end to end: license-gated audio funnel and synthesis QC, SFT/GRPO/DPO training configs, a seeded scenario simulator and trilingual reply-language policy with a six-segment trajectory schema, a full-duplex session manager, metric and safety gates, telemetry, and an ops runbook — all reproducible from the public repo." data-zh="端到端设计并构建双语生命周期蓝图：许可证门控的音频漏斗与合成质检、SFT/GRPO/DPO 训练配置、带种子的场景模拟器、三语回答语言策略与六段式轨迹模式、全双工会话管理器、指标与安全门、遥测与运维手册——全部可从公开仓库复现。">
+                  Designed and built the bilingual lifecycle blueprint end to end: license-gated audio funnel and synthesis QC, SFT/GRPO/DPO training configs, a seeded scenario simulator and trilingual reply-language policy with a six-segment trajectory schema, a full-duplex session manager, metric and safety gates, telemetry, and an ops runbook — all reproducible from the public repo.
                 </p>
               </div>
               <div class="project-dossier-point">
                 <span data-en="EVIDENCE" data-zh="结果">EVIDENCE</span>
-                <p data-en="A public repo with ten bilingual design docs, four training configs, a deterministic cockpit simulator, and 15 CPU contract tests; CI and project Pages are live. The plan-only scope is stated, not hidden: training and serving configs execute at production kickoff." data-zh="公开仓库含十份双语设计文档、四份训练配置、确定性座舱模拟器与 15 个 CPU 契约测试；CI 与项目 Pages 已上线。方案先行的边界被明确声明：训练与推理配置在生产启动时执行。">
-                  A public repo with ten bilingual design docs, four training configs, a deterministic cockpit simulator, and 15 CPU contract tests; CI and project Pages are live. The plan-only scope is stated, not hidden: training and serving configs execute at production kickoff.
+                <p data-en="A public repo with twelve bilingual design docs, four training configs, a deterministic scenario simulator, and 76 CPU contract tests; CI and project Pages are live. The plan-only scope is stated, not hidden: training and serving configs execute at production kickoff." data-zh="公开仓库含十二份双语设计文档、四份训练配置、确定性场景模拟器与 76 个 CPU 契约测试；CI 与项目 Pages 已上线。方案先行的边界被明确声明：训练与推理配置在生产启动时执行。">
+                  A public repo with twelve bilingual design docs, four training configs, a deterministic scenario simulator, and 76 CPU contract tests; CI and project Pages are live. The plan-only scope is stated, not hidden: training and serving configs execute at production kickoff.
                 </p>
               </div>
 
             </div>
           </div>
 
-          <div class="project-dossier-metrics" aria-label="VoiceAgent project scope">
+          <div class="project-dossier-metrics" aria-label="HK Voice Agent project scope">
             <div><strong>8</strong><span data-en="lifecycle stages" data-zh="生命周期阶段">lifecycle stages</span></div>
             <div><strong>4</strong><span data-en="training configs" data-zh="训练配置">training configs</span></div>
-            <div><strong>15</strong><span data-en="contract tests" data-zh="契约测试">contract tests</span></div>
+            <div><strong>76</strong><span data-en="contract tests" data-zh="契约测试">contract tests</span></div>
           </div>
 
           <div class="project-dossier-actions">
-            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/VoiceAgent/" target="_blank" rel="noreferrer">
+            <a class="project-action project-action-primary" href="https://jerrylitech.github.io/HKVoiceAgent/" target="_blank" rel="noreferrer">
               <svg class="project-page-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M7 7h.01M10 7h.01"/><path d="M8 13h6"/></svg>
-              <span>VoiceAgent</span>
+              <span>HK Voice Agent</span>
               <span aria-hidden="true">↗</span>
             </a>
-            <a class="project-action" href="https://github.com/jerrylitech/VoiceAgent" target="_blank" rel="noreferrer">
+            <a class="project-action" href="https://github.com/jerrylitech/HKVoiceAgent" target="_blank" rel="noreferrer">
               <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7C5.7.7.7 5.7.7 12c0 5 3.3 9.2 7.8 10.7.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.7 7.8-10.7C23.3 5.7 18.3.7 12 .7z"/></svg>
-              <span>VoiceAgent</span>
+              <span>HK Voice Agent</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <section class="project-dossier-details" aria-label="VoiceAgent full project details">
+          <section class="project-dossier-details" aria-label="HK Voice Agent full project details">
             <div class="project-dossier-detail-body">
               <div class="dossier-detail-grid">
                 <section>
                   <span>01 / DATA FLYWHEEL</span>
                   <h4 data-en="No hour of audio enters training before its license is audited." data-zh="任何一小时的音频，先过许可证审计再进训练。">No hour of audio enters training before its license is audited.</h4>
-                  <p data-en="Five public corpora pass a per-source license gate into a Ray Data funnel: decode, 16 kHz mono, VAD, forced alignment, langID, dedup, and SNR filtering. CosyVoice2 synthesis covers cabin long-tail conditions behind three QC preventions — distortion, distribution shift, and answer contamination. Releases ship manifests only; raw audio is never re-uploaded." data-zh="五个公开语料库逐源通过许可证门，进入 Ray Data 漏斗：解码、16 kHz 单声道、VAD、强制对齐、语种识别、去重与信噪比过滤。CosyVoice2 合成覆盖座舱长尾条件，并受防失真、防分布偏移、防答案污染三道质检约束。发布只含清单，原始音频绝不回传。">
-                    Five public corpora pass a per-source license gate into a Ray Data funnel: decode, 16 kHz mono, VAD, forced alignment, langID, dedup, and SNR filtering. CosyVoice2 synthesis covers cabin long-tail conditions behind three QC preventions — distortion, distribution shift, and answer contamination. Releases ship manifests only; raw audio is never re-uploaded.
+                  <p data-en="Eight public corpora pass a per-source license gate into a Ray Data funnel: decode, 16 kHz mono, VAD, forced alignment, langID, dedup, and SNR filtering. CosyVoice2 synthesis covers scenario long-tail conditions behind three QC preventions — distortion, distribution shift, and answer contamination. Releases ship manifests only; raw audio is never re-uploaded." data-zh="八个公开语料库逐源通过许可证门，进入 Ray Data 漏斗：解码、16 kHz 单声道、VAD、强制对齐、语种识别、去重与信噪比过滤。CosyVoice2 合成覆盖场景长尾条件，并受防失真、防分布偏移、防答案污染三道质检约束。发布只含清单，原始音频绝不回传。">
+                    Eight public corpora pass a per-source license gate into a Ray Data funnel: decode, 16 kHz mono, VAD, forced alignment, langID, dedup, and SNR filtering. CosyVoice2 synthesis covers scenario long-tail conditions behind three QC preventions — distortion, distribution shift, and answer contamination. Releases ship manifests only; raw audio is never re-uploaded.
                   </p>
                 </section>
                 <section>
@@ -2052,9 +2097,9 @@
                 </section>
                 <section>
                   <span>03 / HARNESS + EVAL</span>
-                  <h4 data-en="A seeded cockpit simulator makes every episode replayable evidence." data-zh="带种子的座舱模拟器让每个回合都可回放取证。">A seeded cockpit simulator makes every episode replayable evidence.</h4>
-                  <p data-en="The harness simulates cabin noise, barge-in, and multi-zone speech, drives a closed tool-calling sandbox, and records six-segment trajectories with hotword biasing and diarization. Eval pairs WER/CER/SEAME and UTMOS/DNSMOS with RTF, task success, tool-call accuracy, barge-in recovery, post-stop wait, and contamination checks." data-zh="Harness 模拟座舱噪声、打断与多音区语音，驱动封闭的工具调用沙箱，并以六段式轨迹记录热词偏置与说话人分离。评测将 WER/CER/SEAME、UTMOS/DNSMOS 与 RTF、任务成功率、工具调用准确率、打断恢复、停说后等待及污染检查联合衡量。">
-                    The harness simulates cabin noise, barge-in, and multi-zone speech, drives a closed tool-calling sandbox, and records six-segment trajectories with hotword biasing and diarization. Eval pairs WER/CER/SEAME and UTMOS/DNSMOS with RTF, task success, tool-call accuracy, barge-in recovery, post-stop wait, and contamination checks.
+                  <h4 data-en="A seeded scenario simulator makes every episode replayable evidence." data-zh="带种子的场景模拟器让每个回合都可回放取证。">A seeded scenario simulator makes every episode replayable evidence.</h4>
+                  <p data-en="The harness simulates scenario noise, barge-in, multi-zone speech and trilingual code-switching across cockpit, office and daily families, drives a closed tool-calling sandbox, and records six-segment trajectories with hotword biasing and diarization. Eval pairs WER/CER/SEAME and UTMOS/DNSMOS with RTF, task success, tool-call accuracy, barge-in recovery, post-stop wait, language consistency, and contamination checks." data-zh="Harness 模拟场景噪声、打断、多音区语音与三语混说，覆盖座舱、办公、日常场景族，驱动封闭的工具调用沙箱，并以六段式轨迹记录热词偏置与说话人分离。评测将 WER/CER/SEAME、UTMOS/DNSMOS 与 RTF、任务成功率、工具调用准确率、打断恢复、停说后等待、语言一致性及污染检查联合衡量。">
+                    The harness simulates scenario noise, barge-in, multi-zone speech and trilingual code-switching across cockpit, office and daily families, drives a closed tool-calling sandbox, and records six-segment trajectories with hotword biasing and diarization. Eval pairs WER/CER/SEAME and UTMOS/DNSMOS with RTF, task success, tool-call accuracy, barge-in recovery, post-stop wait, language consistency, and contamination checks.
                   </p>
                 </section>
                 <section>
@@ -2066,7 +2111,7 @@
                 </section>
               </div>
 
-              <div class="dossier-flow" aria-label="VoiceAgent cockpit workflow">
+              <div class="dossier-flow" aria-label="HK Voice Agent workflow">
                 <div><span>01</span><strong data-en="Listen" data-zh="听清">Listen</strong><small data-en="ASR + hotwords" data-zh="ASR + 热词">ASR + hotwords</small></div>
                 <i aria-hidden="true">→</i>
                 <div><span>02</span><strong data-en="Understand" data-zh="听懂">Understand</strong><small data-en="plan + reference" data-zh="规划 + 指代">plan + reference</small></div>
@@ -2084,11 +2129,11 @@
                   <h4 data-en="CPU-only contract tests prove the contracts before any GPU run." data-zh="任何 GPU 运行之前，CPU 契约测试先验证契约。">CPU-only contract tests prove the contracts before any GPU run.</h4>
                 </div>
                 <ul>
-                  <li data-en="Pytest covers cockpit-simulator determinism, metric definitions, and synthesis QC gates — 15 tests, no network, no audio hardware." data-zh="Pytest 覆盖座舱模拟器确定性、指标定义与合成质检门——15 个测试，无网络、无音频硬件。">
-                    Pytest covers cockpit-simulator determinism, metric definitions, and synthesis QC gates — 15 tests, no network, no audio hardware.
+                  <li data-en="Pytest covers scenario-simulator determinism, metric definitions, and synthesis QC gates — 76 tests, no network, no audio hardware." data-zh="Pytest 覆盖场景模拟器确定性、指标定义与合成质检门——76 个测试，无网络、无音频硬件。">
+                    Pytest covers scenario-simulator determinism, metric definitions, and synthesis QC gates — 76 tests, no network, no audio hardware.
                   </li>
-                  <li data-en="CI runs ruff lint and format gates plus the full test suite; make plan / sim / qa dry-run the flywheel, an episode, and the QA loop locally." data-zh="CI 执行 ruff lint 与格式门及完整测试；make plan / sim / qa 在本地干跑飞轮、回合与质检闭环。">
-                    CI runs ruff lint and format gates plus the full test suite; make plan / sim / qa dry-run the flywheel, an episode, and the QA loop locally.
+                  <li data-en="CI runs ruff lint and format gates plus the full test suite; make plan / sim / duplex / trilingual / qa dry-run the flywheel, episodes, and the QA loop locally." data-zh="CI 执行 ruff lint 与格式门及完整测试；make plan / sim / duplex / trilingual / qa 在本地干跑飞轮、回合与质检闭环。">
+                    CI runs ruff lint and format gates plus the full test suite; make plan / sim / duplex / trilingual / qa dry-run the flywheel, episodes, and the QA loop locally.
                   </li>
                 </ul>
               </div>

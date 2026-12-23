@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
-  <title id="title">VoiceAgent 生命周期架构</title>
-  <desc id="desc">四层语音生命周期：许可证门控的数据飞轮、SFT/GRPO/DPO 训练、带种子的座舱 Harness，以及评测/安全/运维发布门，并以坏例闭环回流。</desc>
+  <title id="title">HK Voice Agent 生命周期架构</title>
+  <desc id="desc">四层语音生命周期：许可证门控的数据飞轮、SFT/GRPO/DPO 训练、带种子的场景 Harness，以及评测/安全/运维发布门，并以坏例闭环回流。</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}.amber{fill:#b45309}
@@ -23,8 +23,8 @@
 
   <rect class="bg" x="0" y="0" width="1800" height="1000"/>
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
-  <text class="title ink" x="60" y="62">VoiceAgent</text>
-  <text class="subtitle muted" x="340" y="60">语音全生命周期架构</text>
+  <text class="title ink" x="60" y="62">HK Voice Agent</text>
+  <text class="subtitle muted" x="430" y="60">语音全生命周期架构</text>
   <text class="mono blue" x="1408" y="58">方案蓝图 · 2026</text>
 
   <!-- 01 / 数据飞轮 -->
@@ -33,9 +33,9 @@
   <text class="box-title ink" x="78" y="208">语料 → 门控训练数据</text>
   <rect class="panel-soft" x="78" y="236" width="334" height="104"/>
   <text class="mono blue" x="96" y="261">许可证门</text>
-  <text class="box-title ink" x="96" y="289">5 个公开语料库过审</text>
-  <text class="box-copy muted" x="96" y="312">WenetSpeech · AISHELL-3 · Common Voice</text>
-  <text class="box-copy muted" x="96" y="331">LibriSpeech · GigaSpeech</text>
+  <text class="box-title ink" x="96" y="289">8 个公开语料库过审</text>
+  <text class="box-copy muted" x="96" y="312">WenetSpeech(-Yue) · AISHELL-3 · Common Voice</text>
+  <text class="box-copy muted" x="96" y="331">LibriSpeech · GigaSpeech · CantoMap · SEAME</text>
   <path class="arrow" d="M245 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="78" y="364" width="334" height="104"/>
   <text class="mono blue" x="96" y="389">音频漏斗</text>
@@ -47,7 +47,7 @@
   <text class="mono blue" x="96" y="517">合成质检</text>
   <text class="box-title ink" x="96" y="545">CosyVoice2 补长尾</text>
   <text class="box-copy muted" x="96" y="568">防失真 / 防偏移 / 防答案污染</text>
-  <text class="box-copy muted" x="96" y="587">座舱噪声 · 打断 · 口音</text>
+  <text class="box-copy muted" x="96" y="587">语码转换 · 场景噪声 · 口音</text>
   <path class="arrow" d="M245 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="78" y="620" width="334" height="104"/>
   <text class="mono blue" x="96" y="645">版本化发布</text>
@@ -76,7 +76,7 @@
   <text class="mono blue" x="516" y="517">DPO · TTS</text>
   <text class="box-title ink" x="516" y="545">CosyVoice2 偏好对</text>
   <text class="box-copy muted" x="516" y="568">UTMOS / NISQA 离线标注</text>
-  <text class="box-copy muted" x="516" y="587">韵律 · 自然度 · 座舱适配</text>
+  <text class="box-copy muted" x="516" y="587">韵律 · 自然度 · 混语合成</text>
   <path class="arrow" d="M665 596V619" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="498" y="620" width="334" height="104"/>
   <text class="mono blue" x="516" y="645">GRPO · AGENT</text>
@@ -85,15 +85,15 @@
   <text class="box-copy muted" x="516" y="715">单策略、按任务条件化</text>
   <text class="mono muted" x="498" y="768">verl + Ray · 见 docs/distributed.md</text>
 
-  <!-- 03 / 座舱 Harness -->
+  <!-- 03 / 场景 Harness -->
   <rect class="panel" x="890" y="130" width="390" height="700"/>
-  <text class="label blue" x="918" y="170">03 / 座舱 HARNESS</text>
-  <text class="box-title ink" x="918" y="208">带种子的座舱回合</text>
+  <text class="label blue" x="918" y="170">03 / 场景 HARNESS</text>
+  <text class="box-title ink" x="918" y="208">带种子的场景回合</text>
   <rect class="panel-soft" x="918" y="236" width="334" height="104"/>
-  <text class="mono blue" x="936" y="261">座舱模拟</text>
-  <text class="box-title ink" x="936" y="289">噪声 · 打断 · 多音区</text>
+  <text class="mono blue" x="936" y="261">场景模拟</text>
+  <text class="box-title ink" x="936" y="289">座舱 / 办公 / 日常</text>
   <text class="box-copy muted" x="936" y="312">确定性可复现回合</text>
-  <text class="box-copy muted" x="936" y="331">口音 · 指代 · 歧义指令</text>
+  <text class="box-copy muted" x="936" y="331">噪声 · 打断 · 混语 · 口音</text>
   <path class="arrow" d="M1085 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="918" y="364" width="334" height="104"/>
   <text class="mono blue" x="936" y="389">闭环</text>
@@ -110,9 +110,9 @@
   <rect class="accent" x="918" y="620" width="334" height="104"/>
   <text class="mono blue" x="936" y="645">工具沙箱</text>
   <text class="box-title ink" x="936" y="673">封闭动作集</text>
-  <text class="box-copy muted" x="936" y="696">座舱内不允许自由 shell</text>
+  <text class="box-copy muted" x="936" y="696">任何场景都不允许自由 shell</text>
   <text class="box-copy muted" x="936" y="715">确定性门，而非 LLM 自述</text>
-  <text class="mono muted" x="918" y="768">make sim 输出带种子回合（JSON）</text>
+  <text class="mono muted" x="918" y="768">make sim / duplex / trilingual 输出 JSON 回合</text>
 
   <!-- 04 / 评测 安全 运维 -->
   <rect class="panel" x="1310" y="130" width="390" height="700"/>
@@ -120,8 +120,8 @@
   <text class="box-title ink" x="1338" y="208">发布前先过门</text>
   <rect class="panel-soft" x="1338" y="236" width="334" height="104"/>
   <text class="mono blue" x="1356" y="261">评测</text>
-  <text class="box-title ink" x="1356" y="289">WER/CER · UTMOS · RTF</text>
-  <text class="box-copy muted" x="1356" y="312">任务成功 · 打断恢复</text>
+  <text class="box-title ink" x="1356" y="289">WER/CER/MER · UTMOS · RTF</text>
+  <text class="box-copy muted" x="1356" y="312">任务成功 · 打断恢复 · 语言一致性</text>
   <text class="box-copy muted" x="1356" y="331">停说后等待 · 污染检查</text>
   <path class="arrow" d="M1505 340V363" marker-end="url(#arrowhead)"/>
   <rect class="accent-amber" x="1338" y="364" width="334" height="104"/>

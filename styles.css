@@ -6817,13 +6817,13 @@ html[lang="zh"] .usecase-meta::before {
     transform 320ms var(--ease);
 }
 
-.project-dossier#chipagent {
+.project-dossier#rtl-coding-agent {
   --dossier-bg: #edf4fd;
   --dossier-panel: #dfeafa;
   --dossier-accent: #1e597e;
 }
 
-.project-dossier#chipagent-oss {
+.project-dossier#rtl-coding-agent-oss {
   --dossier-bg: #e8f1fa;
   --dossier-panel: #d9e7f6;
   --dossier-accent: #4257a5;
@@ -7489,13 +7489,13 @@ html[lang="zh"] .usecase-meta::before {
     0 30px 80px rgba(0, 0, 0, 0.2);
 }
 
-:root[data-theme="dark"] .project-dossier#chipagent {
+:root[data-theme="dark"] .project-dossier#rtl-coding-agent {
   --dossier-bg: #0c2035;
   --dossier-panel: #12304c;
   --dossier-accent: #72dff5;
 }
 
-:root[data-theme="dark"] .project-dossier#chipagent-oss {
+:root[data-theme="dark"] .project-dossier#rtl-coding-agent-oss {
   --dossier-bg: #10233a;
   --dossier-panel: #163552;
   --dossier-accent: #bdb6ff;

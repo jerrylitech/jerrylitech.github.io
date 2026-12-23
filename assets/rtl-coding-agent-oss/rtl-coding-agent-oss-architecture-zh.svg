@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
-  <title id="title">ChipAgent OSS 生命周期架构</title>
+  <title id="title">RTL Coding Agent (OSS) 生命周期架构</title>
   <desc id="desc">四层 RTL 后训练生命周期：双仿真验证的数据漏斗、SFT/RFT/OPD/GRPO 训练阶梯、可执行 EDA Harness 与沙盒，以及评测/运维发布门，并以坏例闭环回流。</desc>
   <defs>
     <style>
@@ -23,8 +23,8 @@
 
   <rect class="bg" x="0" y="0" width="1800" height="1000"/>
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
-  <text class="title ink" x="60" y="62">ChipAgent (OSS)</text>
-  <text class="subtitle muted" x="460" y="60">RTL 后训练生命周期架构</text>
+  <text class="title ink" x="60" y="62">RTL Coding Agent (OSS)</text>
+  <text class="subtitle muted" x="610" y="60">RTL 后训练生命周期架构</text>
   <text class="mono blue" x="1408" y="58">方案蓝图 · 2026</text>
 
   <!-- 01 / 数据漏斗 -->

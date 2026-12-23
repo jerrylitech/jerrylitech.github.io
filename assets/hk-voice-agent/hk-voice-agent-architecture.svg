@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
-  <title id="title">VoiceAgent lifecycle architecture</title>
-  <desc id="desc">A four-plane speech lifecycle: license-gated data flywheel, SFT/GRPO/DPO training, seeded cockpit harness, and eval/safety/ops release gates, with a closed bad-case feedback loop.</desc>
+  <title id="title">HK Voice Agent lifecycle architecture</title>
+  <desc id="desc">A four-plane speech lifecycle: license-gated data flywheel, SFT/GRPO/DPO training, seeded scenario harness, and eval/safety/ops release gates, with a closed bad-case feedback loop.</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}.amber{fill:#b45309}
@@ -23,8 +23,8 @@
 
   <rect class="bg" x="0" y="0" width="1800" height="1000"/>
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
-  <text class="title ink" x="60" y="62">VoiceAgent</text>
-  <text class="subtitle muted" x="340" y="60">Speech lifecycle architecture</text>
+  <text class="title ink" x="60" y="62">HK Voice Agent</text>
+  <text class="subtitle muted" x="430" y="60">Speech lifecycle architecture</text>
   <text class="mono blue" x="1408" y="58">PLAN-ONLY BLUEPRINT · 2026</text>
 
   <!-- 01 / data flywheel -->
@@ -33,9 +33,9 @@
   <text class="box-title ink" x="78" y="208">Corpora → gated training data</text>
   <rect class="panel-soft" x="78" y="236" width="334" height="104"/>
   <text class="mono blue" x="96" y="261">LICENSE GATE</text>
-  <text class="box-title ink" x="96" y="289">5 public corpora audited</text>
-  <text class="box-copy muted" x="96" y="312">WenetSpeech · AISHELL-3 · Common Voice</text>
-  <text class="box-copy muted" x="96" y="331">LibriSpeech · GigaSpeech</text>
+  <text class="box-title ink" x="96" y="289">8 public corpora audited</text>
+  <text class="box-copy muted" x="96" y="312">WenetSpeech(-Yue) · AISHELL-3 · Common Voice</text>
+  <text class="box-copy muted" x="96" y="331">LibriSpeech · GigaSpeech · CantoMap · SEAME</text>
   <path class="arrow" d="M245 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="78" y="364" width="334" height="104"/>
   <text class="mono blue" x="96" y="389">AUDIO FUNNEL</text>
@@ -47,7 +47,7 @@
   <text class="mono blue" x="96" y="517">SYNTHESIS QC</text>
   <text class="box-title ink" x="96" y="545">CosyVoice2 long-tail coverage</text>
   <text class="box-copy muted" x="96" y="568">anti-distortion / shift / contamination</text>
-  <text class="box-copy muted" x="96" y="587">cabin noise · barge-in · accents</text>
+  <text class="box-copy muted" x="96" y="587">code-switching · scenario noise · accents</text>
   <path class="arrow" d="M245 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="78" y="620" width="334" height="104"/>
   <text class="mono blue" x="96" y="645">VERSIONED RELEASE</text>
@@ -76,7 +76,7 @@
   <text class="mono blue" x="516" y="517">DPO · TTS</text>
   <text class="box-title ink" x="516" y="545">CosyVoice2 preference pairs</text>
   <text class="box-copy muted" x="516" y="568">UTMOS / NISQA offline labeler</text>
-  <text class="box-copy muted" x="516" y="587">prosody · naturalness · cabin fit</text>
+  <text class="box-copy muted" x="516" y="587">prosody · naturalness · code-switch TTS</text>
   <path class="arrow" d="M665 596V619" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="498" y="620" width="334" height="104"/>
   <text class="mono blue" x="516" y="645">GRPO · AGENT</text>
@@ -85,15 +85,15 @@
   <text class="box-copy muted" x="516" y="715">single policy, task-conditioned</text>
   <text class="mono muted" x="498" y="768">verl + Ray · see docs/distributed.md</text>
 
-  <!-- 03 / cockpit harness -->
+  <!-- 03 / scenario harness -->
   <rect class="panel" x="890" y="130" width="390" height="700"/>
-  <text class="label blue" x="918" y="170">03 / COCKPIT HARNESS</text>
-  <text class="box-title ink" x="918" y="208">Seeded cabin episodes</text>
+  <text class="label blue" x="918" y="170">03 / SCENARIO HARNESS</text>
+  <text class="box-title ink" x="918" y="208">Seeded scenario episodes</text>
   <rect class="panel-soft" x="918" y="236" width="334" height="104"/>
-  <text class="mono blue" x="936" y="261">CABIN SIM</text>
-  <text class="box-title ink" x="936" y="289">noise · barge-in · multi-zone</text>
+  <text class="mono blue" x="936" y="261">SCENARIO SIM</text>
+  <text class="box-title ink" x="936" y="289">cockpit / office / daily</text>
   <text class="box-copy muted" x="936" y="312">seeded, deterministic episodes</text>
-  <text class="box-copy muted" x="936" y="331">accents · anaphora · ambiguity</text>
+  <text class="box-copy muted" x="936" y="331">noise · barge-in · code-switch · accents</text>
   <path class="arrow" d="M1085 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="918" y="364" width="334" height="104"/>
   <text class="mono blue" x="936" y="389">LOOP</text>
@@ -110,9 +110,9 @@
   <rect class="accent" x="918" y="620" width="334" height="104"/>
   <text class="mono blue" x="936" y="645">TOOL SANDBOX</text>
   <text class="box-title ink" x="936" y="673">closed action set</text>
-  <text class="box-copy muted" x="936" y="696">no free-form shell in the cabin</text>
+  <text class="box-copy muted" x="936" y="696">no free-form shell in any scenario</text>
   <text class="box-copy muted" x="936" y="715">deterministic gates, not LLM claims</text>
-  <text class="mono muted" x="918" y="768">make sim prints a seeded episode (JSON)</text>
+  <text class="mono muted" x="918" y="768">make sim / duplex / trilingual print JSON episodes</text>
 
   <!-- 04 / eval safety ops -->
   <rect class="panel" x="1310" y="130" width="390" height="700"/>
@@ -120,8 +120,8 @@
   <text class="box-title ink" x="1338" y="208">Gates before release</text>
   <rect class="panel-soft" x="1338" y="236" width="334" height="104"/>
   <text class="mono blue" x="1356" y="261">EVAL</text>
-  <text class="box-title ink" x="1356" y="289">WER/CER · UTMOS · RTF</text>
-  <text class="box-copy muted" x="1356" y="312">task success · barge-in recovery</text>
+  <text class="box-title ink" x="1356" y="289">WER/CER/MER · UTMOS · RTF</text>
+  <text class="box-copy muted" x="1356" y="312">task success · barge-in · language gates</text>
   <text class="box-copy muted" x="1356" y="331">post-stop wait · contamination checks</text>
   <path class="arrow" d="M1505 340V363" marker-end="url(#arrowhead)"/>
   <rect class="accent-amber" x="1338" y="364" width="334" height="104"/>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
-  <title id="title">ChipAgent OSS lifecycle architecture</title>
+  <title id="title">RTL Coding Agent (OSS) lifecycle architecture</title>
   <desc id="desc">A four-plane RTL post-training lifecycle: dual-simulator-verified data funnel, SFT/RFT/OPD/GRPO training ladder, executable EDA harness and sandbox, and eval/ops release gates, with a closed bad-case feedback loop.</desc>
   <defs>
     <style>
@@ -23,8 +23,8 @@
 
   <rect class="bg" x="0" y="0" width="1800" height="1000"/>
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
-  <text class="title ink" x="60" y="62">ChipAgent (OSS)</text>
-  <text class="subtitle muted" x="460" y="60">RTL post-training lifecycle architecture</text>
+  <text class="title ink" x="60" y="62">RTL Coding Agent (OSS)</text>
+  <text class="subtitle muted" x="610" y="60">RTL post-training lifecycle architecture</text>
   <text class="mono blue" x="1408" y="58">PLAN-ONLY BLUEPRINT · 2026</text>
 
   <!-- 01 / data funnel -->
