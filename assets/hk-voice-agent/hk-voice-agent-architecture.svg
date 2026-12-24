@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
   <title id="title">HK Voice Agent lifecycle architecture</title>
-  <desc id="desc">A four-plane speech lifecycle: license-gated data flywheel, SFT/GRPO/DPO training, seeded scenario harness, and eval/safety/ops release gates, with a closed bad-case feedback loop.</desc>
+  <desc id="desc">A four-plane production-grade factory for multilingual (Hong Kong trilingual code-switching) voice agents: license-gated data flywheel, per-family SFT/GRPO/DPO training ladder with an OPD teacher, seeded scenario harness, and eval/safety/ops release gates, with a closed bad-case feedback loop.</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}.amber{fill:#b45309}
@@ -24,81 +24,81 @@
   <rect class="bg" x="0" y="0" width="1800" height="1000"/>
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
   <text class="title ink" x="60" y="62">HK Voice Agent</text>
-  <text class="subtitle muted" x="430" y="60">Speech lifecycle architecture</text>
-  <text class="mono blue" x="1408" y="58">PLAN-ONLY BLUEPRINT · 2026</text>
+  <text class="subtitle muted" x="430" y="60">Production-grade factory for multilingual (Hong Kong trilingual code-switching) voice agents</text>
 
-  <!-- 01 / data flywheel -->
+  <!-- 1 / data flywheel -->
   <rect class="panel" x="50" y="130" width="390" height="700"/>
-  <text class="label blue" x="78" y="170">01 / DATA FLYWHEEL</text>
+  <text class="label blue" x="78" y="170">1 / DATA FLYWHEEL</text>
   <text class="box-title ink" x="78" y="208">Corpora → gated training data</text>
   <rect class="panel-soft" x="78" y="236" width="334" height="104"/>
   <text class="mono blue" x="96" y="261">LICENSE GATE</text>
-  <text class="box-title ink" x="96" y="289">8 public corpora audited</text>
-  <text class="box-copy muted" x="96" y="312">WenetSpeech(-Yue) · AISHELL-3 · Common Voice</text>
-  <text class="box-copy muted" x="96" y="331">LibriSpeech · GigaSpeech · CantoMap · SEAME</text>
+  <text class="box-title ink" x="96" y="284">8 public corpora | gated</text>
+  <text class="box-copy muted" x="96" y="305">WenetSpeech | WenetSpeech-Yue</text>
+  <text class="box-copy muted" x="96" y="321">AISHELL-3 | Common Voice | LibriSpeech</text>
+  <text class="box-copy muted" x="96" y="337">GigaSpeech | CantoMap | SEAME</text>
   <path class="arrow" d="M245 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="78" y="364" width="334" height="104"/>
   <text class="mono blue" x="96" y="389">AUDIO FUNNEL</text>
   <text class="box-title ink" x="96" y="417">decode → 16 kHz mono → VAD</text>
   <text class="box-copy muted" x="96" y="440">align → langID → dedup → SNR filter</text>
-  <text class="box-copy muted" x="96" y="459">Ray Data · versioned stages</text>
+  <text class="box-copy muted" x="96" y="459">Ray Data | versioned stages</text>
   <path class="arrow" d="M245 468V491" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="78" y="492" width="334" height="104"/>
   <text class="mono blue" x="96" y="517">SYNTHESIS QC</text>
   <text class="box-title ink" x="96" y="545">CosyVoice2 long-tail coverage</text>
   <text class="box-copy muted" x="96" y="568">anti-distortion / shift / contamination</text>
-  <text class="box-copy muted" x="96" y="587">code-switching · scenario noise · accents</text>
+  <text class="box-copy muted" x="96" y="587">code-switching | scenario noise | accents</text>
   <path class="arrow" d="M245 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="78" y="620" width="334" height="104"/>
   <text class="mono blue" x="96" y="645">VERSIONED RELEASE</text>
-  <text class="box-title ink" x="96" y="673">Manifests only, no raw re-upload</text>
-  <text class="box-copy muted" x="96" y="696">closed flywheel · five mining signals</text>
+  <text class="box-title ink" x="96" y="673">Manifests + derived features</text>
+  <text class="box-copy muted" x="96" y="696">closed flywheel | five mining signals</text>
   <text class="box-copy muted" x="96" y="715">SFT / RL splits per task</text>
-  <text class="mono muted" x="78" y="768">pending license never enters a release</text>
+  <text class="mono muted" x="78" y="768">releases require license-cleared sources</text>
 
-  <!-- 02 / training -->
+  <!-- 2 / training -->
   <rect class="panel" x="470" y="130" width="390" height="700"/>
-  <text class="label blue" x="498" y="170">02 / TRAINING</text>
-  <text class="box-title ink" x="498" y="208">SFT → GRPO / DPO ladder</text>
+  <text class="label blue" x="498" y="170">2 / TRAINING</text>
+  <text class="box-title ink" x="498" y="208">Per-family SFT → GRPO / DPO</text>
   <rect class="panel-soft" x="498" y="236" width="334" height="104"/>
   <text class="mono blue" x="516" y="261">SFT</text>
   <text class="box-title ink" x="516" y="289">ASR SFT + rejection sampling</text>
-  <text class="box-copy muted" x="516" y="312">teacher: Whisper-large-v3</text>
-  <text class="box-copy muted" x="516" y="331">full-parameter and LoRA variants</text>
+  <text class="box-copy muted" x="516" y="312">base: Qwen3-ASR 1.7B</text>
+  <text class="box-copy muted" x="516" y="331">OPD option: Whisper-large-v3</text>
   <path class="arrow" d="M665 340V363" marker-end="url(#arrowhead)"/>
   <rect class="accent-cyan" x="498" y="364" width="334" height="104"/>
-  <text class="mono cyan" x="516" y="389">GRPO · ASR</text>
+  <text class="mono cyan" x="516" y="389">GRPO | ASR</text>
   <text class="box-title ink" x="516" y="417">R = gate(langID) · (1 − CER)</text>
-  <text class="box-copy muted" x="516" y="440">gated partial credit · anti-hacking</text>
+  <text class="box-copy muted" x="516" y="440">gated partial credit | anti-hacking</text>
   <text class="box-copy muted" x="516" y="459">groupwise advantage normalization</text>
   <path class="arrow" d="M665 468V491" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="498" y="492" width="334" height="104"/>
-  <text class="mono blue" x="516" y="517">DPO · TTS</text>
-  <text class="box-title ink" x="516" y="545">CosyVoice2 preference pairs</text>
-  <text class="box-copy muted" x="516" y="568">UTMOS / NISQA offline labeler</text>
-  <text class="box-copy muted" x="516" y="587">prosody · naturalness · code-switch TTS</text>
+  <text class="mono blue" x="516" y="517">SFT → DPO | TTS</text>
+  <text class="box-title ink" x="516" y="545">CosyVoice2 SFT → DPO</text>
+  <text class="box-copy muted" x="516" y="568">UTMOS / NISQA offline labelers</text>
+  <text class="box-copy muted" x="516" y="587">prosody | naturalness | code-switch TTS</text>
   <path class="arrow" d="M665 596V619" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="498" y="620" width="334" height="104"/>
-  <text class="mono blue" x="516" y="645">GRPO · AGENT</text>
+  <text class="mono blue" x="516" y="645">SFT → GRPO | AGENT</text>
   <text class="box-title ink" x="516" y="673">trajectory + process rewards</text>
-  <text class="box-copy muted" x="516" y="696">tool-call accuracy · task success</text>
-  <text class="box-copy muted" x="516" y="715">single policy, task-conditioned</text>
-  <text class="mono muted" x="498" y="768">verl + Ray · see docs/distributed.md</text>
+  <text class="box-copy muted" x="516" y="696">SFT on reviewed trajectories</text>
+  <text class="box-copy muted" x="516" y="715">duplex | trilingual rewards</text>
+  <text class="mono muted" x="498" y="768">verl + Ray | see docs/distributed.md</text>
 
-  <!-- 03 / scenario harness -->
+  <!-- 3 / scenario harness -->
   <rect class="panel" x="890" y="130" width="390" height="700"/>
-  <text class="label blue" x="918" y="170">03 / SCENARIO HARNESS</text>
+  <text class="label blue" x="918" y="170">3 / SCENARIO HARNESS</text>
   <text class="box-title ink" x="918" y="208">Seeded scenario episodes</text>
   <rect class="panel-soft" x="918" y="236" width="334" height="104"/>
   <text class="mono blue" x="936" y="261">SCENARIO SIM</text>
   <text class="box-title ink" x="936" y="289">cockpit / office / daily</text>
   <text class="box-copy muted" x="936" y="312">seeded, deterministic episodes</text>
-  <text class="box-copy muted" x="936" y="331">noise · barge-in · code-switch · accents</text>
+  <text class="box-copy muted" x="936" y="331">noise | barge-in | code-switch | accents</text>
   <path class="arrow" d="M1085 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="918" y="364" width="334" height="104"/>
   <text class="mono blue" x="936" y="389">LOOP</text>
   <text class="box-title ink" x="936" y="417">ASR → plan → tool call → TTS</text>
-  <text class="box-copy muted" x="936" y="440">hotword biasing · diarization ≤ 8</text>
+  <text class="box-copy muted" x="936" y="440">hotword biasing | diarization ≤ 8</text>
   <text class="box-copy muted" x="936" y="459">streaming partial commit</text>
   <path class="arrow" d="M1085 468V491" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="918" y="492" width="334" height="104"/>
@@ -110,38 +110,38 @@
   <rect class="accent" x="918" y="620" width="334" height="104"/>
   <text class="mono blue" x="936" y="645">TOOL SANDBOX</text>
   <text class="box-title ink" x="936" y="673">closed action set</text>
-  <text class="box-copy muted" x="936" y="696">no free-form shell in any scenario</text>
-  <text class="box-copy muted" x="936" y="715">deterministic gates, not LLM claims</text>
-  <text class="mono muted" x="918" y="768">make sim / duplex / trilingual print JSON episodes</text>
+  <text class="box-copy muted" x="936" y="696">allowlisted tool actions</text>
+  <text class="box-copy muted" x="936" y="715">sandbox verdicts grade episodes</text>
+  <text class="mono muted" x="918" y="768">make sim / duplex / trilingual emit JSON</text>
 
-  <!-- 04 / eval safety ops -->
+  <!-- 4 / eval safety ops -->
   <rect class="panel" x="1310" y="130" width="390" height="700"/>
-  <text class="label blue" x="1338" y="170">04 / EVAL · SAFETY · OPS</text>
+  <text class="label blue" x="1338" y="170">4 / EVAL | SAFETY | OPS</text>
   <text class="box-title ink" x="1338" y="208">Gates before release</text>
   <rect class="panel-soft" x="1338" y="236" width="334" height="104"/>
   <text class="mono blue" x="1356" y="261">EVAL</text>
-  <text class="box-title ink" x="1356" y="289">WER/CER/MER · UTMOS · RTF</text>
-  <text class="box-copy muted" x="1356" y="312">task success · barge-in · language gates</text>
-  <text class="box-copy muted" x="1356" y="331">post-stop wait · contamination checks</text>
+  <text class="box-title ink" x="1356" y="289">WER/CER/MER | UTMOS | RTF</text>
+  <text class="box-copy muted" x="1356" y="312">task success | barge-in | language gates</text>
+  <text class="box-copy muted" x="1356" y="331">post-stop wait | contamination checks</text>
   <path class="arrow" d="M1505 340V363" marker-end="url(#arrowhead)"/>
   <rect class="accent-amber" x="1338" y="364" width="334" height="104"/>
   <text class="mono amber" x="1356" y="389">SAFETY</text>
   <text class="box-title ink" x="1356" y="417">red/blue pre-release gates</text>
-  <text class="box-copy muted" x="1356" y="440">clone consent · injection · PII</text>
-  <text class="box-copy muted" x="1356" y="459">deepfake misuse · watermark checks</text>
+  <text class="box-copy muted" x="1356" y="440">clone consent | injection | PII</text>
+  <text class="box-copy muted" x="1356" y="459">deepfake misuse | watermark checks</text>
   <path class="arrow" d="M1505 468V491" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="1338" y="492" width="334" height="104"/>
   <text class="mono blue" x="1356" y="517">OPS</text>
-  <text class="box-title ink" x="1356" y="545">OTel · Prometheus · Grafana</text>
-  <text class="box-copy muted" x="1356" y="568">SLOs · canary + rollback gates</text>
+  <text class="box-title ink" x="1356" y="545">OTel | Prometheus | Grafana</text>
+  <text class="box-copy muted" x="1356" y="568">SLOs | canary + rollback gates</text>
   <text class="box-copy muted" x="1356" y="587">local-first privacy defaults</text>
   <path class="arrow" d="M1505 596V619" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="1338" y="620" width="334" height="104"/>
   <text class="mono blue" x="1356" y="645">BADCASE KANBAN</text>
   <text class="box-title ink" x="1356" y="673">five mining signals</text>
   <text class="box-copy muted" x="1356" y="696">failures flow back into the flywheel</text>
-  <text class="box-copy muted" x="1356" y="715">release gate owns the final word</text>
-  <text class="mono muted" x="1338" y="768">nothing ships until the playbook passes</text>
+  <text class="box-copy muted" x="1356" y="715">release gate approves promotion</text>
+  <text class="mono muted" x="1338" y="768">safety playbook gates release</text>
 
   <!-- inter-plane arrows -->
   <path class="arrow" d="M443 480H466" marker-end="url(#arrowhead)"/>
@@ -150,11 +150,11 @@
 
   <!-- closed flywheel feedback -->
   <path class="arrow-soft" d="M1505 830V848H245V834" marker-end="url(#arrowhead-soft)"/>
-  <text class="mono muted" x="875" y="843" text-anchor="middle">CLOSED FLYWHEEL · bad cases → data</text>
+  <text class="mono muted" x="875" y="843" text-anchor="middle">CLOSED FLYWHEEL | bad cases → data</text>
 
   <!-- serving strip -->
   <rect class="panel-soft" x="50" y="868" width="1650" height="82"/>
   <text class="mono blue" x="78" y="897">SERVING</text>
-  <text class="box-title ink" x="78" y="926">SGLang-Omni MLX edge · vLLM / faster-whisper server tiers</text>
-  <text class="box-copy muted" x="900" y="926">streaming partial commit · post-stop wait as a first-class metric</text>
+  <text class="box-title ink" x="78" y="926">SGLang-Omni MLX edge | vLLM / faster-whisper server tiers</text>
+  <text class="box-copy muted" x="900" y="926">streaming partial commit | post-stop wait as a first-class metric</text>
 </svg>

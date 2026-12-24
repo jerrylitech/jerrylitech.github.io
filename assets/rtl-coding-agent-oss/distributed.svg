@@ -22,19 +22,19 @@
   <text class="mono blue" x="105" y="158" text-anchor="middle">data</text>
   <rect class="panel" x="190" y="120" width="670" height="64"/>
   <text class="box-title ink" x="210" y="147">Ray Data</text>
-  <text class="box-copy muted" x="210" y="170">shared dedup + stats actors · single-node or cluster</text>
+  <text class="box-copy muted" x="210" y="170">shared dedup + stats actors | single-node or cluster</text>
 
   <rect class="panel-soft" x="40" y="196" width="130" height="64"/>
   <text class="mono blue" x="105" y="234" text-anchor="middle">train</text>
   <rect class="accent-cyan" x="190" y="196" width="670" height="64"/>
   <text class="box-title ink" x="210" y="223">verl FSDP / Megatron</text>
-  <text class="box-copy muted" x="210" y="246">Flash: FSDP · Pro: TP/PP/EP across nodes</text>
+  <text class="box-copy muted" x="210" y="246">Flash: FSDP | Pro: TP/PP/EP across nodes</text>
 
   <rect class="panel-soft" x="40" y="272" width="130" height="64"/>
   <text class="mono blue" x="105" y="310" text-anchor="middle">infer</text>
   <rect class="panel" x="190" y="272" width="670" height="64"/>
   <text class="box-title ink" x="210" y="299">vLLM</text>
-  <text class="box-copy muted" x="210" y="322">TP/PP/DP+EP · one endpoint for rollout, eval, consumers</text>
+  <text class="box-copy muted" x="210" y="322">TP/PP/DP+EP | one endpoint for rollout, eval, consumers</text>
 
   <rect class="panel-soft" x="40" y="348" width="130" height="64"/>
   <text class="mono blue" x="105" y="386" text-anchor="middle">verify</text>
@@ -48,5 +48,5 @@
   <text class="box-title ink" x="210" y="451">OTel + Prometheus</text>
   <text class="box-copy muted" x="210" y="474">spans, metrics, and Grafana dashboards across every stage</text>
 
-  <text class="mono muted" x="40" y="536">each stage scales on its own axis · no shared bottleneck</text>
+  <text class="mono muted" x="40" y="536">data, training, inference, verification, and ops scale independently</text>
 </svg>

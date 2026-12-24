@@ -6823,12 +6823,6 @@ html[lang="zh"] .usecase-meta::before {
   --dossier-accent: #1e597e;
 }
 
-.project-dossier#rtl-coding-agent-oss {
-  --dossier-bg: #e8f1fa;
-  --dossier-panel: #d9e7f6;
-  --dossier-accent: #4257a5;
-}
-
 .project-dossier::before {
   position: absolute;
   z-index: -1;
@@ -6929,6 +6923,17 @@ html[lang="zh"] .usecase-meta::before {
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
   gap: clamp(24px, 4vw, 52px);
   align-items: stretch;
+}
+
+.project-dossier-proof-stack {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  align-content: start;
+}
+
+.project-dossier-proof-stack .project-dossier-proof {
+  min-height: 0;
 }
 
 .project-dossier-proof {
@@ -7049,6 +7054,10 @@ html[lang="zh"] .usecase-meta::before {
   line-height: 1.62;
 }
 
+.project-dossier#rtl-coding-agent .project-dossier-point {
+  grid-template-columns: 120px minmax(0, 1fr);
+}
+
 .project-dossier .project-tags {
   display: flex;
   flex-wrap: wrap;
@@ -7107,6 +7116,14 @@ html[lang="zh"] .usecase-meta::before {
 
 .project-dossier-metrics > div + div {
   border-left: 1px solid var(--line);
+}
+
+.project-dossier-metrics-six > div:nth-child(4) {
+  border-left: 0;
+}
+
+.project-dossier-metrics-six > div:nth-child(n + 4) {
+  border-top: 1px solid var(--line);
 }
 
 .project-dossier-metrics strong {
@@ -7495,12 +7512,6 @@ html[lang="zh"] .usecase-meta::before {
   --dossier-accent: #72dff5;
 }
 
-:root[data-theme="dark"] .project-dossier#rtl-coding-agent-oss {
-  --dossier-bg: #10233a;
-  --dossier-panel: #163552;
-  --dossier-accent: #bdb6ff;
-}
-
 :root[data-theme="dark"] .project-dossier .project-tags span:nth-child(5n + 1) {
   color: #9fc4ff;
 }
@@ -7606,6 +7617,10 @@ html[lang="zh"] .usecase-meta::before {
   .project-dossier-point {
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;
+  }
+
+  .project-dossier#rtl-coding-agent .project-dossier-point {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .project-dossier-metrics {

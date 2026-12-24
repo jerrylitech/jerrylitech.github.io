@@ -22,19 +22,19 @@
   <text class="mono blue" x="105" y="158" text-anchor="middle">data</text>
   <rect class="panel" x="190" y="120" width="670" height="64"/>
   <text class="box-title ink" x="210" y="147">Ray Data</text>
-  <text class="box-copy muted" x="210" y="170">共享去重与统计 actor · 单机或集群</text>
+  <text class="box-copy muted" x="210" y="170">共享去重与统计 actor | 单机或集群</text>
 
   <rect class="panel-soft" x="40" y="196" width="130" height="64"/>
   <text class="mono blue" x="105" y="234" text-anchor="middle">train</text>
   <rect class="accent-cyan" x="190" y="196" width="670" height="64"/>
   <text class="box-title ink" x="210" y="223">verl FSDP / Megatron</text>
-  <text class="box-copy muted" x="210" y="246">Flash：FSDP · Pro：跨节点 TP/PP/EP</text>
+  <text class="box-copy muted" x="210" y="246">Flash：FSDP | Pro：跨节点 TP/PP/EP</text>
 
   <rect class="panel-soft" x="40" y="272" width="130" height="64"/>
   <text class="mono blue" x="105" y="310" text-anchor="middle">infer</text>
   <rect class="panel" x="190" y="272" width="670" height="64"/>
   <text class="box-title ink" x="210" y="299">vLLM</text>
-  <text class="box-copy muted" x="210" y="322">TP/PP/DP+EP · rollout、评测、消费者同一端点</text>
+  <text class="box-copy muted" x="210" y="322">TP/PP/DP+EP | rollout、评测、消费者同一端点</text>
 
   <rect class="panel-soft" x="40" y="348" width="130" height="64"/>
   <text class="mono blue" x="105" y="386" text-anchor="middle">verify</text>
@@ -48,5 +48,5 @@
   <text class="box-title ink" x="210" y="451">OTel + Prometheus</text>
   <text class="box-copy muted" x="210" y="474">span、指标与 Grafana 看板覆盖每个阶段</text>
 
-  <text class="mono muted" x="40" y="536">各阶段沿自己的并行轴扩展 · 无共享瓶颈</text>
+  <text class="mono muted" x="40" y="536">数据、训练、推理、验证与运维可独立扩展</text>
 </svg>

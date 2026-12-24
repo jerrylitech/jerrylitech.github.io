@@ -22,7 +22,6 @@
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
   <text class="title ink" x="60" y="62">VideoAgent</text>
   <text class="subtitle muted" x="360" y="60">Agent 原生视频生产架构</text>
-  <text class="mono blue" x="1460" y="58">实时系统边界 · 2026</text>
 
   <rect class="panel" x="50" y="130" width="370" height="760"/>
   <text class="label blue" x="78" y="170">01 / 创作工作区</text>

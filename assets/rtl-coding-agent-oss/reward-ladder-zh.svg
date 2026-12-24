@@ -1,56 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
-  <title id="title">递进奖励阶梯</title>
-  <desc id="desc">从 parse 到 PPA 的五级递进奖励台阶与示例分值，按语法、功能、功能加 PPA 三层分组。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="title desc">
+  <title id="title">三层门控 RTL 奖励</title>
+  <desc id="desc">RLVR（GRPO / DAPO）奖励公式 R = 0.2 * S_syn + 0.5 * S_fun + 0.3 * S_ppa，包含分层权重、门控规则与从阶段分到总奖励 R 的计算示例。PPA 默认关闭，因此未开启 REWARD_USE_PPA=1 时 R 上限为 0.700。</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}
-      .panel-soft{fill:#edf4fd;stroke:#c1d1e4;stroke-width:1.2}
-      .accent{fill:#e8f1ff;stroke:#2268d8;stroke-width:2}.accent-cyan{fill:#e8f8fa;stroke:#158ba3;stroke-width:2}
-      .label{font:700 16px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:2px}.title{font:700 30px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:-0.8px}
-      .box-title{font:700 20px 'Cascadia Code',Consolas,'PingFang SC',monospace}
-      .mono{font:600 16px 'Cascadia Code',Consolas,'PingFang SC',monospace;letter-spacing:.4px}
-      .arrow{fill:none;stroke:#2164d8;stroke-width:2.4}
+      .formula-panel{fill:#ffffff;stroke:#b5c4d8;stroke-width:1.5}
+      .card1{fill:#edf4fd;stroke:#b5c4d8;stroke-width:1.5}.card1-head{fill:#dce9fb}
+      .card2{fill:#e8f8fa;stroke:#9bcdd6;stroke-width:1.5}.card2-head{fill:#d2eff5}
+      .card3{fill:#e8f1ff;stroke:#2268d8;stroke-width:1.5}.card3-head{fill:#d9e7ff}
+      .example-panel{fill:#ffffff;stroke:#c1d1e4;stroke-width:1.2}
+      .divider{stroke:#c1d1e4;stroke-width:1.2}
+      .label{font:700 14px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.8px}
+      .title{font:700 26px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:-0.5px}
+      .formula{font:700 20px 'Cascadia Code',Consolas,monospace}
+      .note{font:400 12.5px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .card-label{font:700 14px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.2px}
+      .weight{font:700 19px 'Cascadia Code',Consolas,'PingFang SC',monospace}
+      .card-sub{font:400 12.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .card-copy{font:400 13.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .example-title{font:700 10.5px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.2px}
+      .example{font:600 12.2px 'Cascadia Code',Consolas,'PingFang SC',monospace}
+      .footer{font:400 12.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
     </style>
-    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
-      <path d="M0,0 L10,4 L0,8 z" fill="#2164d8"/>
-    </marker>
   </defs>
 
-  <rect class="bg" x="0" y="0" width="900" height="560"/>
-  <text class="label blue" x="40" y="48">稠密奖励</text>
-  <text class="mono blue" x="860" y="48" text-anchor="end">GRPO · 示例分值</text>
-  <text class="title ink" x="40" y="90">语法 → 功能 → PPA</text>
+  <rect class="bg" x="0" y="0" width="900" height="590"/>
+  <text class="label blue" x="40" y="44">递进奖励 | 分层权重</text>
+  <text class="label blue" x="860" y="44" text-anchor="end">RLVR | GRPO / DAPO</text>
+  <text class="title ink" x="40" y="80">门控奖励：语法 → 功能 → PPA</text>
 
-  <rect class="panel-soft" x="40" y="390" width="140" height="70"/>
-  <text class="mono blue" x="56" y="418">0.017</text>
-  <text class="box-title ink" x="56" y="444">parse</text>
-  <path class="arrow" d="M182 376H206" marker-end="url(#arrowhead)"/>
+  <rect class="formula-panel" x="40" y="96" width="820" height="74"/>
+  <text class="formula blue" x="60" y="130">R = 0.2 × S_syn + 0.5 × S_fun + 0.3 × S_ppa</text>
+  <text class="note muted" x="60" y="153">权重（PPA 开启）：0.2 / 0.5 / 0.3。PPA 关闭（默认，REWARD_USE_PPA=0）：0.2 / 0.5 / 0，R ≤ 0.700。</text>
 
-  <rect class="panel-soft" x="210" y="350" width="140" height="110"/>
-  <text class="mono blue" x="226" y="378">0.063</text>
-  <text class="box-title ink" x="226" y="404">elab</text>
-  <path class="arrow" d="M352 326H376" marker-end="url(#arrowhead)"/>
+  <rect class="card1" x="40" y="180" width="260" height="286"/>
+  <rect class="card1-head" x="40" y="180" width="260" height="60"/>
+  <text class="card-label blue" x="54" y="204">L0 | 语法</text>
+  <text class="weight blue" x="286" y="205" text-anchor="end">权重 0.2</text>
+  <text class="card-sub muted" x="54" y="226">Icarus Verilog + Verilator lint</text>
+  <path class="divider" d="M40 240H300"/>
+  <text class="card-copy ink" x="54" y="264">语法解析 (parse)：0.25/(1+错误数)</text>
+  <text class="card-copy ink" x="54" y="288">设计展开 (elab)：0.25 + 0.25/(1+错误数)</text>
+  <text class="card-copy ink" x="54" y="312">完整编译 (compile)：0.5 + 0.25/(1+错误数)</text>
+  <text class="card-copy ink" x="54" y="336">语法通过：1.0</text>
+  <rect class="example-panel" x="52" y="354" width="236" height="98"/>
+  <text class="example-title muted" x="64" y="373">总奖励 R（S_syn → R）</text>
+  <text class="example blue" x="64" y="395">parse 解析，2 错：0.083 → 0.017</text>
+  <text class="example blue" x="64" y="416">elab 展开，3 错：0.313 → 0.063</text>
+  <text class="example blue" x="64" y="437">compile 编译，1 错：0.625 → 0.125</text>
 
-  <rect class="panel-soft" x="380" y="300" width="140" height="160"/>
-  <text class="mono blue" x="396" y="328">0.125</text>
-  <text class="box-title ink" x="396" y="354">compile</text>
-  <path class="arrow" d="M522 246H546" marker-end="url(#arrowhead)"/>
+  <rect class="card2" x="320" y="180" width="260" height="286"/>
+  <rect class="card2-head" x="320" y="180" width="260" height="60"/>
+  <text class="card-label cyan" x="334" y="204">L1 | 功能</text>
+  <text class="weight cyan" x="566" y="205" text-anchor="end">权重 0.5</text>
+  <text class="card-sub muted" x="334" y="226">同一 cocotb TB 跑双仿真</text>
+  <path class="divider" d="M320 240H580"/>
+  <text class="card-copy ink" x="334" y="264">S_fun = 两仿真器通过率均值</text>
+  <text class="card-copy ink" x="334" y="288">整体通过/失败结论一致</text>
+  <text class="card-copy ink" x="334" y="312">结论不一致 → S_fun = 0</text>
+  <text class="card-copy ink" x="334" y="336">仅当 S_syn = 1 时运行</text>
+  <rect class="example-panel" x="332" y="354" width="236" height="98"/>
+  <text class="example-title muted" x="344" y="373">总奖励 R（S_fun → R）</text>
+  <text class="example cyan" x="344" y="395">3/4 用例：0.750 → 0.575</text>
+  <text class="example cyan" x="344" y="416">结论不一致：0 → 0.200</text>
+  <text class="example cyan" x="344" y="437">1.000 → 0.700（PPA 关闭）</text>
 
-  <rect class="accent-cyan" x="550" y="220" width="140" height="240"/>
-  <text class="mono cyan" x="566" y="248">0.575</text>
-  <text class="box-title ink" x="566" y="274">partial</text>
-  <path class="arrow" d="M692 156H716" marker-end="url(#arrowhead)"/>
+  <rect class="card3" x="600" y="180" width="260" height="286"/>
+  <rect class="card3-head" x="600" y="180" width="260" height="60"/>
+  <text class="card-label blue" x="614" y="204">L2 | PPA</text>
+  <text class="weight blue" x="846" y="205" text-anchor="end">权重 0.3</text>
+  <text class="card-sub muted" x="614" y="226">功能全过后跑 Yosys + OpenSTA</text>
+  <path class="divider" d="M600 240H860"/>
+  <text class="card-copy ink" x="614" y="264">S_ppa = 时序、面积、功耗均值</text>
+  <text class="card-copy ink" x="614" y="288">时序 = clip(1 + WNS/clock)</text>
+  <text class="card-copy ink" x="614" y="312">面积/功耗 = clip(target/value)</text>
+  <text class="card-copy ink" x="614" y="336">sim_pass 且开启 PPA 时运行</text>
+  <rect class="example-panel" x="612" y="354" width="236" height="98"/>
+  <text class="example-title muted" x="624" y="373">总奖励 R（S_ppa → R）</text>
+  <text class="example blue" x="624" y="395">S_ppa 0.967 → 0.990</text>
+  <text class="example blue" x="624" y="416">S_ppa 1.000 → 1.000</text>
+  <text class="example blue" x="624" y="437">PPA 关闭 → R ≤ 0.700</text>
 
-  <rect class="accent" x="720" y="130" width="140" height="330"/>
-  <text class="mono blue" x="736" y="158">0.990</text>
-  <text class="box-title ink" x="736" y="184">ppa</text>
-
-  <path d="M40 460H860" stroke="#b5c4d8" stroke-width="1.5"/>
-  <path d="M40 478H520" stroke="#c1d1e4" stroke-width="1.2"/>
-  <path d="M550 478H690" stroke="#c1d1e4" stroke-width="1.2"/>
-  <path d="M720 478H860" stroke="#c1d1e4" stroke-width="1.2"/>
-  <text class="mono blue" x="280" y="502" text-anchor="middle">语法</text>
-  <text class="mono cyan" x="620" y="502" text-anchor="middle">功能</text>
-  <text class="mono blue" x="790" y="502" text-anchor="middle">功能 + PPA</text>
-  <text class="mono muted" x="40" y="536">逐层连续部分分 · GRPO 组内方差始终存在</text>
+  <path class="divider" d="M40 482H860"/>
+  <text class="footer muted" x="40" y="503">工具：Icarus Verilog（parse 解析 / compile 编译）| Verilator lint（elab 展开）| cocotb 双仿真（功能）| Yosys + OpenSTA（PPA）。</text>
+  <text class="footer muted" x="40" y="523">elab = elaboration（设计展开）：检查模块层次、端口、位宽与参数；PPA = 功耗、性能（时序）、面积。</text>
+  <text class="footer muted" x="40" y="543">WNS = 最差负裕量；cocotb = Python 测试平台框架；TB = 测试平台。</text>
+  <text class="footer muted" x="40" y="563">S_syn：语法阶段分 | S_fun：双仿真通过率均值 | S_ppa：时序、面积、功耗均值（clip 到 [0, 1]）。</text>
 </svg>

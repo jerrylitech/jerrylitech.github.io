@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
-  <title id="title">RTL Coding Agent (OSS) lifecycle architecture</title>
-  <desc id="desc">A four-plane RTL post-training lifecycle: dual-simulator-verified data funnel, SFT/RFT/OPD/GRPO training ladder, executable EDA harness and sandbox, and eval/ops release gates, with a closed bad-case feedback loop.</desc>
+  <title id="title">RTL Coding Agent lifecycle architecture</title>
+  <desc id="desc">A four-plane production-grade factory for RTL (Verilog / SystemVerilog) code agents: dual-simulator-verified data funnel, SFT (with RFT filtering) → OPD → RLVR (GRPO / DAPO) training stages, executable EDA harness and sandbox, and eval/safety/ops release gates, with a bad-case loop back to data.</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}.amber{fill:#b45309}
@@ -23,14 +23,13 @@
 
   <rect class="bg" x="0" y="0" width="1800" height="1000"/>
   <path d="M60 96H1740" stroke="#b5c4d8" stroke-width="1.5"/>
-  <text class="title ink" x="60" y="62">RTL Coding Agent (OSS)</text>
-  <text class="subtitle muted" x="610" y="60">RTL post-training lifecycle architecture</text>
-  <text class="mono blue" x="1408" y="58">PLAN-ONLY BLUEPRINT · 2026</text>
+  <text class="title ink" x="60" y="62">RTL Coding Agent</text>
+  <text class="subtitle muted" x="610" y="60">Production-grade factory for RTL code agents</text>
 
-  <!-- 01 / data funnel -->
+  <!-- 1 / data funnel -->
   <rect class="panel" x="50" y="130" width="390" height="700"/>
-  <text class="label blue" x="78" y="170">01 / DATA FUNNEL</text>
-  <text class="box-title ink" x="78" y="208">Open corpora → verified data</text>
+  <text class="label blue" x="78" y="170">1 / DATA FUNNEL</text>
+  <text class="box-title ink" x="78" y="208">RTL corpora → verified data</text>
   <rect class="panel-soft" x="78" y="236" width="334" height="104"/>
   <text class="mono blue" x="96" y="261">INGEST</text>
   <text class="box-title ink" x="96" y="289">HF datasets + git mirrors</text>
@@ -38,9 +37,9 @@
   <text class="box-copy muted" x="96" y="331">normalize → spec / RTL / testbench</text>
   <path class="arrow" d="M245 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="78" y="364" width="334" height="104"/>
-  <text class="mono blue" x="96" y="389">DEDUP + LINT</text>
-  <text class="box-title ink" x="96" y="417">MinHash · slang / verible</text>
-  <text class="box-copy muted" x="96" y="440">parser-based port alignment</text>
+  <text class="mono blue" x="96" y="389">DEDUP + ALIGN</text>
+  <text class="box-title ink" x="96" y="417">SHA-256 + MinHash LSH (0.8)</text>
+  <text class="box-copy muted" x="96" y="440">port-name presence check</text>
   <text class="box-copy muted" x="96" y="459">Ray Data distributed funnel</text>
   <path class="arrow" d="M245 468V491" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="78" y="492" width="334" height="104"/>
@@ -51,61 +50,57 @@
   <path class="arrow" d="M245 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="78" y="620" width="334" height="104"/>
   <text class="mono blue" x="96" y="645">VERSIONED RELEASE</text>
-  <text class="box-title ink" x="96" y="673">SFT distilled views + splits</text>
+  <text class="box-title ink" x="96" y="673">SFT views + versioned splits</text>
   <text class="box-copy muted" x="96" y="696">plain / CoT / TIR mixtures</text>
   <text class="box-copy muted" x="96" y="715">manifests pin every stage</text>
   <text class="mono muted" x="78" y="768">pending verification never enters a split</text>
 
-  <!-- 02 / training ladder -->
+  <!-- 2 / training stages -->
   <rect class="panel" x="470" y="130" width="390" height="700"/>
-  <text class="label blue" x="498" y="170">02 / TRAINING LADDER</text>
-  <text class="box-title ink" x="498" y="208">SFT → RFT → OPD → GRPO</text>
-  <rect class="panel-soft" x="498" y="236" width="334" height="104"/>
-  <text class="mono blue" x="516" y="261">SFT</text>
-  <text class="box-title ink" x="516" y="289">verl · Ray + FSDP</text>
-  <text class="box-copy muted" x="516" y="312">plain + CoT + TIR mixture</text>
-  <text class="box-copy muted" x="516" y="331">Flash line iterates here</text>
-  <path class="arrow" d="M665 340V363" marker-end="url(#arrowhead)"/>
-  <rect class="panel-soft" x="498" y="364" width="334" height="104"/>
-  <text class="mono blue" x="516" y="389">RFT</text>
-  <text class="box-title ink" x="516" y="417">rejection sampling (sim pass)</text>
-  <text class="box-copy muted" x="516" y="440">verified traces re-enter SFT</text>
-  <text class="box-copy muted" x="516" y="459">kept traces rejoin the mixture</text>
-  <path class="arrow" d="M665 468V491" marker-end="url(#arrowhead)"/>
-  <rect class="accent-cyan" x="498" y="492" width="334" height="104"/>
-  <text class="mono cyan" x="516" y="517">OPD</text>
-  <text class="box-title ink" x="516" y="545">dense teacher-KL bonus</text>
-  <text class="box-copy muted" x="516" y="568">on-policy distillation · teacher :8001</text>
-  <text class="box-copy muted" x="516" y="587">opd-audit gates the compute</text>
-  <path class="arrow" d="M665 596V619" marker-end="url(#arrowhead)"/>
-  <rect class="panel-soft" x="498" y="620" width="334" height="104"/>
-  <text class="mono blue" x="516" y="645">GRPO / DAPO</text>
-  <text class="box-title ink" x="516" y="673">syntax → function → PPA reward</text>
-  <text class="box-copy muted" x="516" y="696">progressive dense gates</text>
-  <text class="box-copy muted" x="516" y="715">Pro: Megatron TP/PP/EP</text>
-  <text class="mono muted" x="498" y="768">rollout / train decoupled via vLLM endpoint</text>
+  <text class="label blue" x="498" y="170">2 / TRAINING STAGES</text>
+  <text class="box-title ink" x="498" y="208">SFT → OPD → RLVR</text>
+  <rect class="panel-soft" x="498" y="236" width="334" height="184"/>
+  <text class="mono blue" x="516" y="261">SFT | RFT FILTERING</text>
+  <text class="box-title ink" x="516" y="289">verl | Ray + FSDP</text>
+  <text class="box-copy muted" x="516" y="314">plain + CoT + TIR mixture</text>
+  <text class="box-copy muted" x="516" y="337">RFT = simulation rejection sampling</text>
+  <text class="box-copy muted" x="516" y="360">RFT filters traces for SFT token CE</text>
+  <text class="box-copy muted" x="516" y="383">Flash: FSDP training</text>
+  <path class="arrow" d="M665 420V444" marker-end="url(#arrowhead)"/>
+  <rect class="accent-cyan" x="498" y="448" width="334" height="120"/>
+  <text class="mono cyan" x="516" y="473">OPD</text>
+  <text class="box-title ink" x="516" y="501">on-policy student rollouts</text>
+  <text class="box-copy muted" x="516" y="524">teacher reverse-KL | weight 0.5</text>
+  <text class="box-copy muted" x="516" y="547">KL zero on parse/elab/compile/disagree</text>
+  <path class="arrow" d="M665 568V592" marker-end="url(#arrowhead)"/>
+  <rect class="panel-soft" x="498" y="596" width="334" height="120"/>
+  <text class="mono blue" x="516" y="621">RLVR | GRPO / DAPO</text>
+  <text class="box-title ink" x="516" y="649">syntax → function → PPA reward</text>
+  <text class="box-copy muted" x="516" y="672">weights 0.2 / 0.5 / 0.3</text>
+  <text class="box-copy muted" x="516" y="695">Pro: Megatron TP/PP/EP</text>
+  <text class="mono muted" x="498" y="768">GPU training vs sandbox decoupled via HTTP</text>
 
-  <!-- 03 / harness + sandbox -->
+  <!-- 3 / harness + sandbox -->
   <rect class="panel" x="890" y="130" width="390" height="700"/>
-  <text class="label blue" x="918" y="170">03 / HARNESS + SANDBOX</text>
+  <text class="label blue" x="918" y="170">3 / HARNESS + SANDBOX</text>
   <text class="box-title ink" x="918" y="208">Executable evidence per sample</text>
   <rect class="panel-soft" x="918" y="236" width="334" height="104"/>
   <text class="mono blue" x="936" y="261">EDA SANDBOX</text>
   <text class="box-title ink" x="936" y="289">Docker replica pool</text>
-  <text class="box-copy muted" x="936" y="312">Icarus · Verilator · cocotb</text>
-  <text class="box-copy muted" x="936" y="331">Yosys · OpenSTA for PPA</text>
+  <text class="box-copy muted" x="936" y="312">Icarus | Verilator | cocotb</text>
+  <text class="box-copy muted" x="936" y="331">Yosys | OpenSTA for PPA</text>
   <path class="arrow" d="M1085 340V363" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="918" y="364" width="334" height="104"/>
   <text class="mono blue" x="936" y="389">HARNESS</text>
   <text class="box-title ink" x="936" y="417">generate → sim → synth → score</text>
   <text class="box-copy muted" x="936" y="440">minimal Python, closed actions</text>
-  <text class="box-copy muted" x="936" y="459">same path for train and eval</text>
+  <text class="box-copy muted" x="936" y="459">shared sandbox for train and eval</text>
   <path class="arrow" d="M1085 468V491" marker-end="url(#arrowhead)"/>
   <rect class="accent-cyan" x="918" y="492" width="334" height="104"/>
   <text class="mono cyan" x="936" y="517">DENSE REWARD</text>
-  <text class="box-title ink" x="936" y="545">progressive gated ladder</text>
-  <text class="box-copy muted" x="936" y="568">anti-hacking calibration</text>
-  <text class="box-copy muted" x="936" y="587">groupwise advantage keeps signal</text>
+  <text class="box-title ink" x="936" y="545">gated syntax → function → PPA</text>
+  <text class="box-copy muted" x="936" y="568">weights 0.2 | 0.5 | 0.3</text>
+  <text class="box-copy muted" x="936" y="587">PPA off by default; after sim_pass</text>
   <path class="arrow" d="M1085 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="918" y="620" width="334" height="104"/>
   <text class="mono blue" x="936" y="645">TRAJECTORY</text>
@@ -114,47 +109,47 @@
   <text class="box-copy muted" x="936" y="715">replayable evidence per decision</text>
   <text class="mono muted" x="918" y="768">no commercial EDA license required</text>
 
-  <!-- 04 / eval ops -->
+  <!-- 4 / eval safety ops -->
   <rect class="panel" x="1310" y="130" width="390" height="700"/>
-  <text class="label blue" x="1338" y="170">04 / EVAL · OPS</text>
+  <text class="label blue" x="1338" y="170">4 / EVAL | SAFETY | OPS</text>
   <text class="box-title ink" x="1338" y="208">Gates before release</text>
   <rect class="panel-soft" x="1338" y="236" width="334" height="104"/>
   <text class="mono blue" x="1356" y="261">EVAL</text>
-  <text class="box-title ink" x="1356" y="289">VerilogEval · RTLLM · CVDP</text>
-  <text class="box-copy muted" x="1356" y="312">pass@k + failure attribution</text>
-  <text class="box-copy muted" x="1356" y="331">open splits only</text>
+  <text class="box-title ink" x="1356" y="289">VerilogEval | RTLLM | CVDP</text>
+  <text class="box-copy muted" x="1356" y="312">pass@k + zero-pass task counts</text>
+  <text class="box-copy muted" x="1356" y="331">public splits only</text>
   <path class="arrow" d="M1505 340V363" marker-end="url(#arrowhead)"/>
   <rect class="accent-amber" x="1338" y="364" width="334" height="104"/>
-  <text class="mono amber" x="1356" y="389">RELEASE GATE</text>
-  <text class="box-title ink" x="1356" y="417">regression gate per checkpoint</text>
-  <text class="box-copy muted" x="1356" y="440">bad cases mined, not hidden</text>
+  <text class="mono amber" x="1356" y="389">SAFETY</text>
+  <text class="box-title ink" x="1356" y="417">red/blue pre-release gates</text>
+  <text class="box-copy muted" x="1356" y="440">sandbox escape | reward hacking</text>
   <text class="box-copy muted" x="1356" y="459">signoff proxy: coverage + PPA</text>
   <path class="arrow" d="M1505 468V491" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="1338" y="492" width="334" height="104"/>
   <text class="mono blue" x="1356" y="517">TELEMETRY</text>
-  <text class="box-title ink" x="1356" y="545">OTel · Prometheus · Grafana</text>
-  <text class="box-copy muted" x="1356" y="568">trace store · SLOs · retention</text>
+  <text class="box-title ink" x="1356" y="545">OTel | Prometheus | Grafana</text>
+  <text class="box-copy muted" x="1356" y="568">trace store | SLOs | retention</text>
   <text class="box-copy muted" x="1356" y="587">pushgateway for batch jobs</text>
   <path class="arrow" d="M1505 596V619" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="1338" y="620" width="334" height="104"/>
   <text class="mono blue" x="1356" y="645">BADCASE KANBAN</text>
   <text class="box-title ink" x="1356" y="673">Streamlit funnel + leaderboard</text>
   <text class="box-copy muted" x="1356" y="696">failures flow back into the funnel</text>
-  <text class="box-copy muted" x="1356" y="715">release gate owns the final word</text>
-  <text class="mono muted" x="1338" y="768">telemetry-first operations</text>
+  <text class="box-copy muted" x="1356" y="715">pass@k regression gate blocks release</text>
+  <text class="mono muted" x="1338" y="768">traces, metrics, alerts, and retention</text>
 
   <!-- inter-plane arrows -->
   <path class="arrow" d="M443 480H466" marker-end="url(#arrowhead)"/>
   <path class="arrow" d="M863 480H886" marker-end="url(#arrowhead)"/>
   <path class="arrow" d="M1283 480H1306" marker-end="url(#arrowhead)"/>
 
-  <!-- closed flywheel feedback -->
+  <!-- closed-loop feedback -->
   <path class="arrow-soft" d="M1505 830V848H245V834" marker-end="url(#arrowhead-soft)"/>
-  <text class="mono muted" x="875" y="843" text-anchor="middle">CLOSED FLYWHEEL · bad cases → data</text>
+  <text class="mono muted" x="875" y="843" text-anchor="middle">CLOSED LOOP | bad cases → data</text>
 
   <!-- serving strip -->
   <rect class="panel-soft" x="50" y="868" width="1650" height="82"/>
   <text class="mono blue" x="78" y="897">SERVING</text>
-  <text class="box-title ink" x="78" y="926">vLLM OpenAI-compatible endpoint · TP / PP / DP + expert parallel</text>
-  <text class="box-copy muted" x="900" y="926">one endpoint shared by rollout, eval and consumers</text>
+  <text class="box-title ink" x="78" y="926">vLLM OpenAI-compatible endpoint | TP / PP / DP + expert parallel</text>
+  <text class="box-copy muted" x="900" y="926">rollout, eval, and five consumers share one endpoint</text>
 </svg>
