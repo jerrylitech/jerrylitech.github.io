@@ -71,7 +71,7 @@
   <text class="mono cyan" x="516" y="473">OPD</text>
   <text class="box-title ink" x="516" y="501">on-policy student rollouts</text>
   <text class="box-copy muted" x="516" y="524">teacher reverse-KL | weight 0.5</text>
-  <text class="box-copy muted" x="516" y="547">KL zero on parse/elab/compile/disagree</text>
+  <text class="box-copy muted" x="516" y="547">KL zero on syntax/disagree</text>
   <path class="arrow" d="M665 568V592" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="498" y="596" width="334" height="120"/>
   <text class="mono blue" x="516" y="621">RLVR | GRPO / DAPO</text>
@@ -98,9 +98,9 @@
   <path class="arrow" d="M1085 468V491" marker-end="url(#arrowhead)"/>
   <rect class="accent-cyan" x="918" y="492" width="334" height="104"/>
   <text class="mono cyan" x="936" y="517">DENSE REWARD</text>
-  <text class="box-title ink" x="936" y="545">gated syntax → function → PPA</text>
+  <text class="box-title ink" x="936" y="545">syntax &amp; function averages → PPA</text>
   <text class="box-copy muted" x="936" y="568">weights 0.2 | 0.5 | 0.3</text>
-  <text class="box-copy muted" x="936" y="587">PPA off by default; after sim_pass</text>
+  <text class="box-copy muted" x="936" y="587">PPA after both sims pass</text>
   <path class="arrow" d="M1085 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="918" y="620" width="334" height="104"/>
   <text class="mono blue" x="936" y="645">TRAJECTORY</text>

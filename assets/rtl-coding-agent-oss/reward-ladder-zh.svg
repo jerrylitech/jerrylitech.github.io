@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
   <title id="title">三层门控 RTL 奖励</title>
-  <desc id="desc">RLVR（GRPO / DAPO）奖励公式 R = 0.2 * S_syn + 0.5 * S_fun + 0.3 * S_ppa，包含分层权重、门控规则与从阶段分到总奖励 R 的计算示例。PPA 默认关闭，因此未开启 REWARD_USE_PPA=1 时 R 上限为 0.700。</desc>
+  <desc id="desc">RLVR（GRPO / DAPO）奖励公式：总奖励 = 0.2 × 语法分 + 0.5 × 功能分 + 0.3 × PPA 分，上限 1.000。每层公式旁直接标注 EDA 工具和参考数据：第一层取 Icarus Verilog 编译与 Verilator lint 两项通过均值，不需要黄金参考；第二层由 cocotb 双仿真对照任务测试平台，始终取两仿真通过率均值，结论不一致也保留均值但阻断 PPA；第三层由 Yosys 与 OpenSTA 对照任务 PPA 目标，目标不是黄金代码得分。图中蓝色为任务目标，青色为 EDA 实测值。</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}
@@ -12,78 +12,79 @@
       .divider{stroke:#c1d1e4;stroke-width:1.2}
       .label{font:700 14px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.8px}
       .title{font:700 26px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:-0.5px}
-      .formula{font:700 20px 'Cascadia Code',Consolas,monospace}
-      .note{font:400 12.5px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .formula{font:700 20px 'Cascadia Code',Consolas,'PingFang SC',monospace}
+      .note{font:400 11.4px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
       .card-label{font:700 14px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.2px}
-      .weight{font:700 19px 'Cascadia Code',Consolas,'PingFang SC',monospace}
-      .card-sub{font:400 12.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
-      .card-copy{font:400 13.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
-      .example-title{font:700 10.5px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.2px}
-      .example{font:600 12.2px 'Cascadia Code',Consolas,'PingFang SC',monospace}
-      .footer{font:400 12.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .weight{font:700 17px 'Cascadia Code',Consolas,'PingFang SC',monospace}
+      .card-sub{font:400 11px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .card-copy{font:400 11.5px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif}
+      .example-title{font:700 10.2px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Arial,sans-serif;letter-spacing:1.1px}
+      .example{font:600 11.8px 'Cascadia Code',Consolas,'PingFang SC',monospace}
     </style>
   </defs>
 
-  <rect class="bg" x="0" y="0" width="900" height="590"/>
+  <rect class="bg" x="0" y="0" width="900" height="560"/>
   <text class="label blue" x="40" y="44">递进奖励 | 分层权重</text>
   <text class="label blue" x="860" y="44" text-anchor="end">RLVR | GRPO / DAPO</text>
   <text class="title ink" x="40" y="80">门控奖励：语法 → 功能 → PPA</text>
 
-  <rect class="formula-panel" x="40" y="96" width="820" height="74"/>
-  <text class="formula blue" x="60" y="130">R = 0.2 × S_syn + 0.5 × S_fun + 0.3 × S_ppa</text>
-  <text class="note muted" x="60" y="153">权重（PPA 开启）：0.2 / 0.5 / 0.3。PPA 关闭（默认，REWARD_USE_PPA=0）：0.2 / 0.5 / 0，R ≤ 0.700。</text>
+  <rect class="formula-panel" x="40" y="96" width="820" height="96"/>
+  <text class="formula blue" x="60" y="127">总奖励 = 0.2 × 语法分 + 0.5 × 功能分 + 0.3 × PPA 分</text>
+  <text class="note muted" x="60" y="148">权重：0.2 / 0.5 / 0.3；总奖励上限 1.000 | <tspan class="blue">蓝色</tspan> = 任务目标 | <tspan class="cyan">青色</tspan> = EDA 实测值。</text>
+  <text class="note muted" x="60" y="166">语法分、功能分、PPA 分各取 0–1 | 周期 = 目标时钟周期 | 最差负裕量 = 最差时序余量。</text>
+  <text class="note muted" x="60" y="184">PPA = 功耗、性能（时序）、面积 | 功能全过 = 双仿真测试全部通过。</text>
 
-  <rect class="card1" x="40" y="180" width="260" height="286"/>
-  <rect class="card1-head" x="40" y="180" width="260" height="60"/>
-  <text class="card-label blue" x="54" y="204">L0 | 语法</text>
-  <text class="weight blue" x="286" y="205" text-anchor="end">权重 0.2</text>
-  <text class="card-sub muted" x="54" y="226">Icarus Verilog + Verilator lint</text>
-  <path class="divider" d="M40 240H300"/>
-  <text class="card-copy ink" x="54" y="264">语法解析 (parse)：0.25/(1+错误数)</text>
-  <text class="card-copy ink" x="54" y="288">设计展开 (elab)：0.25 + 0.25/(1+错误数)</text>
-  <text class="card-copy ink" x="54" y="312">完整编译 (compile)：0.5 + 0.25/(1+错误数)</text>
-  <text class="card-copy ink" x="54" y="336">语法通过：1.0</text>
-  <rect class="example-panel" x="52" y="354" width="236" height="98"/>
-  <text class="example-title muted" x="64" y="373">总奖励 R（S_syn → R）</text>
-  <text class="example blue" x="64" y="395">parse 解析，2 错：0.083 → 0.017</text>
-  <text class="example blue" x="64" y="416">elab 展开，3 错：0.313 → 0.063</text>
-  <text class="example blue" x="64" y="437">compile 编译，1 错：0.625 → 0.125</text>
+  <rect class="card1" x="40" y="204" width="260" height="332"/>
+  <rect class="card1-head" x="40" y="204" width="260" height="92"/>
+  <text class="card-label blue" x="54" y="228">第 1 层 | 语法分</text>
+  <text class="weight blue" x="286" y="229" text-anchor="end">权重 0.2</text>
+  <text class="card-sub muted" x="54" y="249">工具：Icarus Verilog（编译）</text>
+  <text class="card-sub muted" x="54" y="266">Verilator lint</text>
+  <text class="card-sub muted" x="54" y="283">参考数据：无（不需要黄金 RTL）</text>
+  <path class="divider" d="M40 296H300"/>
+  <text class="card-copy ink" x="54" y="320">语法分 = 两工具通过数均值</text>
+  <text class="card-copy ink" x="54" y="341">Icarus：编译通过 1，否则 0</text>
+  <text class="card-copy ink" x="54" y="362">Verilator：lint 通过 1，否则 0</text>
+  <text class="card-copy ink" x="54" y="383">仅当语法分 = 1 时进入功能层</text>
+  <rect class="example-panel" x="52" y="420" width="236" height="100"/>
+  <text class="example-title muted" x="64" y="439">语法分 → 总奖励</text>
+  <text class="example blue" x="64" y="461">全不过：0 → 0.000</text>
+  <text class="example blue" x="64" y="480">一个通过：0.5 → 0.100</text>
+  <text class="example blue" x="64" y="499">全部通过：1.0 → 0.200 + 功能层</text>
 
-  <rect class="card2" x="320" y="180" width="260" height="286"/>
-  <rect class="card2-head" x="320" y="180" width="260" height="60"/>
-  <text class="card-label cyan" x="334" y="204">L1 | 功能</text>
-  <text class="weight cyan" x="566" y="205" text-anchor="end">权重 0.5</text>
-  <text class="card-sub muted" x="334" y="226">同一 cocotb TB 跑双仿真</text>
-  <path class="divider" d="M320 240H580"/>
-  <text class="card-copy ink" x="334" y="264">S_fun = 两仿真器通过率均值</text>
-  <text class="card-copy ink" x="334" y="288">整体通过/失败结论一致</text>
-  <text class="card-copy ink" x="334" y="312">结论不一致 → S_fun = 0</text>
-  <text class="card-copy ink" x="334" y="336">仅当 S_syn = 1 时运行</text>
-  <rect class="example-panel" x="332" y="354" width="236" height="98"/>
-  <text class="example-title muted" x="344" y="373">总奖励 R（S_fun → R）</text>
-  <text class="example cyan" x="344" y="395">3/4 用例：0.750 → 0.575</text>
-  <text class="example cyan" x="344" y="416">结论不一致：0 → 0.200</text>
-  <text class="example cyan" x="344" y="437">1.000 → 0.700（PPA 关闭）</text>
+  <rect class="card2" x="320" y="204" width="260" height="332"/>
+  <rect class="card2-head" x="320" y="204" width="260" height="92"/>
+  <text class="card-label cyan" x="334" y="228">第 2 层 | 功能分</text>
+  <text class="weight cyan" x="566" y="229" text-anchor="end">权重 0.5</text>
+  <text class="card-sub muted" x="334" y="249">工具：cocotb 双仿真</text>
+  <text class="card-sub muted" x="334" y="266">Icarus Verilog + Verilator</text>
+  <text class="card-sub muted" x="334" y="283">参考数据：任务测试平台（由黄金 RTL 生成）</text>
+  <path class="divider" d="M320 296H580"/>
+  <text class="card-copy ink" x="334" y="320">功能分 = 两仿真通过率均值</text>
+  <text class="card-copy ink" x="334" y="341">通过率 = 通过用例 / 总用例</text>
+  <text class="card-copy ink" x="334" y="362">始终取两仿真通过率均值</text>
+  <text class="card-copy ink" x="334" y="383">仅当语法分 = 1 时运行</text>
+  <rect class="example-panel" x="332" y="420" width="236" height="100"/>
+  <text class="example-title muted" x="344" y="439">功能分 → 总奖励</text>
+  <text class="example cyan" x="344" y="461">各 3/4：0.750 → 0.575</text>
+  <text class="example cyan" x="344" y="480">4/4 对 3/4：0.875 → 0.638</text>
+  <text class="example cyan" x="344" y="499">1.000 → 0.700 + PPA 加分</text>
 
-  <rect class="card3" x="600" y="180" width="260" height="286"/>
-  <rect class="card3-head" x="600" y="180" width="260" height="60"/>
-  <text class="card-label blue" x="614" y="204">L2 | PPA</text>
-  <text class="weight blue" x="846" y="205" text-anchor="end">权重 0.3</text>
-  <text class="card-sub muted" x="614" y="226">功能全过后跑 Yosys + OpenSTA</text>
-  <path class="divider" d="M600 240H860"/>
-  <text class="card-copy ink" x="614" y="264">S_ppa = 时序、面积、功耗均值</text>
-  <text class="card-copy ink" x="614" y="288">时序 = clip(1 + WNS/clock)</text>
-  <text class="card-copy ink" x="614" y="312">面积/功耗 = clip(target/value)</text>
-  <text class="card-copy ink" x="614" y="336">sim_pass 且开启 PPA 时运行</text>
-  <rect class="example-panel" x="612" y="354" width="236" height="98"/>
-  <text class="example-title muted" x="624" y="373">总奖励 R（S_ppa → R）</text>
-  <text class="example blue" x="624" y="395">S_ppa 0.967 → 0.990</text>
-  <text class="example blue" x="624" y="416">S_ppa 1.000 → 1.000</text>
-  <text class="example blue" x="624" y="437">PPA 关闭 → R ≤ 0.700</text>
-
-  <path class="divider" d="M40 482H860"/>
-  <text class="footer muted" x="40" y="503">工具：Icarus Verilog（parse 解析 / compile 编译）| Verilator lint（elab 展开）| cocotb 双仿真（功能）| Yosys + OpenSTA（PPA）。</text>
-  <text class="footer muted" x="40" y="523">elab = elaboration（设计展开）：检查模块层次、端口、位宽与参数；PPA = 功耗、性能（时序）、面积。</text>
-  <text class="footer muted" x="40" y="543">WNS = 最差负裕量；cocotb = Python 测试平台框架；TB = 测试平台。</text>
-  <text class="footer muted" x="40" y="563">S_syn：语法阶段分 | S_fun：双仿真通过率均值 | S_ppa：时序、面积、功耗均值（clip 到 [0, 1]）。</text>
+  <rect class="card3" x="600" y="204" width="260" height="332"/>
+  <rect class="card3-head" x="600" y="204" width="260" height="92"/>
+  <text class="card-label blue" x="614" y="228">第 3 层 | PPA 分</text>
+  <text class="weight blue" x="846" y="229" text-anchor="end">权重 0.3</text>
+  <text class="card-sub muted" x="614" y="249">工具：Yosys + OpenSTA</text>
+  <text class="card-sub muted" x="614" y="266">Yosys 算面积 | OpenSTA 算时序、功耗</text>
+  <text class="card-sub muted" x="614" y="283">参考数据：任务目标（非黄金得分）</text>
+  <path class="divider" d="M600 296H860"/>
+  <text class="card-copy ink" x="614" y="320">PPA 分 = 时序、面积、功耗三项均值</text>
+  <text class="card-copy ink" x="614" y="341">时序分 = clip(1 + <tspan class="cyan">最差负裕量</tspan>/<tspan class="blue">周期</tspan>, 0, 1)</text>
+  <text class="card-copy ink" x="614" y="362">面积/功耗分 = clip(<tspan class="blue">任务目标</tspan>/<tspan class="cyan">实测值</tspan>, 0, 1)</text>
+  <text class="card-copy ink" x="614" y="383">仅当功能全过时运行</text>
+  <rect class="example-panel" x="612" y="420" width="236" height="100"/>
+  <text class="example-title muted" x="624" y="439">PPA 分 → 总奖励</text>
+  <text class="example blue" x="624" y="461">PPA 分 0.500 → 0.850</text>
+  <text class="example blue" x="624" y="480">PPA 分 0.967 → 0.990</text>
+  <text class="example blue" x="624" y="499">PPA 分 1.000 → 1.000</text>
 </svg>

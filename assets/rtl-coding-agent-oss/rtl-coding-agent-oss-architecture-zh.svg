@@ -71,7 +71,7 @@
   <text class="mono cyan" x="516" y="473">OPD</text>
   <text class="box-title ink" x="516" y="501">同策略学生 rollout</text>
   <text class="box-copy muted" x="516" y="524">教师 reverse-KL | 权重 0.5</text>
-  <text class="box-copy muted" x="516" y="547">parse/elab/compile 失败或分歧时 KL=0</text>
+  <text class="box-copy muted" x="516" y="547">语法失败或分歧时 KL=0</text>
   <path class="arrow" d="M665 568V592" marker-end="url(#arrowhead)"/>
   <rect class="panel-soft" x="498" y="596" width="334" height="120"/>
   <text class="mono blue" x="516" y="621">RLVR | GRPO / DAPO</text>
@@ -98,9 +98,9 @@
   <path class="arrow" d="M1085 468V491" marker-end="url(#arrowhead)"/>
   <rect class="accent-cyan" x="918" y="492" width="334" height="104"/>
   <text class="mono cyan" x="936" y="517">稠密奖励</text>
-  <text class="box-title ink" x="936" y="545">门控：语法 → 功能 → PPA</text>
+  <text class="box-title ink" x="936" y="545">语法、功能取均值 → PPA</text>
   <text class="box-copy muted" x="936" y="568">权重 0.2 | 0.5 | 0.3</text>
-  <text class="box-copy muted" x="936" y="587">PPA 默认关闭；sim_pass 后计算</text>
+  <text class="box-copy muted" x="936" y="587">双仿真全过后计算 PPA</text>
   <path class="arrow" d="M1085 596V619" marker-end="url(#arrowhead)"/>
   <rect class="accent" x="918" y="620" width="334" height="104"/>
   <text class="mono blue" x="936" y="645">轨迹</text>

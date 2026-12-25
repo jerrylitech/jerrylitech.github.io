@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
   <title id="title">Three-layer gated RTL reward</title>
-  <desc id="desc">RLVR (GRPO / DAPO) reward formula R = 0.2 * S_syn + 0.5 * S_fun + 0.3 * S_ppa, with layer weights, gating rules, and worked examples from stage score to total R. PPA is disabled by default, so R is capped at 0.700 unless REWARD_USE_PPA=1.</desc>
+  <desc id="desc">RLVR (GRPO / DAPO) reward formula R = 0.2 * S_syn + 0.5 * S_fun + 0.3 * S_ppa, maximum 1.000. Each layer lists its EDA tools and reference data next to the formulas: L0 averages Icarus compile and Verilator lint pass checks with no golden reference; L1 averages both cocotb simulator pass fractions against the task testbench from golden RTL, even when verdicts disagree, while blocking PPA; L2 uses Yosys and OpenSTA against task PPA targets, not golden-code scores. Teal marks EDA-measured values; blue marks task targets.</desc>
   <defs>
     <style>
       .bg{fill:#f5f9ff}.ink{fill:#0b1a2d}.muted{fill:#5b6b80}.blue{fill:#2164d8}.cyan{fill:#158ba3}
@@ -13,77 +13,78 @@
       .label{font:700 14px 'Segoe UI',Arial,sans-serif;letter-spacing:1.8px}
       .title{font:700 26px 'Segoe UI',Arial,sans-serif;letter-spacing:-0.5px}
       .formula{font:700 20px 'Cascadia Code',Consolas,monospace}
-      .note{font:400 12.5px 'Segoe UI',Arial,sans-serif}
+      .note{font:400 11.4px 'Segoe UI',Arial,sans-serif}
       .card-label{font:700 14px 'Segoe UI',Arial,sans-serif;letter-spacing:1.2px}
-      .weight{font:700 19px 'Cascadia Code',Consolas,monospace}
-      .card-sub{font:400 12.2px 'Segoe UI',Arial,sans-serif}
-      .card-copy{font:400 13.2px 'Segoe UI',Arial,sans-serif}
-      .example-title{font:700 10.5px 'Segoe UI',Arial,sans-serif;letter-spacing:1.2px}
-      .example{font:600 12.2px 'Cascadia Code',Consolas,monospace}
-      .footer{font:400 12.2px 'Segoe UI',Arial,sans-serif}
+      .weight{font:700 17px 'Cascadia Code',Consolas,monospace}
+      .card-sub{font:400 11px 'Segoe UI',Arial,sans-serif}
+      .card-copy{font:400 11.5px 'Segoe UI',Arial,sans-serif}
+      .example-title{font:700 10.2px 'Segoe UI',Arial,sans-serif;letter-spacing:1.1px}
+      .example{font:600 11.8px 'Cascadia Code',Consolas,monospace}
     </style>
   </defs>
 
-  <rect class="bg" x="0" y="0" width="900" height="590"/>
+  <rect class="bg" x="0" y="0" width="900" height="560"/>
   <text class="label blue" x="40" y="44">PROGRESSIVE REWARD | LAYER WEIGHTS</text>
   <text class="label blue" x="860" y="44" text-anchor="end">RLVR | GRPO / DAPO</text>
   <text class="title ink" x="40" y="80">Gated reward: syntax → function → PPA</text>
 
-  <rect class="formula-panel" x="40" y="96" width="820" height="74"/>
-  <text class="formula blue" x="60" y="130">R = 0.2 × S_syn + 0.5 × S_fun + 0.3 × S_ppa</text>
-  <text class="note muted" x="60" y="153">Weights (PPA on): 0.2 / 0.5 / 0.3. PPA off (default, REWARD_USE_PPA=0): 0.2 / 0.5 / 0; R ≤ 0.700.</text>
+  <rect class="formula-panel" x="40" y="96" width="820" height="96"/>
+  <text class="formula blue" x="60" y="127">R = 0.2 × S_syn + 0.5 × S_fun + 0.3 × S_ppa</text>
+  <text class="note muted" x="60" y="148">Weights: 0.2 / 0.5 / 0.3; R ≤ 1.000 | <tspan class="cyan">teal</tspan> = EDA-measured | <tspan class="blue">blue</tspan> = task target.</text>
+  <text class="note muted" x="60" y="166">R = total reward | S_syn/S_fun/S_ppa = syntax/function/PPA scores (0–1) | WNS = worst negative slack | clock_ns = task period.</text>
+  <text class="note muted" x="60" y="184">PPA = power, performance (timing), area | TB = testbench | sim_pass = all functional tests pass.</text>
 
-  <rect class="card1" x="40" y="180" width="260" height="286"/>
-  <rect class="card1-head" x="40" y="180" width="260" height="60"/>
-  <text class="card-label blue" x="54" y="204">L0 | SYNTAX</text>
-  <text class="weight blue" x="286" y="205" text-anchor="end">w = 0.2</text>
-  <text class="card-sub muted" x="54" y="226">Icarus Verilog + Verilator lint</text>
-  <path class="divider" d="M40 240H300"/>
-  <text class="card-copy ink" x="54" y="264">parse (syntax): 0.25/(1+errors)</text>
-  <text class="card-copy ink" x="54" y="288">elaboration: 0.25 + 0.25/(1+errors)</text>
-  <text class="card-copy ink" x="54" y="312">compile: 0.5 + 0.25/(1+errors)</text>
-  <text class="card-copy ink" x="54" y="336">syntax pass: 1.0</text>
-  <rect class="example-panel" x="52" y="354" width="236" height="98"/>
-  <text class="example-title muted" x="64" y="373">TOTAL R (S_syn → R)</text>
-  <text class="example blue" x="64" y="395">parse, 2 err: 0.083 → 0.017</text>
-  <text class="example blue" x="64" y="416">elab, 3 err: 0.313 → 0.063</text>
-  <text class="example blue" x="64" y="437">compile, 1 err: 0.625 → 0.125</text>
+  <rect class="card1" x="40" y="204" width="260" height="332"/>
+  <rect class="card1-head" x="40" y="204" width="260" height="92"/>
+  <text class="card-label blue" x="54" y="228">L0 | SYNTAX</text>
+  <text class="weight blue" x="286" y="229" text-anchor="end">weight 0.2</text>
+  <text class="card-sub muted" x="54" y="249">Tools: Icarus Verilog (compile)</text>
+  <text class="card-sub muted" x="54" y="266">Verilator lint</text>
+  <text class="card-sub muted" x="54" y="283">Reference: none (no golden RTL)</text>
+  <path class="divider" d="M40 296H300"/>
+  <text class="card-copy ink" x="54" y="320">S_syn = mean(Icarus, Verilator)</text>
+  <text class="card-copy ink" x="54" y="341">Icarus: compile pass = 1, else 0</text>
+  <text class="card-copy ink" x="54" y="362">Verilator: lint pass = 1, else 0</text>
+  <text class="card-copy ink" x="54" y="383">L1 opens only at S_syn = 1</text>
+  <rect class="example-panel" x="52" y="420" width="236" height="100"/>
+  <text class="example-title muted" x="64" y="439">TOTAL R (S_syn → R)</text>
+  <text class="example blue" x="64" y="461">both fail: 0 → 0.000</text>
+  <text class="example blue" x="64" y="480">one passes: 0.5 → 0.100</text>
+  <text class="example blue" x="64" y="499">both pass: 1.0 → 0.200 + L1</text>
 
-  <rect class="card2" x="320" y="180" width="260" height="286"/>
-  <rect class="card2-head" x="320" y="180" width="260" height="60"/>
-  <text class="card-label cyan" x="334" y="204">L1 | FUNCTION</text>
-  <text class="weight cyan" x="566" y="205" text-anchor="end">w = 0.5</text>
-  <text class="card-sub muted" x="334" y="226">same cocotb TB in both simulators</text>
-  <path class="divider" d="M320 240H580"/>
-  <text class="card-copy ink" x="334" y="264">S_fun = mean pass fraction</text>
-  <text class="card-copy ink" x="334" y="288">pass/fail verdicts must match</text>
-  <text class="card-copy ink" x="334" y="312">verdict mismatch → S_fun = 0</text>
-  <text class="card-copy ink" x="334" y="336">runs when S_syn = 1</text>
-  <rect class="example-panel" x="332" y="354" width="236" height="98"/>
-  <text class="example-title muted" x="344" y="373">TOTAL R (S_fun → R)</text>
-  <text class="example cyan" x="344" y="395">3/4 tests: 0.750 → 0.575</text>
-  <text class="example cyan" x="344" y="416">disagree: 0 → 0.200</text>
-  <text class="example cyan" x="344" y="437">1.000 → 0.700 (PPA off)</text>
+  <rect class="card2" x="320" y="204" width="260" height="332"/>
+  <rect class="card2-head" x="320" y="204" width="260" height="92"/>
+  <text class="card-label cyan" x="334" y="228">L1 | FUNCTION</text>
+  <text class="weight cyan" x="566" y="229" text-anchor="end">weight 0.5</text>
+  <text class="card-sub muted" x="334" y="249">Tools: cocotb dual-sim</text>
+  <text class="card-sub muted" x="334" y="266">Icarus Verilog + Verilator</text>
+  <text class="card-sub muted" x="334" y="283">Reference: task TB (from golden RTL)</text>
+  <path class="divider" d="M320 296H580"/>
+  <text class="card-copy ink" x="334" y="320">S_fun = mean(pass fraction)</text>
+  <text class="card-copy ink" x="334" y="341">pass fraction = passed / tests</text>
+  <text class="card-copy ink" x="334" y="362">always average both simulators</text>
+  <text class="card-copy ink" x="334" y="383">runs when S_syn = 1</text>
+  <rect class="example-panel" x="332" y="420" width="236" height="100"/>
+  <text class="example-title muted" x="344" y="439">TOTAL R (S_fun → R)</text>
+  <text class="example cyan" x="344" y="461">3/4 both: 0.750 → 0.575</text>
+  <text class="example cyan" x="344" y="480">4/4 vs 3/4: 0.875 → 0.638</text>
+  <text class="example cyan" x="344" y="499">1.000 → 0.700 + PPA credit</text>
 
-  <rect class="card3" x="600" y="180" width="260" height="286"/>
-  <rect class="card3-head" x="600" y="180" width="260" height="60"/>
-  <text class="card-label blue" x="614" y="204">L2 | PPA</text>
-  <text class="weight blue" x="846" y="205" text-anchor="end">w = 0.3</text>
-  <text class="card-sub muted" x="614" y="226">Yosys + OpenSTA after sim_pass</text>
-  <path class="divider" d="M600 240H860"/>
-  <text class="card-copy ink" x="614" y="264">S_ppa = mean(timing, area, power)</text>
-  <text class="card-copy ink" x="614" y="288">timing = clip(1 + WNS/clock)</text>
-  <text class="card-copy ink" x="614" y="312">area/power = clip(target/value)</text>
-  <text class="card-copy ink" x="614" y="336">runs when sim_pass and PPA on</text>
-  <rect class="example-panel" x="612" y="354" width="236" height="98"/>
-  <text class="example-title muted" x="624" y="373">TOTAL R (S_ppa → R)</text>
-  <text class="example blue" x="624" y="395">S_ppa 0.967 → 0.990</text>
-  <text class="example blue" x="624" y="416">S_ppa 1.000 → 1.000</text>
-  <text class="example blue" x="624" y="437">PPA off → R ≤ 0.700</text>
-
-  <path class="divider" d="M40 482H860"/>
-  <text class="footer muted" x="40" y="503">Tools: Icarus Verilog (parse / compile) | Verilator lint (elab) | cocotb dual-sim (function) | Yosys + OpenSTA (PPA).</text>
-  <text class="footer muted" x="40" y="523">elab = elaboration (module hierarchy, ports, widths, parameters). PPA = power, performance (timing), area.</text>
-  <text class="footer muted" x="40" y="543">WNS = worst negative slack. cocotb = Python testbench framework. TB = testbench.</text>
-  <text class="footer muted" x="40" y="563">S_syn: syntax score | S_fun: dual-sim pass fraction | S_ppa: mean timing, area, power (clip to [0, 1]).</text>
+  <rect class="card3" x="600" y="204" width="260" height="332"/>
+  <rect class="card3-head" x="600" y="204" width="260" height="92"/>
+  <text class="card-label blue" x="614" y="228">L2 | PPA</text>
+  <text class="weight blue" x="846" y="229" text-anchor="end">weight 0.3</text>
+  <text class="card-sub muted" x="614" y="249">Tools: Yosys + OpenSTA</text>
+  <text class="card-sub muted" x="614" y="266">Yosys: area | OpenSTA: timing, power</text>
+  <text class="card-sub muted" x="614" y="283">Reference: task targets (not golden score)</text>
+  <path class="divider" d="M600 296H860"/>
+  <text class="card-copy ink" x="614" y="320">S_ppa = mean(timing, area, power)</text>
+  <text class="card-copy ink" x="614" y="341">timing = clip(1 + <tspan class="cyan">WNS</tspan>/<tspan class="blue">clock_ns</tspan>, 0, 1)</text>
+  <text class="card-copy ink" x="614" y="362">area/power = clip(<tspan class="blue">target</tspan>/<tspan class="cyan">measured</tspan>, 0, 1)</text>
+  <text class="card-copy ink" x="614" y="383">runs when sim_pass</text>
+  <rect class="example-panel" x="612" y="420" width="236" height="100"/>
+  <text class="example-title muted" x="624" y="439">TOTAL R (S_ppa → R)</text>
+  <text class="example blue" x="624" y="461">S_ppa 0.500 → 0.850</text>
+  <text class="example blue" x="624" y="480">S_ppa 0.967 → 0.990</text>
+  <text class="example blue" x="624" y="499">S_ppa 1.000 → 1.000</text>
 </svg>
