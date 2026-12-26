@@ -1,21 +1,21 @@
 \cvsection{工作经历}
 
 \begin{cventry}{2026.07 - 2026.10}{机器学习工程师实习\hspace{0.5em}\githublink{https://github.com/jerrylitech/RTLCodingAgent}{RTLCodingAgent}{Re-Implementation}}{\cvlink{https://www.mi.com/}{小米科技}}{代码模型后训练}
-\cvbullet{数据}{\md{GLM5.3} 合成规格/轨迹/代码/测试, 经抽取, 去重, 规范化, 长度过滤, 自等价验证构建 SFT, RL 数据集; 自建数据看板跟踪产量与质量.}
+\cvbullet{数据}{\md{GLM5.3} 合成规格/轨迹/代码/测试, 经抽取, 去重, 规范化, 长度过滤, 自等价验证构建 \kw{SFT}, \kw{RL} 数据集; 自建数据看板跟踪产量与质量.}
 \cvbullet{模型}{基座选型 \md{Qwen2.5-Coder}: 长上下文位置编码扩展, FIM 与仓库级文件分隔符特殊 Token, 5.5T token 代码混合预训练.}
 \cvbullet{训练}{\tl{ms-swift} + \tl{verl} 完成 Rejection-sampled \kw{SFT}(Full-Parameter/LoRA) 与 \kw{RL} \mbox{with Verifiable Reward}(GRPO/DAPO); 设计代码自动化测试 Verifier, 对比 reward 结构(语法/功能/性能)与计算(加权/二值/线性).}
 \cvbullet{推理}{\tl{vLLM} 服务 sampling 与评测, 提升吞吐.}
 \cvbullet{Harness}{训推 sampling 与 sandbox 编译/仿真解耦; 标准化工具调用与返回接口.}
-\cvbullet{评测}{业务+社区 Benchmark 以 \hl{pass@k} 对比基座/后训练/商业模型, 归因 reward hacking 与 overfitting.}
+\cvbullet{评测}{在业务和社区 Benchmark 上用 \hl{pass@k} 对比基座, 后训练和商业模型, 并定位 reward hacking 与 overfitting 的原因.}
 \cvbullet{运维}{收集工程师反馈与 bad case, 回流数据规范与训练配置.}
 \end{cventry}
 
 \begin{cventry}{2026.01 - 2026.04}{机器学习工程师实习\hspace{0.5em}\githublink{https://github.com/jerrylitech/HKVoiceAgent}{HKVoiceAgent}{Re-Implementation}}{\cvlink{https://www.hkgai.info/}{香港生成式人工智能研发中心}}{语音模型后训练}
-\cvbullet{数据}{\md{Qwen3-ASR} 预标注三语数据 + 审核平台; VAD, SNR, 说话人独立划分与时长过滤产出 SFT/RL 语料; 看板可视化标注进度.}
+\cvbullet{数据}{\md{Qwen3-ASR} 预标注三语数据 + 审核平台; VAD, SNR, 说话人独立划分与时长过滤产出 \kw{SFT}/\kw{RL} 语料; 看板可视化标注进度.}
 \cvbullet{模型}{基座 \md{Qwen3-ASR}: 音频编码器 + 投影适配器 + 大语言模型解码器三段式多模态架构.}
 \cvbullet{训练}{\tl{ms-swift} 执行 \kw{SFT}(Full-Parameter) + \kw{RL}(GRPO), 优化语种区分与转写一致性.}
 \cvbullet{推理}{\tl{vLLM} 加速长音频批量转写.}
 \cvbullet{Harness}{音频 VAD 预切分, 缓解截断, 算力浪费与跨段语种混淆.}
-\cvbullet{评测}{\hl{CER} 横评预/后训练与商业 ASR 于自建与公开 Benchmark, 失败案例驱动数据与训练迭代.}
-\cvbullet{运维}{真实使用 bad case 闭环至审核平台与数据规则.}
+\cvbullet{评测}{在自建和公开测试集上用 \hl{MER} 对比预/后训练及商业 ASR, 失败案例用于调整数据和训练.}
+\cvbullet{运维}{把真实使用中的 bad case 回流到审核平台和数据规则.}
 \end{cventry}

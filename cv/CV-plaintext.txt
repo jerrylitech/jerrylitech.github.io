@@ -28,7 +28,7 @@ LinkedIn: jerrylitech
 - 训练: ms-swift + verl 完成 Rejection-sampled SFT(Full-Parameter/LoRA) 与 RL with Verifiable Reward(GRPO/DAPO); 设计代码自动化测试 Verifier, 对比 reward 结构(语法/功能/性能)与计算(加权/二值/线性).
 - 推理: vLLM 服务 sampling 与评测, 提升吞吐.
 - Harness: 训推 sampling 与 sandbox 编译/仿真解耦; 标准化工具调用与返回接口.
-- 评测: 业务+社区 Benchmark 以 pass@k 对比基座/后训练/商业模型, 归因 reward hacking 与 overfitting.
+- 评测: 在业务和社区 Benchmark 上用 pass@k 对比基座, 后训练和商业模型, 并定位 reward hacking 与 overfitting 的原因.
 - 运维: 收集工程师反馈与 bad case, 回流数据规范与训练配置.
 2026.01 - 2026.04 | 机器学习工程师实习 | 香港生成式人工智能研发中心 | 语音模型后训练
 - 数据: Qwen3-ASR 预标注三语数据 + 审核平台; VAD, SNR, 说话人独立划分与时长过滤产出 SFT/RL 语料; 看板可视化标注进度.
@@ -36,8 +36,8 @@ LinkedIn: jerrylitech
 - 训练: ms-swift 执行 SFT(Full-Parameter) + RL(GRPO), 优化语种区分与转写一致性.
 - 推理: vLLM 加速长音频批量转写.
 - Harness: 音频 VAD 预切分, 缓解截断, 算力浪费与跨段语种混淆.
-- 评测: CER 横评预/后训练与商业 ASR 于自建与公开 Benchmark, 失败案例驱动数据与训练迭代.
-- 运维: 真实使用 bad case 闭环至审核平台与数据规则.
+- 评测: 在自建和公开测试集上用 MER 对比预/后训练及商业 ASR, 失败案例用于调整数据和训练.
+- 运维: 把真实使用中的 bad case 回流到审核平台和数据规则.
 
 技术技能
 - 语言: 中文(母语), 英文(托福 92)
@@ -71,21 +71,21 @@ Education
 
 Work Experience
 2026.07 - 2026.10 | Machine Learning Engineer Intern | Shanghai Xiaomi Technology | Code-model post-training
-- Data: GLM5.3 synthesizes specs/traces/code/tests; extraction, dedup, normalization, length filtering, self-equivalence verification yield SFT/RL sets; kanban tracks volume and quality.
+- Data: GLM5.3 synthesizes specs/traces/code/tests; extraction, dedup, normalization, length filtering, self-equivalence verification yield SFT/RL sets; dashboard tracks volume and quality.
 - Model: Base selected: Qwen2.5-Coder, with long-context position-encoding extension, code-specific special tokens (FIM, repo-level file separators), and 5.5T-token code-mixed pretraining.
 - Training: Rejection-sampled SFT (Full-Parameter/LoRA) + RL with Verifiable Reward (GRPO/DAPO) on ms-swift + verl; designed automated-test code Verifiers; compared reward structures (syntax/function/performance) and computation (weighted/binary/linear).
 - Inference: vLLM serves sampling and eval at higher throughput.
 - Harness: Decoupled sampling from sandbox compile/sim; standardized tool-call/return APIs.
-- Evaluation: Business + community Benchmarks by pass@k across base/post-trained/commercial models; attributed reward hacking and overfitting.
+- Evaluation: Compared base, post-trained, and commercial models with pass@k on business and community benchmarks, and identified the causes of reward hacking and overfitting.
 - Operations: Engineer feedback and bad cases loop into data specs and training configs.
 2026.01 - 2026.04 | Machine Learning Engineer Intern | Hong Kong Generative AI R&D Center | Speech-model post-training
-- Data: Qwen3-ASR pre-annotates trilingual audio + review platform; VAD, SNR, speaker-independent splits, duration filters yield SFT/RL corpora; kanban visualizes progress.
+- Data: Qwen3-ASR pre-annotates trilingual audio + review platform; VAD, SNR, speaker-independent splits, duration filters yield SFT/RL corpora; dashboard visualizes progress.
 - Model: Base Qwen3-ASR: three-stage multimodal stack of AuT audio encoder + projector adapter + Qwen3 LLM decoder.
 - Training: SFT (Full-Parameter) + RL (GRPO) via ms-swift, tuning language separation and transcription consistency.
 - Inference: vLLM accelerates long-audio batch transcription.
 - Harness: Audio VAD pre-segmentation mitigating truncation, compute waste, and cross-segment language confusion.
-- Evaluation: CER benchmarks pre-/post-trained and commercial ASR on in-house and public suites; failure cases drive data and training iteration.
-- Operations: Production bad cases close the loop into the review platform and data rules.
+- Evaluation: Evaluated pre-/post-trained and commercial ASR systems on in-house and public test sets with MER, using failure cases to guide data and training changes.
+- Operations: Fed production bad cases back into the review platform and data rules.
 
 Skills
 - Languages: Chinese (native), English (TOEFL 92)
