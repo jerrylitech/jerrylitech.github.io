@@ -110,7 +110,7 @@
 %====================
 \newcommand{\cvheader}[2]{%
   \noindent{\headfont\bfseries\fontsize{24}{28}\selectfont #1}\\[9pt]
-  {\color{cvmuted}\fontsize{10}{13}\selectfont #2}\par
+  {\fontsize{10}{13}\selectfont #2}\par
   \vspace{5pt}
   {\fontsize{8.5}{11}\selectfont
     \ifcvzh 电话\else Phone\fi\ \cvlink{tel:\phone}{\mono{\phone}}\quad
@@ -174,7 +174,7 @@
   \par\vspace{\cvskillgap}%
   \noindent
   \begin{minipage}[t]{\railw}
-    \fontsize{9}{11.5}\selectfont #1
+    \ifcvzh\fontsize{9}{11.5}\selectfont\else\fontsize{9.5}{11.1}\selectfont\fi #1
   \end{minipage}\hspace{0.4cm}%
   \begin{minipage}[t]{\dimexpr\linewidth-\railw-0.4cm\relax}
     \raggedright

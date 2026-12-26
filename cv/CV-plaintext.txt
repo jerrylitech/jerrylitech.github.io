@@ -39,12 +39,13 @@ LinkedIn: jerrylitech
 - 评测: 在自建和公开测试集上用 MER 对比预/后训练及商业 ASR, 失败案例用于调整数据和训练.
 - 运维: 把真实使用中的 bad case 回流到审核平台和数据规则.
 
-技术技能
-- 语言: 中文(母语), 英文(托福 92)
-- 编程: Python, C++, C, Java, SQL
-- 训练: PyTorch (FSDP), DeepSpeed (ZeRO), Megatron (TP/PP/DP/CP/EP), ms-swift, verl, PEFT (LoRA/QLoRA)
-- 推理: vLLM (PagedAttention), SGLang (RadixAttention)
-- Harness: LangChain, LangGraph
+技能技术
+- 机器学习工程:
+  - 训练: PyTorch (FSDP), DeepSpeed (ZeRO), Megatron (TP/PP/DP/CP/EP), ms-swift, verl, PEFT (LoRA/QLoRA)
+  - 推理: vLLM (PagedAttention), SGLang (RadixAttention)
+  - Harness: Codex, Claude Code, Antigravity
+- 软件开发工程:
+  - 编程: Python, C++, C, Java, SQL
 
 ==================================================
 English Version
@@ -88,8 +89,9 @@ Work Experience
 - Operations: Fed production bad cases back into the review platform and data rules.
 
 Skills
-- Languages: Chinese (native), English (TOEFL 92)
-- Programming: Python, C++, C, Java, SQL
-- Training: PyTorch (FSDP), DeepSpeed (ZeRO), Megatron (TP/PP/DP/CP/EP), ms-swift, verl, PEFT (LoRA/QLoRA)
-- Inference: vLLM (PagedAttention), SGLang (RadixAttention)
-- Harness: LangChain, LangGraph
+- ML Engineering:
+  - Training: PyTorch (FSDP), DeepSpeed (ZeRO), Megatron (TP/PP/DP/CP/EP), ms-swift, verl, PEFT (LoRA/QLoRA)
+  - Inference: vLLM (PagedAttention), SGLang (RadixAttention)
+  - Harness: Codex, Claude Code, Antigravity
+- SW Engineering:
+  - Programming: Python, C++, C, Java, SQL
