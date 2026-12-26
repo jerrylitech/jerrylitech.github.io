@@ -80,6 +80,21 @@
 \hypersetup{colorlinks=true,urlcolor=cvblue,linkcolor=cvblue}
 \urlstyle{same}
 \newcommand{\cvlink}[2]{\href{#1}{#2}}
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\usetikzlibrary{svg.path}
+\newcommand{\githubicon}{%
+  \raisebox{0.34em}{\scalebox{1}[-1]{\raisebox{-0.5em}{%
+    \resizebox{!}{1em}{%
+      \tikz[x=1pt,y=1pt]{%
+        \fill[cvblue] svg {M12 .7C5.7.7.7 5.7.7 12c0 5 3.3 9.2 7.8 10.7.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.7 7.8-10.7C23.3 5.7 18.3.7 12 .7z};%
+      }%
+    }%
+  }}}%
+}
+\newcommand{\githublink}[3]{%
+  \href{#1}{\githubicon\hspace{0.28em}\textcolor{cvblue}{\fontsize{9}{10}\selectfont #2\ (#3)}}%
+}
 
 %====================
 % INLINE EMPHASIS: syntax classes, color only
