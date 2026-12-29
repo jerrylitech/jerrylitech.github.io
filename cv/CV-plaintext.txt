@@ -24,7 +24,7 @@ LinkedIn: jerrylitech
 工作经历
 2026.07 - 2026.10 | 机器学习工程师实习 | 小米科技 | 代码模型后训练
 - 数据: 将内部芯片 RTL 代码仓库中已实现的功能转换为可执行可验证的 RL 环境，制定涵盖程序构建的规格和问题修复的描述，并构建基于原始代码输入输出端口的测试，并通过检查来验证和筛选候选任务。
-- 训练: 使用学生模型（Qwen3.5-9B）pass@k 确定任务难度，高难度任务合成教师思考和工具调用轨迹并使用 SFT / RFT+LoRA / FSDP+PEFT 蒸馏，中难度任务使用 RL / GRPO / verl 混合多种 Harness 框架（Codex、Claude Code、Mimo Code）训练，设计语法 / 功能 / 性能 分层的。
+- 训练: 使用学生模型（Qwen3.5-9B）pass@k 确定任务难度，高难度任务合成教师思考和工具调用轨迹并使用 SFT / RFT+LoRA / FSDP+PEFT 蒸馏，中难度任务使用 RL / GRPO / verl 混合多种 Harness 框架（Codex、Claude Code、Mimo Code）训练，设计语法 / 功能 / 性能 分层的奖励函数。
 - 评测: 在内部和公开基准测试（VerilogEval、RTLLM、CVDP）中均能提升能力（pass@k）；消融实验表明了 SFT 和 RL 对于能力的分别提升；轨迹分析显示出经过强化学习训练的智能体表现出更高效的代码库探索能力和更严谨的自我验证能力。
 2026.01 - 2026.04 | 机器学习工程师实习 | 香港生成式人工智能研发中心 | 语音模型后训练
 - 数据: 通过对内部粤语、英语、普通话三语语码转换语音数据格式统一预处理、说话人独立划分、VAD 切分、时长过滤、SNR 筛选、Qwen3-ASR-1.7B 预标注与人工复核构建数据集。
@@ -66,7 +66,7 @@ Education
 Work Experience
 2026.07 - 2026.10 | Machine Learning Engineer Intern | Shanghai Xiaomi Technology | Code-model post-training
 - Data: Turned implemented features in the internal chip RTL code repository into executable, verifiable RL environments; specified program construction and bug-fix descriptions, built tests on original code input/output ports, and validated and filtered candidate tasks via inspection.
-- Training: Used student model (Qwen3.5-9B) pass@k to gauge task difficulty: synthesized teacher reasoning and tool-call traces for hard tasks distilled via SFT / RFT+LoRA / FSDP+PEFT; trained medium-difficulty tasks with RL / GRPO / verl across multiple Harness frameworks (Codex, Claude Code, Mimo Code); designed syntax/function/performance layered rewards.
+- Training: Used student model (Qwen3.5-9B) pass@k to gauge task difficulty: synthesized teacher reasoning and tool-call traces for hard tasks distilled via SFT / RFT+LoRA / FSDP+PEFT; trained medium-difficulty tasks with RL / GRPO / verl across multiple Harness frameworks (Codex, Claude Code, Mimo Code); designed syntax/function/performance layered reward functions.
 - Evaluation: Improved capabilities on both internal and public benchmarks (VerilogEval, RTLLM, CVDP) (pass@k); ablations demonstrated separate gains from SFT and RL; trajectory analysis showed RL-trained agents explored the codebase more efficiently and self-verified more rigorously.
 2026.01 - 2026.04 | Machine Learning Engineer Intern | Hong Kong Generative AI R&D Center | Speech-model post-training
 - Data: Built the dataset from internal Cantonese, English, and Mandarin code-switching speech data via format-unification preprocessing, speaker-independent splits, VAD segmentation, duration filtering, SNR screening, Qwen3-ASR-1.7B pre-annotation, and manual review.
