@@ -37,8 +37,9 @@ LinkedIn: jerrylitech
   - 推理: vLLM, SGLang
   - Harness: Codex, Claude Code
 - 软件开发工程
-  - 后端: Python, C++, C, Java, SQL
+  - 后端: Python, C++, C, Java
   - 前端: HTML, CSS, JavaScript
+  - 数据: SQL
 
 ==================================================
 English Version
@@ -79,5 +80,6 @@ Skills
   - Inference: vLLM, SGLang
   - Harness: Codex, Claude Code
 - SW Engineering
-  - Back-End: Python, C++, C, Java, SQL
+  - Back-End: Python, C++, C, Java
   - Front-End: HTML, CSS, JavaScript
+  - Data: SQL
