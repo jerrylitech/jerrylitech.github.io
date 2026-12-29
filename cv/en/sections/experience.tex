@@ -1,13 +1,13 @@
 \cvsection{Work Experience}
 
 \begin{cventry}{2026.07 - 2026.10}{Machine Learning Engineer Intern}{\cvlink{https://www.mi.com/}{Shanghai Xiaomi Technology}}{Code-model post-training}
-\cvbullet{Data}{Turned implemented features in the internal chip RTL codebase into executable, verifiable \kw{RL} environments; specified program construction and bug-fix descriptions, built tests on original code input/output ports, and validated and filtered candidate tasks via inspection.}
+\cvbullet{Data}{Turned implemented features in the internal chip RTL code repository into executable, verifiable \kw{RL} environments; specified program construction and bug-fix descriptions, built tests on original code input/output ports, and validated and filtered candidate tasks via inspection.}
 \cvbullet{Training}{Used student model (\md{Qwen3.5-9B}) \hl{pass@k} to gauge task difficulty: synthesized teacher reasoning and tool-call traces for hard tasks distilled via \kw{SFT} / \kwb{RFT+LoRA} / \tl{FSDP}+\tl{PEFT}; trained medium-difficulty tasks with \kw{RL} / \kwb{GRPO} / \tl{verl} across multiple Harness frameworks (\hn{Codex}, \hn{Claude Code}, \hn{Mimo Code}); designed syntax/function/performance layered rewards.}
 \cvbullet{Evaluation}{Improved capabilities on both internal and public benchmarks (VerilogEval, RTLLM, CVDP) (\hl{pass@k}); ablations demonstrated separate gains from \kw{SFT} and \kw{RL}; trajectory analysis showed RL-trained agents explored the codebase more efficiently and self-verified more rigorously.}
 \end{cventry}
 
 \begin{cventry}{2026.01 - 2026.04}{Machine Learning Engineer Intern}{\cvlink{https://www.hkgai.info/}{Hong Kong Generative AI R\&D Center}}{Speech-model post-training}
-\cvbullet{Data}{Produced a trilingual code-switching corpus (Cantonese, English, Mandarin) via format-unification preprocessing, speaker-independent splits, VAD segmentation, duration filtering, SNR screening, \md{Qwen3-ASR-1.7B} pre-annotation, and manual review.}
+\cvbullet{Data}{Built the dataset from internal Cantonese, English, and Mandarin code-switching speech data via format-unification preprocessing, speaker-independent splits, VAD segmentation, duration filtering, SNR screening, \md{Qwen3-ASR-1.7B} pre-annotation, and manual review.}
 \cvbullet{Training}{Cold-started base \md{Qwen3-ASR-1.7B} with \kw{SFT} / \kwb{LoRA} / \tl{PEFT}+\tl{FSDP} and trained with \kw{RL} / \kwb{GRPO} / \tl{verl}; adjusted reward penalty terms (e.g., same- vs cross-language substitution) per failure scenario (e.g., Hong Kong English / Hong Kong-style Mandarin), tuned parameters (learning rate, temperature), and added code-switching cold-start data.}
 \cvbullet{Evaluation}{Compared base, post-trained, and commercial models on \hl{MER} language-identification ability using internal and public benchmarks; failure cases guided data and training changes.}
 \end{cventry}
