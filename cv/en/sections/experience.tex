@@ -1,21 +1,13 @@
 \cvsection{Work Experience}
 
-\begin{cventry}{2026.07 - 2026.10}{Machine Learning Engineer Intern\hspace{0.5em}\githublink{https://github.com/jerrylitech/RTLCodingAgent}{RTLCodingAgent}{Re-Implementation}}{\cvlink{https://www.mi.com/}{Shanghai Xiaomi Technology}}{Code-model post-training}
-\cvbullet{Data}{\md{GLM5.3} synthesizes specs/traces/code/tests; extraction, dedup, normalization, length filtering, self-equivalence verification yield \kw{SFT}/\kw{RL} sets; dashboard tracks volume and quality.}
-\cvbullet{Model}{Base selected: \md{Qwen2.5-Coder}, with long-context position-encoding extension, code-specific special tokens (FIM, repo-level file separators), and 5.5T-token code-mixed pretraining.}
-\cvbullet{Training}{Rejection-sampled \kw{SFT} (Full-Parameter/LoRA) + \kw{RL} \mbox{with Verifiable Reward} (GRPO/DAPO) on \tl{ms-swift} + \tl{verl}; designed automated-test code Verifiers; compared reward structures (syntax/function/performance) and computation (weighted/binary/linear).}
-\cvbullet{Inference}{\tl{vLLM} serves sampling and eval at higher throughput.}
-\cvbullet{Harness}{Decoupled sampling from sandbox compile/sim; standardized tool-call/return APIs.}
-\cvbullet{Evaluation}{Compared base, post-trained, and commercial models with \hl{pass@k} on business and community benchmarks, and identified the causes of reward hacking and overfitting.}
-\cvbullet{Operations}{Engineer feedback and bad cases loop into data specs and training configs.}
+\begin{cventry}{2026.07 - 2026.10}{Machine Learning Engineer Intern}{\cvlink{https://www.mi.com/}{Shanghai Xiaomi Technology}}{Code-model post-training}
+\cvbullet{Data}{Turned implemented features in the internal chip RTL codebase into executable, verifiable \kw{RL} environments; specified program construction and bug-fix descriptions, built tests on original code input/output ports, and validated and filtered candidate tasks via inspection.}
+\cvbullet{Training}{Used student model (\md{Qwen3.5-9B}) \hl{pass@k} to gauge task difficulty: synthesized teacher reasoning and tool-call traces for hard tasks distilled via \kw{SFT} / \kwb{RFT+LoRA} / \tl{FSDP}+\tl{PEFT}; trained medium-difficulty tasks with \kw{RL} / \kwb{GRPO} / \tl{verl} across multiple Harness frameworks (\hn{Codex}, \hn{Claude Code}, \hn{Mimo Code}); designed syntax/function/performance layered rewards.}
+\cvbullet{Evaluation}{Improved capabilities on both internal and public benchmarks (VerilogEval, RTLLM, CVDP) (\hl{pass@k}); ablations demonstrated separate gains from \kw{SFT} and \kw{RL}; trajectory analysis showed RL-trained agents explored the codebase more efficiently and self-verified more rigorously.}
 \end{cventry}
 
-\begin{cventry}{2026.01 - 2026.04}{Machine Learning Engineer Intern\hspace{0.5em}\githublink{https://github.com/jerrylitech/HKVoiceAgent}{HKVoiceAgent}{Re-Implementation}}{\cvlink{https://www.hkgai.info/}{Hong Kong Generative AI R\&D Center}}{Speech-model post-training}
-\cvbullet{Data}{\md{Qwen3-ASR} pre-annotates trilingual audio + review platform; VAD, SNR, speaker-independent splits, duration filters yield \kw{SFT}/\kw{RL} corpora; dashboard visualizes progress.}
-\cvbullet{Model}{Base \md{Qwen3-ASR}: three-stage multimodal stack of AuT audio encoder + projector adapter + Qwen3 LLM decoder.}
-\cvbullet{Training}{\kw{SFT} (Full-Parameter) + \kw{RL} (GRPO) via \tl{ms-swift}, tuning language separation and transcription consistency.}
-\cvbullet{Inference}{\tl{vLLM} accelerates long-audio batch transcription.}
-\cvbullet{Harness}{Audio VAD pre-segmentation mitigating truncation, compute waste, and cross-segment language confusion.}
-\cvbullet{Evaluation}{Evaluated pre-/post-trained and commercial ASR systems on in-house and public test sets with \hl{MER}, using failure cases to guide data and training changes.}
-\cvbullet{Operations}{Fed production bad cases back into the review platform and data rules.}
+\begin{cventry}{2026.01 - 2026.04}{Machine Learning Engineer Intern}{\cvlink{https://www.hkgai.info/}{Hong Kong Generative AI R\&D Center}}{Speech-model post-training}
+\cvbullet{Data}{Produced a trilingual code-switching corpus (Cantonese, English, Mandarin) via format-unification preprocessing, speaker-independent splits, VAD segmentation, duration filtering, SNR screening, \md{Qwen3-ASR-1.7B} pre-annotation, and manual review.}
+\cvbullet{Training}{Cold-started base \md{Qwen3-ASR-1.7B} with \kw{SFT} / \kwb{LoRA} / \tl{PEFT}+\tl{FSDP} and trained with \kw{RL} / \kwb{GRPO} / \tl{verl}; adjusted reward penalty terms (e.g., same- vs cross-language substitution) per failure scenario (e.g., Hong Kong English / Hong Kong-style Mandarin), tuned parameters (learning rate, temperature), and added code-switching cold-start data.}
+\cvbullet{Evaluation}{Compared base, post-trained, and commercial models on \hl{MER} language-identification ability using internal and public benchmarks; failure cases guided data and training changes.}
 \end{cventry}

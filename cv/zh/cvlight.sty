@@ -35,6 +35,9 @@
 \definecolor{cvrule}{HTML}{DDE3E8}
 \definecolor{cvblue}{HTML}{1D5BD8}   % structure: orgs, links, markers
 \definecolor{cvkw}{HTML}{0033B3}     % keywords: algorithms, paradigms
+\definecolor{cvkwb}{HTML}{0E7490}    % keywords: RFT, GRPO
+\definecolor{cvinf}{HTML}{1D5BD8}    % inference frameworks and tools
+\definecolor{cvhn}{HTML}{C2410C}     % harness frameworks
 \definecolor{cvstr}{HTML}{0A7A33}    % constants: model names
 \definecolor{cvfn}{HTML}{7C3AED}     % functions: frameworks, libraries, tools
 \definecolor{cvnum}{HTML}{D6336C}    % numbers: metrics and measured outcomes
@@ -60,17 +63,17 @@
 \newlength{\cvrowgap}\newlength{\cvskillgap}
 \newlength{\cvrulea}\newlength{\cvruleb}
 \ifcvzh
-  \AtBeginDocument{\fontsize{9.7}{11.95}\selectfont}
-  \setlength{\cvsecgap}{6.9pt}\setlength{\cventrygap}{4.2pt}
-  \setlength{\cvbulgap}{1.4pt}\setlength{\cvrowgap}{0.8pt}
-  \setlength{\cvskillgap}{2.2pt}
-  \setlength{\cvrulea}{3pt}\setlength{\cvruleb}{4.5pt}
+  \AtBeginDocument{\fontsize{9.7}{12.6}\selectfont}
+  \setlength{\cvsecgap}{9.5pt}\setlength{\cventrygap}{6pt}
+  \setlength{\cvbulgap}{3pt}\setlength{\cvrowgap}{1.9pt}
+  \setlength{\cvskillgap}{3pt}
+  \setlength{\cvrulea}{3.5pt}\setlength{\cvruleb}{5pt}
 \else
-  \AtBeginDocument{\fontsize{9.5}{11.1}\selectfont}
-  \setlength{\cvsecgap}{5.2pt}\setlength{\cventrygap}{3.5pt}
-  \setlength{\cvbulgap}{0.6pt}\setlength{\cvrowgap}{0.5pt}
-  \setlength{\cvskillgap}{1.4pt}
-  \setlength{\cvrulea}{2pt}\setlength{\cvruleb}{3pt}
+  \AtBeginDocument{\fontsize{9.5}{11.7}\selectfont}
+  \setlength{\cvsecgap}{8pt}\setlength{\cventrygap}{5pt}
+  \setlength{\cvbulgap}{2pt}\setlength{\cvrowgap}{1.4pt}
+  \setlength{\cvskillgap}{2.5pt}
+  \setlength{\cvrulea}{3pt}\setlength{\cvruleb}{4pt}
 \fi
 
 %====================
@@ -100,6 +103,9 @@
 % INLINE EMPHASIS: syntax classes, color only
 %====================
 \newcommand{\kw}[1]{\textcolor{cvkw}{\bfseries #1}}
+\newcommand{\kwb}[1]{\textcolor{cvkwb}{\bfseries #1}}
+\newcommand{\infw}[1]{\textcolor{cvinf}{\bfseries #1}}
+\newcommand{\hn}[1]{\textcolor{cvhn}{\bfseries #1}}
 \newcommand{\md}[1]{\textcolor{cvstr}{\bfseries #1}}
 \newcommand{\tl}[1]{\textcolor{cvfn}{\bfseries #1}}
 \newcommand{\hl}[1]{\textcolor{cvnum}{\bfseries #1}}
@@ -109,15 +115,15 @@
 % HEADER
 %====================
 \newcommand{\cvheader}[2]{%
-  \noindent{\headfont\bfseries\fontsize{24}{28}\selectfont #1}\\[9pt]
+  \noindent{\headfont\bfseries\fontsize{24}{28}\selectfont #1}\\[11pt]
   {\fontsize{10}{13}\selectfont #2}\par
-  \vspace{5pt}
+  \vspace{7pt}
   {\fontsize{8.5}{11}\selectfont
     \ifcvzh 电话\else Phone\fi\ \cvlink{tel:\phone}{\mono{\phone}}\quad
     \ifcvzh 邮箱\else Email\fi\ \cvlink{mailto:\email}{\email}\quad
     \ifcvzh 主页\else Website\fi\ \cvlink{https://\website}{\website}\quad
     LinkedIn\ \cvlink{https://www.linkedin.com/in/jerrylitech/}{jerrylitech}\par}
-  \vspace{5pt}
+  \vspace{7pt}
   {\color{cvrule}\hrule height 0.5pt}
 }
 
@@ -174,7 +180,7 @@
   \par\vspace{\cvskillgap}%
   \noindent
   \begin{minipage}[t]{\railw}
-    \ifcvzh\fontsize{9}{11.5}\selectfont\else\fontsize{9.5}{11.1}\selectfont\fi #1
+    \ifcvzh\fontsize{9.5}{12.8}\selectfont\else\fontsize{10}{12}\selectfont\fi \textbf{#1}
   \end{minipage}\hspace{0.4cm}%
   \begin{minipage}[t]{\dimexpr\linewidth-\railw-0.4cm\relax}
     \raggedright
