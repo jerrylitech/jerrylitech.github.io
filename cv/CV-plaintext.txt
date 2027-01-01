@@ -64,7 +64,7 @@ Education
 - Computer Science: Data Structures, Algorithm Design, Computer Organization, Operating Systems, Computer Networks, Computer Architecture, Database Systems, Compiler Principles, Network Security
 - Software Engineering: Web Front-End, Java Web Back-End, Android Mobile Development
 
-Work Experience
+Work
 2026.07 - 2026.10 | Machine Learning Engineer Intern | Shanghai Xiaomi Technology | Code-model post-training
 - Data: Turned implemented features in the internal chip RTL code repository into executable, verifiable RL environments; specified program construction and bug-fix descriptions, built tests on original code input/output ports, and validated and filtered candidate tasks via inspection.
 - Training: Used student model (Qwen3.5-9B) pass@k to gauge task difficulty: synthesized teacher reasoning and tool-call traces for hard tasks distilled via SFT / RFT+LoRA / FSDP+PEFT; trained medium-difficulty tasks with RL / GRPO / verl across multiple Harness frameworks (Codex, Claude Code, Mimo Code); designed syntax/function/performance layered reward functions.
